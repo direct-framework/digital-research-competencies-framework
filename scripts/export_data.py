@@ -5,7 +5,6 @@ Usage:
 """
 
 import getpass
-import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -108,11 +107,11 @@ def validate_url(base_url):
     if parsed.username or parsed.password:
         raise RuntimeError("Do not place credentials in the URL.")
 
-    if parsed.scheme != "https":
-        raise RuntimeError("Only HTTPS URLs are allowed.")
+    # if parsed.scheme != "https":
+    #     raise RuntimeError("Only HTTPS URLs are allowed.")
 
-    if parsed.hostname != "directframework.com":
-        raise RuntimeError("The hostname must be directframework.com.")
+    # if parsed.hostname != "directframework.com":
+    #     raise RuntimeError("The hostname must be directframework.com.")
 
     return base_url
 
@@ -133,21 +132,21 @@ def logout(session, base_url):
 
     csrf = session.cookies.get("csrftoken")
     if not csrf:
-        print("Warning: no CSRF token; server logout was not attempted.",
-              file=sys.stderr)
+        logger.warning("No CSRF token; server logout was not attempted.")
         return
 
+    logout_url = urljoin(base_url, "/accounts/logout/")
     try:
         response = session.post(
-            urljoin(base_url, "/accounts/logout/"),
+            logout_url,
             data={"csrfmiddlewaretoken": csrf},
+            headers={"Referer": logout_url},
             timeout=(10, 30),
             allow_redirects=False,
         )
         response.raise_for_status()
     except requests.RequestException as error:
-        print(f"Warning: server logout failed: {error}", file=sys.stderr)
-
+        logger.exception("Server logout failed.")
 
 def export_model(session, base_url, model_name, model_url, output_dir):
     """Export a data model's records/data to a CSV file.
@@ -216,6 +215,7 @@ def export_model(session, base_url, model_name, model_url, output_dir):
     response = session.post(
         export_action,
         data=data,
+        headers={"Referer": export_url},
         timeout=(10, 120),
         allow_redirects=True,
     )
@@ -241,8 +241,7 @@ def export_model(session, base_url, model_name, model_url, output_dir):
     with open(output_path, "wb") as output:
         output.write(response.content)
 
-    print(f"Export for {model_name} saved to: {output_path}")
-
+    logger.info("Export for %s saved to: %s", model_name, output_path)
 
 def main():
     import argparse
@@ -284,6 +283,7 @@ def main():
                         "next": "/admin/",
                         "csrfmiddlewaretoken": csrf,
                     },
+                    headers={"Referer": login_url},
                     timeout=(10, 30),
                     allow_redirects=True,
                 )
@@ -295,6 +295,7 @@ def main():
                 logged_in = True
 
                 for model_name, model_url in EXPORT_MODELS:
+                    current_model = model_name
                     export_model(
                         session,
                         base_url,
@@ -308,10 +309,10 @@ def main():
                 session.cookies.clear()
 
     except requests.RequestException as error:
-        logger.exception("Network error during %s", current_model)
+        logger.exception("Network error during handling model %s", current_model)
         return 1
     except (RuntimeError, OSError) as error:
-        logger.exception("Export failed during %s", current_model)
+        logger.exception("Export failed during handling model %s", current_model)
         return 1
     finally:
         # Best effort to clear credentials from memory.

@@ -1,4 +1,5 @@
 name,slug,url,ror,description
+SusTraIN,sustrain,https://uofm-green-compute.github.io/SusTraIN-training-material-review/,,"Project of the Universities of Manchester, Sheffield, Liverpool and Edinburgh and the Institute for Research Software that develops training resources on environmentally sustainable computing for digital research infrastructures."
 SHAREing,shareing,https://shareing-dri.github.io/training,,"Discover external training opportunities in HPC, AI, research software engineering, programming, performance optimisation, and related topics.
 
 This is a signposting resource created by the SHAREing project. SHAREing support has been used to curate, organise, and present publicly available training opportunities in a searchable format. The courses listed here are provided by third-party organisations and are not funded, delivered, or maintained by SHAREing unless explicitly stated. Course content, availability, schedules, and registration are the responsibility of the individual providers."

@@ -1,5 +1,12 @@
 [
   {
+    "name": "SusTraIN",
+    "slug": "sustrain",
+    "url": "https://uofm-green-compute.github.io/SusTraIN-training-material-review/",
+    "ror": "",
+    "description": "Project of the Universities of Manchester, Sheffield, Liverpool and Edinburgh and the Institute for Research Software that develops training resources on environmentally sustainable computing for digital research infrastructures."
+  },
+  {
     "name": "SHAREing",
     "slug": "shareing",
     "url": "https://shareing-dri.github.io/training",

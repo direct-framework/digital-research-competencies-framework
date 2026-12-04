@@ -1,5 +1,13 @@
 [
   {
+    "name": "SusTraIN Sustainable Computing Training",
+    "slug": "sustrain-sustainable-computing-training",
+    "language": "en",
+    "url": "https://uofm-green-compute.github.io/SusTraIN-training-material-review/",
+    "provider": "sustrain",
+    "description": "A searchable catalogue and living review of training material on sustainable computing, covering energy efficiency, lifecycle assessment and the environmental impact of AI."
+  },
+  {
     "name": "GitHub Tooling for Agile - University of Manchester",
     "slug": "github-tooling-for-agile-university-of-manchester",
     "language": "en",

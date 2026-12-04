@@ -1,7 +1,7 @@
 [
   {
     "name": "Expert",
-    "description": "Technical: highly skilled and independent; handles complex and unfamiliar challenges; recognised as an authority in the skill area, often mentoring others. creates new applications, contributes to or leads the development of reference and resource materials, and integrates the skill into wider systems, projects, or organisations.\nNon-technical: demonstrates exemplary use of the skill, adapting flexibly to complex or sensitive situations; mentors others, shapes cultural or systemic improvements, and applies the skill to influence organisational or sector-wide practices.",
+    "description": "Technical: highly skilled and independent; handles complex and unfamiliar challenges; recognised as an authority in the skill area, often mentoring others; creates new applications, contributes to or leads the development of reference and resource materials, and integrates the skill into wider systems, projects, or organisations.\nNon-technical: demonstrates exemplary use of the skill, adapting flexibly to complex or sensitive situations; mentors others, shapes cultural or systemic improvements, and applies the skill to influence organisational or sector-wide practices.",
     "level": "4",
     "short_description": "Leading and/or being a recognised authority",
     "focus": "designing new solutions, setting strategy, and shaping organisational or systemic direction through analysis, evaluation, and creation"
@@ -22,16 +22,16 @@
   },
   {
     "name": "Awareness",
-    "description": "Technical: has basic knowledge of the area and understands core techniques and concepts; can follow instructions and perform simple tasks with support, but the application of the skill is limited.\nNon-technical: recognises the importance of the skill, shows initial effort, and applies it inconsistently or only in simpler contexts.\n",
+    "description": "Technical: has basic knowledge of the area and understands core techniques and concepts; can follow instructions and perform simple tasks with support, but the application of the skill is limited.\nNon-technical: recognises the importance of the skill, shows initial effort, and applies it inconsistently or only in simpler contexts.",
     "level": "1",
     "short_description": "Fundamental awareness (basic knowledge) or fundamental ability",
     "focus": "learning and remembering"
   },
   {
-    "name": "None or not applicable",
+    "name": "None or N/A",
     "description": "No ability demonstrated, or the skill is not required or applicable to the role.",
     "level": "0",
     "short_description": "No ability or not applicable",
-    "focus": "Not applicable"
+    "focus": ""
   }
 ]

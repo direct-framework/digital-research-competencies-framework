@@ -1,0 +1,74 @@
+name: Link check
+
+# Checks the URLs of tools, learning resources and providers, and the links in
+# the Markdown files. Broken links are reported in one open issue labelled
+# "link-check", which is updated on each run.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Extract URLs from the framework CSV files
+        run: |
+          python3 - <<'EOF'
+          import csv
+          import glob
+
+          urls = set()
+          for path in glob.glob("framework/*.csv"):
+              with open(path, encoding="utf-8", newline="") as f:
+                  for row in csv.DictReader(f):
+                      urls.update(row[c] for c in ("url", "ror") if row.get(c))
+          with open("framework-urls.txt", "w", encoding="utf-8") as f:
+              f.writelines(f"{url}\n" for url in sorted(urls))
+          print(f"{len(urls)} URLs")
+          EOF
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          fail: false
+          # 401/403/429: sites that block automated requests from CI runners.
+          args: >-
+            --no-progress
+            --max-concurrency 16
+            --max-retries 2
+            --timeout 30
+            --accept 200..=299,401,403,429
+            --user-agent "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+            --exclude "^https://ukrse\.slack\.com/"
+            framework-urls.txt
+            "./**/*.md"
+
+      - name: Find the open link-check issue
+        id: issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label link-check \
+            --state open --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update the link-check issue
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        with:
+          title: Broken links in the framework data
+          content-filepath: ./lychee/out.md
+          labels: link-check
+          issue-number: ${{ steps.issue.outputs.number }}

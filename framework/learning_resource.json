@@ -64,6 +64,22 @@
     "description": ""
   },
   {
+    "name": "MARC to Dublin Core Crosswalk",
+    "slug": "marc-to-dublin-core-crosswalk",
+    "language": "en",
+    "url": "https://www.loc.gov/marc/marc2dc.html",
+    "provider": "library-of-congress",
+    "description": "Mapping of MARC 21 fields to unqualified and qualified Dublin Core elements."
+  },
+  {
+    "name": "MODS to Dublin Core Metadata Element Set Mapping",
+    "slug": "mods-to-dublin-core-metadata-element-set-mapping",
+    "language": "en",
+    "url": "https://www.loc.gov/standards/mods/mods-dcsimple.html",
+    "provider": "library-of-congress",
+    "description": "Mapping of MODS elements to the 15 elements of the Dublin Core Metadata Element Set."
+  },
+  {
     "name": "Responsible AI Risk Register",
     "slug": "responsible-ai-risk-register",
     "language": "en",

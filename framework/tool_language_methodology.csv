@@ -258,6 +258,8 @@ Microsoft Hyper-V,A native hypervisor that can create virtual machines on x86-64
 Microsoft Defender,"Microsoft's endpoint security platform providing antivirus, threat protection, and endpoint detection and response.",microsoft-defender,tool,https://learn.microsoft.com/en-us/defender-endpoint/,
 Microsoft Copilot,A generative artificial intelligence chatbot developed by Microsoft AI.,microsoft-copilot,tool,https://copilot.cloud.microsoft/,
 Microservices,An architectural style where an application is developed as a collection of small independent services.,microservices,methodology,https://cloud.google.com/learn/what-is-microservices-architecture,
+Metadata Object Description Schema (MODS),"An XML schema for bibliographic metadata, derived from MARC 21 and using language-based element names.",metadata-object-description-schema-mods,language,https://www.loc.gov/standards/mods/,mods-to-dublin-core-metadata-element-set-mapping
+Metadata crosswalks,"Mapping the elements of one metadata schema to equivalent elements of another schema, for example to convert MARC 21 or MODS records to Dublin Core for discovery systems.",metadata-crosswalks,methodology,https://en.wikipedia.org/wiki/Schema_crosswalk,marc-to-dublin-core-crosswalk|mods-to-dublin-core-metadata-element-set-mapping
 Message Passing Parallelism (MPP),Programming model where parallel processes communicate by explicitly sending and receiving messages.,message-passing-parallelism-mpp,methodology,https://en.wikipedia.org/wiki/Message_passing_in_computer_clusters,
 Message Passing Interface (MPI),A standardised and portable message-passing standard designed to function on parallel computing architectures.,message-passing-interface-mpi,methodology,https://www.mpi-forum.org/,
 Mercurial,A free distributed source control management tool.,mercurial,tool,https://www.mercurial-scm.org/,
@@ -273,6 +275,7 @@ Mathematica,"A system for technical computing, combining symbolic, numerical, an
 Mastodon,A free open-source self-hosted social networking service.,mastodon,tool,https://joinmastodon.org/,
 Martha's rules,A process for discussing and deciding on issues in group meetings,marthas-rules,methodology,https://third-bit.com/py-rse/teams.html#teams-martha,
 Markdown,A lightweight markup language for creating formatted text using a plain-text editor.,markdown,language,https://en.wikipedia.org/wiki/Markdown,
+MARC 21,"A family of formats for representing and exchanging bibliographic, authority, holdings, classification and community information records in machine-readable form, used in library catalogues.",marc-21,language,https://www.loc.gov/marc/,marc-to-dublin-core-crosswalk
 Makefiles,Files containing a set of directives used by a make build automation tool to generate targets.,makefiles,tool,https://www.gnu.org/software/make/manual/make.html,
 macOS,"A proprietary Unix-based operating system, derived from OPENSTEP for Mach and FreeBSD, the current operating system for Apple's Mac computers.",macos,tool,https://www.apple.com/uk/os/macos/,
 Machine Learning Frameworks,Libraries or tools that provide a standardised way to build and train machine learning models.,machine-learning-frameworks,tool,https://en.wikipedia.org/wiki/Outline_of_machine_learning,

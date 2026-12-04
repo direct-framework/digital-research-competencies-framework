@@ -2072,6 +2072,22 @@
     "learning_resources": ""
   },
   {
+    "name": "Metadata Object Description Schema (MODS)",
+    "description": "An XML schema for bibliographic metadata, derived from MARC 21 and using language-based element names.",
+    "slug": "metadata-object-description-schema-mods",
+    "kind": "language",
+    "url": "https://www.loc.gov/standards/mods/",
+    "learning_resources": "mods-to-dublin-core-metadata-element-set-mapping"
+  },
+  {
+    "name": "Metadata crosswalks",
+    "description": "Mapping the elements of one metadata schema to equivalent elements of another schema, for example to convert MARC 21 or MODS records to Dublin Core for discovery systems.",
+    "slug": "metadata-crosswalks",
+    "kind": "methodology",
+    "url": "https://en.wikipedia.org/wiki/Schema_crosswalk",
+    "learning_resources": "marc-to-dublin-core-crosswalk|mods-to-dublin-core-metadata-element-set-mapping"
+  },
+  {
     "name": "Message Passing Parallelism (MPP)",
     "description": "Programming model where parallel processes communicate by explicitly sending and receiving messages.",
     "slug": "message-passing-parallelism-mpp",
@@ -2190,6 +2206,14 @@
     "kind": "language",
     "url": "https://en.wikipedia.org/wiki/Markdown",
     "learning_resources": ""
+  },
+  {
+    "name": "MARC 21",
+    "description": "A family of formats for representing and exchanging bibliographic, authority, holdings, classification and community information records in machine-readable form, used in library catalogues.",
+    "slug": "marc-21",
+    "kind": "language",
+    "url": "https://www.loc.gov/marc/",
+    "learning_resources": "marc-to-dublin-core-crosswalk"
   },
   {
     "name": "Makefiles",

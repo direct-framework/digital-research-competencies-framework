@@ -111,10 +111,10 @@
   },
   {
     "name": "Metadata standards",
-    "description": "Ability to understand and utilise metadata to ensure data quality, consistency and discoverability.",
+    "description": "Ability to understand and utilise metadata standards, and to map metadata between schemas (crosswalking), to ensure data quality, consistency, interoperability and discoverability.",
     "slug": "metadata-standards",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "bioschemas|codemeta|dublin-core|edam|exif|isadg|json|schema-org",
+    "tools_languages_methodologies": "bioschemas|codemeta|dublin-core|edam|exif|isadg|json|marc-21|metadata-crosswalks|metadata-object-description-schema-mods|schema-org",
     "learning_resources": "what-are-metadata-standards-dcc",
     "related_skills": "data-lifecycle-management|good-software-practices",
     "rank": "100"

@@ -8,7 +8,7 @@ Information and data technologies,,,"Knowledge and application of methodologies,
 ,,Data cleaning,"Ability to identify, correct and remove errors, inconsistencies and missing values from datasets.",data-cleaning
 ,,Data wrangling,"Ability to transform raw, messy data into clean, structured formats suitable for analysis, including cleaning, reshaping, enriching, transforming and integrating data from multiple sources.",data-wrangling
 ,,Data curation,"Ability to steward and enrich data to ensure it is accurate, well-annotated, properly documented, accessible and preserved for long-term reuse.",data-curation
-,,Metadata standards,"Ability to understand and utilise metadata to ensure data quality, consistency and discoverability.",metadata-standards
+,,Metadata standards,"Ability to understand and utilise metadata standards, and to map metadata between schemas (crosswalking), to ensure data quality, consistency, interoperability and discoverability.",metadata-standards
 ,,Data protection and ethics,Understanding of data protection frameworks and measures to ensure secure and ethical data handling practices.,data-protection-and-ethics
 ,,Data lifecycle management,"Ability to effectively manage data throughout its lifecycle, encompassing planning, collection, organisation, processing, storage, preservation and sharing, ensuring data quality, accessibility, compliance, protection and reuse.",data-lifecycle-management
 ,,Digitisation of text and images,"Converting physical or analog materials (such as printed documents or photographs) into digital formats making them easier to store, process and share electronically.",digitisation-of-text-and-images

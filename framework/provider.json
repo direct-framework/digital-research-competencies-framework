@@ -28,6 +28,13 @@
     "description": ""
   },
   {
+    "name": "Library of Congress",
+    "slug": "library-of-congress",
+    "url": "https://www.loc.gov/",
+    "ror": "https://ror.org/04p405e02",
+    "description": "The national library of the United States. It maintains the MARC 21 and MODS metadata standards."
+  },
+  {
     "name": "Green Coding Solutions GmbH",
     "slug": "green-coding-solutions-gmbh",
     "url": "https://www.green-coding.io",

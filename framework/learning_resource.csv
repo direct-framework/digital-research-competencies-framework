@@ -7,6 +7,8 @@ Postgraduate Certificate in Green Software Engineering,postgraduate-certificate-
 Green Coding Training Courses,green-coding-training-courses,en,https://www.green-coding.io/services/workshops-and-trainings,green-coding-solutions-gmbh,
 Driving Digital Sustainability,driving-digital-sustainability,en,https://www.jisc.ac.uk/training/driving-digital-sustainability,jisc,
 Carbon Literacy,carbon-literacy,en,https://carbonliteracy.com/become-carbon-literate,the-carbon-literacy-trust,
+MARC to Dublin Core Crosswalk,marc-to-dublin-core-crosswalk,en,https://www.loc.gov/marc/marc2dc.html,library-of-congress,Mapping of MARC 21 fields to unqualified and qualified Dublin Core elements.
+MODS to Dublin Core Metadata Element Set Mapping,mods-to-dublin-core-metadata-element-set-mapping,en,https://www.loc.gov/standards/mods/mods-dcsimple.html,library-of-congress,Mapping of MODS elements to the 15 elements of the Dublin Core Metadata Element Set.
 Responsible AI Risk Register,responsible-ai-risk-register,en,https://github.com/jshng-glasgow/Responsible-AI-Risk-Register,institute-for-research-software,"A community-maintained register of risks associated with the use of AI in Research Software Engineering, maintained by the Institute for Research Software's Responsible AI Study Group."
 SPARKHub Training and Guidance,sparkhub-training-and-guidance,en,https://sparkhub.eu/training-and-guidance/,sparkhub,
 Principles of Sustainable Software Engineering,principles-of-sustainable-software-engineering,en,https://learn.microsoft.com/en-us/training/modules/sustainable-software-engineering-overview/,microsoft-learn,

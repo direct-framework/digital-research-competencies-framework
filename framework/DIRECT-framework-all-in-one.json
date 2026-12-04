@@ -48,7 +48,7 @@
             {
               "slug": "metadata-standards",
               "name": "Metadata standards",
-              "description": "Ability to understand and utilise metadata to ensure data quality, consistency and discoverability."
+              "description": "Ability to understand and utilise metadata standards, and to map metadata between schemas (crosswalking), to ensure data quality, consistency, interoperability and discoverability."
             },
             {
               "slug": "data-protection-and-ethics",

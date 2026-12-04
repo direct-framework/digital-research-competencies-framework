@@ -32,6 +32,14 @@
     "description": ""
   },
   {
+    "name": "Best practices for agentic AI in science",
+    "slug": "best-practices-for-agentic-ai-in-science",
+    "language": "en",
+    "url": "https://aiforscience.eu/",
+    "provider": "",
+    "description": "A living, versioned record of best practices for applying agentic AI in research, maintained by task forces and institutions across Europe. Releases are archived on Zenodo (https://doi.org/10.5281/zenodo.21709875)."
+  },
+  {
     "name": "Postgraduate Certificate in Green Software Engineering",
     "slug": "postgraduate-certificate-in-green-software-engineering",
     "language": "en",

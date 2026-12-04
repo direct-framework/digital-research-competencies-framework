@@ -7,8 +7,8 @@
       "competencies": [
         {
           "slug": "data-engineering",
-          "name": "Data engineering",
-          "description": "Understanding and implementation of practices for data management, quality, accessibility, stewardship and compliance across data lifecycle.",
+          "name": "Data management and engineering",
+          "description": "Understanding and implementation of practices for data design, engineering, management, quality, accessibility, stewardship and compliance across data lifecycle.",
           "skills": [
             {
               "slug": "data-modelling-and-design",
@@ -37,7 +37,7 @@
             },
             {
               "slug": "data-wrangling",
-              "name": "Data wrangling ",
+              "name": "Data wrangling",
               "description": "Ability to transform raw, messy data into clean, structured formats suitable for analysis, including cleaning, reshaping, enriching, transforming and integrating data from multiple sources."
             },
             {
@@ -58,7 +58,7 @@
             {
               "slug": "data-lifecycle-management",
               "name": "Data lifecycle management",
-              "description": "Ability to effectively manage data throughout its lifecycle, encompassing planning, collection, organisation, processing, storage, preservation and sharing, ensuring data quality, accessibility, compliance, protection and reuse. "
+              "description": "Ability to effectively manage data throughout its lifecycle, encompassing planning, collection, organisation, processing, storage, preservation and sharing, ensuring data quality, accessibility, compliance, protection and reuse."
             },
             {
               "slug": "digitisation-of-text-and-images",
@@ -68,7 +68,7 @@
             {
               "slug": "computational-scientific-workflows-data-pipelines",
               "name": "Computational scientific workflows (data pipelines)",
-              "description": "Ability to design and implement automated sequences of data processing steps that move and transform data between systems - typically within Workflow Management Systems (WMS) using workflow definition languages.  "
+              "description": "Ability to design and implement automated sequences of data processing steps that move and transform data between systems - typically within Workflow Management Systems (WMS) using workflow definition languages."
             }
           ]
         },
@@ -90,7 +90,7 @@
             {
               "slug": "data-mining",
               "name": "Data mining",
-              "description": "Ability to discover patterns and insights from large sets of data, using techniques from statistics, machine learning and database systems. "
+              "description": "Ability to discover patterns and insights from large sets of data, using techniques from statistics, machine learning and database systems."
             },
             {
               "slug": "big-data-technologies",
@@ -209,7 +209,7 @@
             {
               "slug": "intellectual-property-ip-and-software-licensing",
               "name": "Intellectual Property (IP) and software licensing",
-              "description": "Understanding Intellectual Property (IP) -  who owns or controls creative work (including software) - and software licensing as the legal mechanism that grants others the right to use, modify or distribute software."
+              "description": "Understanding Intellectual Property (IP) - who owns or controls creative work (including software) - and software licensing as the legal mechanism that grants others the right to use, modify or distribute software."
             },
             {
               "slug": "packaging-and-releasing-code",
@@ -248,7 +248,7 @@
             },
             {
               "slug": "software-patterns",
-              "name": "Software patterns ",
+              "name": "Software patterns",
               "description": "Ability to identify, understand and apply well-established, reusable solutions to common problems in software development."
             },
             {
@@ -330,8 +330,8 @@
       ]
     },
     {
-      "slug": "computing-infrastructures-and-systems",
-      "name": "Computing infrastructures and systems",
+      "slug": "digital-research-infrastructures",
+      "name": "Digital research infrastructures",
       "description": "Understanding and oversight of digital infrastructure - encompassing computing, storage and networks - that underpins research, collaboration and digital service delivery.",
       "competencies": [
         {
@@ -372,7 +372,7 @@
             {
               "slug": "system-configuration-and-administration",
               "name": "System configuration and administration",
-              "description": "\nAbility to configure, manage and maintain systems to support live applications and services."
+              "description": "Ability to configure, manage and maintain systems to support live applications and services."
             },
             {
               "slug": "environment-and-package-management",
@@ -463,7 +463,7 @@
             {
               "slug": "serverless-computing",
               "name": "Serverless computing",
-              "description": "Proficiency in serverless technologies, understanding of event-driven architectures and a cloud computing execution model that allows one to build and run application code without provisioning or managing servers or back-end infrastructure and allocates machine resources on an as-used basis. "
+              "description": "Proficiency in serverless technologies, understanding of event-driven architectures and a cloud computing execution model that allows one to build and run application code without provisioning or managing servers or back-end infrastructure and allocates machine resources on an as-used basis."
             },
             {
               "slug": "cloud-computing",
@@ -505,9 +505,9 @@
               "description": "Ability to apply scientific, technical or engineering methodologies to different domains and problems."
             },
             {
-              "slug": "specialist-technical-or-hardware-knowledge",
-              "name": "Specialist technical or hardware knowledge",
-              "description": "Knowledge of specialised computer or hardware systems designed to control specific functions within a larger device or machine"
+              "slug": "laboratory-instrumentation-and-equipment-operation",
+              "name": "Laboratory instrumentation and equipment operation",
+              "description": "Ability to operate, maintain and troubleshoot laboratory equipment and scientific instruments."
             }
           ]
         },
@@ -534,7 +534,7 @@
             {
               "slug": "peer-review-of-research-papers",
               "name": "Peer review of research papers",
-              "description": "Ability to provide constructive, evidence-based feedback on other people\u2019s work to improve quality, foster learning and advance research."
+              "description": "Ability to provide constructive, evidence-based feedback on other people’s work to improve quality, foster learning and advance research."
             },
             {
               "slug": "ethical-responsibility",
@@ -551,14 +551,14 @@
       ]
     },
     {
-      "slug": "professional-and-people-skills",
-      "name": "Professional and people skills",
+      "slug": "professional-practice-and-behaviours",
+      "name": "Professional practice and behaviours",
       "description": "Core capabilities that enable individuals to operate effectively and ethically within diverse, multidisciplinary and evolving professional environments.",
       "competencies": [
         {
-          "slug": "personal-skills",
-          "name": "Personal skills",
-          "description": "Self-management capabilities such as initiative, adaptability, resilience, time management and a commitment to continuous learning.",
+          "slug": "personal-attributes-and-self-management",
+          "name": "Personal attributes and self-management",
+          "description": "Core behaviours and practices that enable individuals to operate effectively and ethically within diverse, multidisciplinary and evolving professional environments.",
           "skills": [
             {
               "slug": "analytical-skills-and-problem-solving",
@@ -633,9 +633,9 @@
           ]
         },
         {
-          "slug": "interpersonal-skills",
-          "name": "Interpersonal skills",
-          "description": "Ability to build rapport, demonstrate empathy, navigate social dynamics and communicate effectively in diverse professional settings",
+          "slug": "interpersonal-relationship-management",
+          "name": "Interpersonal relationship management",
+          "description": "Ability to build rapport, demonstrate empathy, navigate social dynamics and communicate effectively in diverse professional settings.",
           "skills": [
             {
               "slug": "cultural-awareness-and-sensitivity",
@@ -660,7 +660,7 @@
             {
               "slug": "recognising-stereotypes-and-unconscious-bias",
               "name": "Recognising stereotypes and unconscious bias",
-              "description": "Identifying automatic, often unconscious, biases - in oneself, collegues or community - and consciously challenging them to avoid discrimination."
+              "description": "Identifying automatic, often unconscious, biases - in oneself, colleagues or community - and consciously challenging them to avoid discrimination."
             },
             {
               "slug": "conflict-prevention-and-resolution",
@@ -697,15 +697,15 @@
             {
               "slug": "understanding-extracting-and-documenting-other-peoples-ideas-or-knowledge",
               "name": "Understanding, extracting and documenting other people's ideas or knowledge",
-              "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person\u2019s insights or expertise for shared use."
+              "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person’s insights or expertise for shared use."
             }
           ]
         }
       ]
     },
     {
-      "slug": "communication",
-      "name": "Communication",
+      "slug": "engagement-and-outreach",
+      "name": "Engagement and outreach",
       "description": "Ability to convey ideas, knowledge and impact across diverse audiences, fostering understanding, knowledge transfer and engagement within and beyond the organisation.",
       "competencies": [
         {
@@ -756,8 +756,8 @@
           ]
         },
         {
-          "slug": "community-and-outreach",
-          "name": "Community and outreach",
+          "slug": "community-management",
+          "name": "Community management",
           "description": "Engaging with wider communities through knowledge sharing, collaboration and public engagement to increase the visibility and impact of work.",
           "skills": [
             {
@@ -787,7 +787,7 @@
             },
             {
               "slug": "open-project-culture-structure-and-practices",
-              "name": "Open project culture, structure and practices ",
+              "name": "Open project culture, structure and practices",
               "description": "Understanding of different open science or open source communities of practice and how they work - structures, norms, governance, incentives and sustainability."
             },
             {
@@ -982,8 +982,8 @@
             },
             {
               "slug": "business-development-and-grant-proposal-writing",
-              "name": "Business development and grant proposal writing ",
-              "description": "Understanding the needs and interests of potential funders or decision-makers, articulating the goals and benefits of the proposed project or business case in a clear and persuasive way and providing strong justification for why it should be supported.  "
+              "name": "Business development and grant proposal writing",
+              "description": "Understanding the needs and interests of potential funders or decision-makers, articulating the goals and benefits of the proposed project or business case in a clear and persuasive way and providing strong justification for why it should be supported."
             },
             {
               "slug": "setting-policies-and-guidelines",

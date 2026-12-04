@@ -233,7 +233,7 @@ def export_model(session, base_url, model_name, model_url, output_dir):
         and ".csv" not in disposition
     ):
         raise RuntimeError(
-            f"Export for {model_name} did not return CSV "
+            f"Export for {model_name} data model did not return CSV "
             f"(HTTP {response.status_code}, {content_type})."
         )
 
@@ -241,7 +241,7 @@ def export_model(session, base_url, model_name, model_url, output_dir):
     with open(output_path, "wb") as output:
         output.write(response.content)
 
-    logger.info("Export for %s saved to: %s", model_name, output_path)
+    logger.info("Export for %s data model saved to: %s", model_name, output_path)
 
 def main():
     import argparse

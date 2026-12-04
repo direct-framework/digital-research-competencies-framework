@@ -1,0 +1,5 @@
+# Ruff settings for the Python scripts in scripts/ (pre-commit runs ruff).
+target-version = "py310"
+
+[lint]
+extend-select = ["B", "I", "UP", "SIM", "RUF", "PLE", "PLW"]

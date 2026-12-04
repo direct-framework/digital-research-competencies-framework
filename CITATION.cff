@@ -24,22 +24,21 @@ authors:
     family-names: Horsfall
     email: dave.horsfall@newcastle.ac.uk
     affiliation: Newcastle University
-    orcid: 'https://orcid.org/0000-0002-8086-812X'    
+    orcid: 'https://orcid.org/0000-0002-8086-812X'
   - given-names: Aman
     family-names: Goel
     email: aman.goel@manchester.ac.uk
     affiliation: University of Manchester
-    orcid: 'https://orcid.org/0000-0003-3567-2096'    
+    orcid: 'https://orcid.org/0000-0003-3567-2096'
   - given-names: Eli
     family-names: Chadwick
     email: eli.chadwick@manchester.ac.uk
     affiliation: University of Manchester
-    orcid: 'https://orcid.org/0000-0002-0035-6475'    
+    orcid: 'https://orcid.org/0000-0002-0035-6475'
   - given-names: Emma
     family-names: Hogan
     email: emma.hogan@metoffice.gov.uk
     affiliation: Met Office
-    orcid: ''    
   - given-names: "Adrian"
     family-names: "D'Alessandro"
     email: a.dalessandro@imperial.ac.uk
@@ -91,7 +90,7 @@ keywords:
   - digital research technology professionals
   - drtp
 license: CC-BY-4.0
-version: 2.0.0
+version: 2.3.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.19485964

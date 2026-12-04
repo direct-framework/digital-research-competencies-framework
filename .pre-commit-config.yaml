@@ -1,17 +1,41 @@
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0  # Use the ref you want to point at
+    rev: v6.0.0
     hooks:
       - id: trailing-whitespace
-        types: [yaml, markdown]
+        types_or: [yaml, markdown]
+        # keep two-space hard line breaks in Markdown
+        args: [--markdown-linebreak-ext=md]
       - id: end-of-file-fixer
+        # Framework data files are exported or generated; their endings are
+        # checked by scripts/build_framework.py.
+        exclude: ^framework/.*\.(csv|json)$
       - id: check-yaml
+      - id: check-json
+      - id: check-merge-conflict
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.17.2
+    rev: v0.24.2
     hooks:
       - id: markdownlint-cli2
         args: []
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: validate-cff
+        name: validate CITATION.cff
+        entry: cffconvert --validate
+        language: python
+        additional_dependencies: [cffconvert==2.0.0]
+        files: ^CITATION\.cff$
+        pass_filenames: false
 
 ci:
   autofix_prs: true

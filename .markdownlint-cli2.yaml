@@ -1,10 +1,12 @@
 # Configuration
 config:
-  # MD013 - line-length
-  line_length:
-    line_length: 120
-    code_blocks: false
-    tables: false
+  # MD013 - line-length: prose is written one paragraph or sentence per line
+  line_length: false
+  # MD041 - first-line-heading: README.md starts with the DOI badge,
+  # LICENSE.md and CODE_OF_CONDUCT.md have no heading
+  first-line-heading: false
+  # MD036 - no-emphasis-as-heading: skill level summaries are italic text
+  no-emphasis-as-heading: false
   html:
     allowed_elements:
       - div

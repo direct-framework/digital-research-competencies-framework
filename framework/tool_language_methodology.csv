@@ -126,6 +126,7 @@ Ruff,An extremely fast Python linter and code formatter.,ruff,tool,https://docs.
 Ruby on Rails,A server-side web application framework written in Ruby.,ruby-on-rails,tool,https://rubyonrails.org/,
 Ruby,A dynamic open source programming language with a focus on simplicity and productivity.,ruby,language,https://www.ruby-lang.org/,
 RStudio,"An integrated development environment (IDE) for R, developed by Posit.",rstudio,tool,https://posit.co/,
+rseng-agent-skills,"Research software engineering practices packaged as skills for AI coding agents, covering testing, documentation, licensing, citation, packaging, release and review of research software.",rseng-agent-skills,tool,https://github.com/fdiblen/rseng-agent-skills,
 Routing and traffic engineering,"The methods used to determine and control how data is routed and distributed across a network to ensure efficient, reliable, and balanced communication.",routing-and-traffic-engineering,methodology,https://en.wikipedia.org/wiki/Traffic_engineering_(telecommunications),
 Routing algorithms,The logic that determines the path of data packets across a network.,routing-algorithms,methodology,https://en.wikipedia.org/wiki/Routing,
 Robotics,An interdisciplinary branch of computer science and engineering that involves the design of robots.,robotics,methodology,https://en.wikipedia.org/wiki/Robotics,

@@ -264,7 +264,7 @@
     "description": "Ability to leverage AI tools to augment and enhance traditional software development processes.",
     "slug": "generative-ai",
     "competency": "software-engineering",
-    "tools_languages_methodologies": "aws-sagemaker|azure-ai|chatgpt|diffusers|generative-adversarial-network-gan|github-copilot|google-cloud-for-ai|google-gemini|gradio|hugging-face-transformers|langchain|microsoft-copilot|openai|prompt-engineering|pytorch|pytorch-gan|streamlit|tensorflow-gan",
+    "tools_languages_methodologies": "aws-sagemaker|azure-ai|chatgpt|diffusers|generative-adversarial-network-gan|github-copilot|google-cloud-for-ai|google-gemini|gradio|hugging-face-transformers|langchain|microsoft-copilot|openai|prompt-engineering|pytorch|pytorch-gan|rseng-agent-skills|streamlit|tensorflow-gan",
     "learning_resources": "responsible-ai-risk-register|best-practices-for-agentic-ai-in-science",
     "related_skills": "",
     "rank": "330"

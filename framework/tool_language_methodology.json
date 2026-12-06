@@ -1016,6 +1016,14 @@
     "learning_resources": ""
   },
   {
+    "name": "rseng-agent-skills",
+    "description": "Research software engineering practices packaged as skills for AI coding agents, covering testing, documentation, licensing, citation, packaging, release and review of research software.",
+    "slug": "rseng-agent-skills",
+    "kind": "tool",
+    "url": "https://github.com/fdiblen/rseng-agent-skills",
+    "learning_resources": ""
+  },
+  {
     "name": "Routing and traffic engineering",
     "description": "The methods used to determine and control how data is routed and distributed across a network to ensure efficient, reliable, and balanced communication.",
     "slug": "routing-and-traffic-engineering",

@@ -160,6 +160,78 @@
     "description": "Public recording of Research Community Management 101 - Part One, covering the foundations of research community management, including key roles, skills frameworks, and a reflective activity to map your own competencies and those of your community"
   },
   {
+    "name": "EuroHPC Virtual Training Academy (EVITA)",
+    "slug": "eurohpc-virtual-training-academy-evita",
+    "language": "en",
+    "url": "https://www.evitahpc.eu/",
+    "provider": "",
+    "description": "A training ecosystem for high-performance computing and emerging technologies across Europe."
+  },
+  {
+    "name": "HPC Certification Forum",
+    "slug": "hpc-certification-forum",
+    "language": "en",
+    "url": "https://www.hpc-certification.org/",
+    "provider": "",
+    "description": "Defines high-performance computing knowledge as fine-grained competencies and offers certificates that attest this knowledge."
+  },
+  {
+    "name": "HPC in Europe training portal",
+    "slug": "hpc-in-europe-training-portal",
+    "language": "en",
+    "url": "https://hpc-portal.eu/training",
+    "provider": "",
+    "description": "Training courses and resources from providers in the European high-performance computing ecosystem, including the National Competence Centres."
+  },
+  {
+    "name": "HSF Training Center",
+    "slug": "hsf-training-center",
+    "language": "en",
+    "url": "https://hsf-training.org/training-center/",
+    "provider": "",
+    "description": "Training material on software development for the high energy physics community, covering the UNIX shell, Git, Python, continuous integration and containers."
+  },
+  {
+    "name": "Digital Research Academy",
+    "slug": "digital-research-academy",
+    "language": "en",
+    "url": "https://digital-research.academy/",
+    "provider": "",
+    "description": "A network of trainers that provides training in open science, data literacy and research software, and trains new trainers."
+  },
+  {
+    "name": "Framework for Open and Reproducible Research Training (FORRT)",
+    "slug": "framework-for-open-and-reproducible-research-training-forrt",
+    "language": "en",
+    "url": "https://forrt.org/",
+    "provider": "",
+    "description": "A community of researchers and educators that develops, shares and teaches open scholarship."
+  },
+  {
+    "name": "FAIR training handbook",
+    "slug": "fair-training-handbook",
+    "language": "en",
+    "url": "https://elixir-europe-training.github.io/ELIXIR-TrP-FAIR-training-handbook/",
+    "provider": "elixir-europe",
+    "description": "Ten chapters for developers of training material on making training materials findable, accessible, interoperable and reusable (FAIR)."
+  },
+  {
+    "name": "Glittr.org",
+    "slug": "glittr-org",
+    "language": "en",
+    "url": "https://glittr.org/",
+    "provider": "",
+    "description": "A curated list of educational materials for the computational life sciences."
+  },
+  {
+    "name": "Open Seeds video library",
+    "slug": "open-seeds-video-library",
+    "language": "en",
+    "url": "https://we-are-ols.org/openseeds/library.html",
+    "provider": "ols",
+    "description": "Recorded talks from the Open Seeds training cohorts on open science topics, including project design, open licensing, codes of conduct and GitHub."
+  },
+  {
     "name": "Research Community Management 101 - Part One & Part Two - Presentation",
     "slug": "research-community-management-101-part-one-part-two-presentation",
     "language": "en",

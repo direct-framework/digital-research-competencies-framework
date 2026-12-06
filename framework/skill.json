@@ -355,7 +355,7 @@
     "slug": "programming",
     "competency": "software-engineering",
     "tools_languages_methodologies": "algorithms|bash|c|c-sharp|c-plus-plus|fortran|ide|java|javascript|julia|jupyter-notebooks|lisp|makefiles|matlab|numpy|pandas|pascal|prolog|python|r|rstudio|ruby|rust|scala|shell-scripting|typescript",
-    "learning_resources": "building-better-research-software|introduction-to-good-practices-in-research-software-development-by-the-carpentries|scientific-python-development-guide",
+    "learning_resources": "building-better-research-software|introduction-to-good-practices-in-research-software-development-by-the-carpentries|scientific-python-development-guide|hsf-training-center",
     "related_skills": "computational-scientific-workflows-data-pipelines|data-analysis|data-visualisation",
     "rank": "320"
   },
@@ -445,7 +445,7 @@
     "slug": "software-version-control",
     "competency": "software-engineering",
     "tools_languages_methodologies": "bitbucket|git|github|gitlab|mercurial|svn",
-    "learning_resources": "carpentries-courses|collaborative-version-control-with-git-and-github-by-the-carpentries|github-documentation|version-control-the-turing-way",
+    "learning_resources": "carpentries-courses|collaborative-version-control-with-git-and-github-by-the-carpentries|github-documentation|version-control-the-turing-way|hsf-training-center",
     "related_skills": "",
     "rank": "440"
   },
@@ -705,7 +705,7 @@
     "slug": "hpc-software-stack",
     "competency": "hpc-infrastructure",
     "tools_languages_methodologies": "binary-executables|blas|compilers|cuda|gcc|gdb|intel-vtune|lapack|libraries|linux|message-passing-interface-mpi|nvidia-hpc-sdk|nvidia-nsight|openmp|operating-systems|unix|valgrind",
-    "learning_resources": "shareing-training-catalogue",
+    "learning_resources": "shareing-training-catalogue|eurohpc-virtual-training-academy-evita|hpc-in-europe-training-portal",
     "related_skills": "environment-and-package-management|highperformance-storage-systems|cluster-management",
     "rank": "830"
   },
@@ -725,7 +725,7 @@
     "slug": "parallel-computing-and-usage-of-hpc-systems",
     "competency": "hpc-infrastructure",
     "tools_languages_methodologies": "apache-spark|cuda|distributed-computing|hpc-tiers|load-balancing|memory-hierarchies|post-processing|ray|scalability-analysis",
-    "learning_resources": "shareing-training-catalogue",
+    "learning_resources": "shareing-training-catalogue|eurohpc-virtual-training-academy-evita|hpc-certification-forum|hpc-in-europe-training-portal",
     "related_skills": "parallel-programming|job-scheduling-and-resource-management|performance-analysis-and-optimisation",
     "rank": "870"
   },
@@ -805,7 +805,7 @@
     "slug": "domainspecific-background-knowledge",
     "competency": "domain-knowledge",
     "tools_languages_methodologies": "",
-    "learning_resources": "",
+    "learning_resources": "glittr-org",
     "related_skills": "",
     "rank": "1570"
   },
@@ -1265,7 +1265,7 @@
     "slug": "open-project-culture-structure-and-practices",
     "competency": "community-management",
     "tools_languages_methodologies": "open-source-principles",
-    "learning_resources": "apache-software-foundation|galaxy-project|jupyter-project|linux-foundation|open-source-software-oss-foundations|python-software-foundation|r-foundation|research-software-alliance-resa|what-is-open-source-software-oss|open-science-essentials-video-recording|open-science-essentials-presentation|tooling-for-project-design-presentation|tooling-for-project-design-video-recording|tools-for-open-collaboration-contribution-guidelines-and-coc-presentation|tools-for-open-collaboration-contribution-guidelines-and-coc-video-recording|research-community-management-101-part-one-part-two-presentation|research-community-management-101-part-one-video-recording|research-community-management-101-part-two-video-recording",
+    "learning_resources": "apache-software-foundation|galaxy-project|jupyter-project|linux-foundation|open-source-software-oss-foundations|python-software-foundation|r-foundation|research-software-alliance-resa|what-is-open-source-software-oss|open-science-essentials-video-recording|open-science-essentials-presentation|tooling-for-project-design-presentation|tooling-for-project-design-video-recording|tools-for-open-collaboration-contribution-guidelines-and-coc-presentation|tools-for-open-collaboration-contribution-guidelines-and-coc-video-recording|research-community-management-101-part-one-part-two-presentation|research-community-management-101-part-one-video-recording|research-community-management-101-part-two-video-recording|open-seeds-video-library",
     "related_skills": "starting-an-organisation|community-building-and-leadership|community-governance-and-management",
     "rank": "1840"
   },
@@ -1335,7 +1335,7 @@
     "slug": "teaching-and-training-others",
     "competency": "teaching-and-learning",
     "tools_languages_methodologies": "",
-    "learning_resources": "carpentries-instructor-training|enseando-tecnologa-en-comunidadspanish|teaching-tech-together",
+    "learning_resources": "carpentries-instructor-training|enseando-tecnologa-en-comunidadspanish|teaching-tech-together|digital-research-academy|framework-for-open-and-reproducible-research-training-forrt",
     "related_skills": "",
     "rank": "1910"
   },
@@ -1345,7 +1345,7 @@
     "slug": "training-material-development",
     "competency": "teaching-and-learning",
     "tools_languages_methodologies": "",
-    "learning_resources": "carpentries-collaborative-lesson-development-training",
+    "learning_resources": "carpentries-collaborative-lesson-development-training|fair-training-handbook",
     "related_skills": "",
     "rank": "1920"
   },

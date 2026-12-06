@@ -256,6 +256,14 @@
     "description": "Public recording for Open Science session, covering an introduction to Open Science definitions and frameworks, Open Data work and introduction to FAIR Data"
   },
   {
+    "name": "ICT4S Edu courses and teaching materials",
+    "slug": "ict4s-edu-courses-and-teaching-materials",
+    "language": "en",
+    "url": "https://github.com/ICT4SEdu-Collective/ict4sedu/blob/main/Courses.md",
+    "provider": "",
+    "description": "A community-maintained list of courses, MOOCs and open teaching materials on ICT for sustainability, including sustainable software engineering and green software."
+  },
+  {
     "name": "What is Open Source Software (OSS)?",
     "slug": "what-is-open-source-software-oss",
     "language": "en",

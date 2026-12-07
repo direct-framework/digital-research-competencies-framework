@@ -1,5 +1,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19485964.svg)](https://doi.org/10.5281/zenodo.19485964)
 
+> [!IMPORTANT]
+> This repository is used for publishing and archiving DIRECT Framework data.
+> The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
+> Please do not submit pull requests to modify the data in the [/framework](./framework/) folder.
+
 # DIgital REsearch CompeTencies (DIRECT) Framework
 
 This work is part of the [DIRECT project](https://github.com/direct-framework). This repository contains the definition a competencies framework for digital Research Technology Professionals (dRPTs).

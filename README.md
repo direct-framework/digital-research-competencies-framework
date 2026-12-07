@@ -3,7 +3,8 @@
 > [!IMPORTANT]
 > This repository is used for publishing and archiving DIRECT Framework data only.
 > The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
-> Please do not submit pull requests to modify data in the [/framework](./framework/) folder.
+>
+> Unless you are part of the DIRECT team, please do not submit pull requests to modify data in the [/framework](./framework/) folder.
 
 # DIgital REsearch CompeTencies (DIRECT) Framework
 
@@ -113,7 +114,8 @@ See the additional contributing instructions specific to this repository below.
 > [!IMPORTANT]
 > This repository is used for publishing and archiving DIRECT Framework data only.
 > The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
-> Please do not submit pull requests to modify data in the [/framework](./framework/) folder.
+> 
+> Unless you are part of the DIRECT team, please do not submit pull requests to modify data in the [/framework](./framework/) folder.
 >
 > If you wish to contribute, please email the team at hello@directframework.com or contact us at the [`direct-framework` channel at RSE Slack workspace](https://ukrse.slack.com/?redir=%2Farchives%2FC05CY0YFWEL%3Fname%3DC05CY0YFWEL) to discuss ways to do so.
 

@@ -108,7 +108,7 @@ See [current and past project contributors](https://github.com/direct-framework/
 
 See our [general contributing guidelines](https://github.com/direct-framework/.github/blob/main/CONTRIBUTING.md) that apply to the whole project and across all repositories in the [DIRECT organisation's GitHub]([https://github.com/direct-framework/.github](https://github.com/direct-framework)).
 
-See contributing instructions below specific to this repository.
+See the additional contributing instructions specific to this repository below.
 
 > [!IMPORTANT]
 > This repository is used for publishing and archiving DIRECT Framework data only.

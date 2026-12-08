@@ -1,5 +1,11 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19485964.svg)](https://doi.org/10.5281/zenodo.19485964)
 
+> [!IMPORTANT]
+> This repository is used for publishing and archiving DIRECT Framework data only.
+> The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
+>
+> Unless you are part of the DIRECT team, please do not submit pull requests to modify data in the [/framework](./framework/) folder.
+
 # DIgital REsearch CompeTencies (DIRECT) Framework
 
 This work is part of the [DIRECT project](https://github.com/direct-framework). This repository contains the definition a competencies framework for digital Research Technology Professionals (dRPTs).
@@ -98,6 +104,20 @@ See our [governance model and process](https://github.com/direct-framework/.gith
 ## Contributors
 
 See [current and past project contributors](https://github.com/direct-framework/.github/blob/main/CONTRIBUTORS.md).
+
+### Contributing
+
+See our [general contributing guidelines](https://github.com/direct-framework/.github/blob/main/CONTRIBUTING.md) that apply to the whole project and across all repositories in the [DIRECT organisation's GitHub]([https://github.com/direct-framework/.github](https://github.com/direct-framework)).
+
+See the additional contributing instructions specific to this repository below.
+
+> [!IMPORTANT]
+> This repository is used for publishing and archiving DIRECT Framework data only.
+> The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
+> 
+> Unless you are part of the DIRECT team, please do not submit pull requests to modify data in the [/framework](./framework/) folder.
+>
+> If you wish to contribute, please email the team at hello@directframework.com or contact us at the [`direct-framework` channel at RSE Slack workspace](https://ukrse.slack.com/?redir=%2Farchives%2FC05CY0YFWEL%3Fname%3DC05CY0YFWEL) to discuss ways to do so.
 
 ## Contact
 

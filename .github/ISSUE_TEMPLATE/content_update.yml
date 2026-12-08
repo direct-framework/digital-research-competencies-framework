@@ -14,11 +14,11 @@ body:
       label: Content type
       description: What kind of content does this concern?
       options:
-        - Skill, competency or competency domain
-        - Learning provider
-        - Learning resource
-        - Tool, language or methodology
-        - Role or speciality
+        - Skills or competencies
+        - Learning providers
+        - Learning resources
+        - Tools, languages or methodologies
+        - Roles or specialities
         - Something else
     validations:
       required: true

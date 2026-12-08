@@ -18,7 +18,8 @@ body:
         - Learning provider
         - Learning resource
         - Tool, language or methodology
-        - Other
+        - Role or speciality
+        - Something else
     validations:
       required: true
   - type: textarea

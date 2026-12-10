@@ -17,7 +17,7 @@ and across all repositories in the [DIRECT organisation's GitHub]([https://githu
 
 The database of the [DIRECT webapp](https://github.com/direct-framework/direct-webapp) holds the official and latest framework data.
 
-The CSV and JSON files in [`framework/`](framework/) are exports from that database.
+The CSV and JSON files in [`framework/`](framework/) folder of this repository are exports from that database.
 
 ### Proposing a change
 

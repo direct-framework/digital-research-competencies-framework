@@ -6,7 +6,7 @@ and across all repositories in the [DIRECT organisation's GitHub]([https://githu
 ## Contributing guidelines specific to this repository
 
 > [!IMPORTANT]
-> This repository is used for publishing and archiving DIRECT Framework data only.
+> This repository is used for describing, publishing and archiving DIRECT Framework data only.
 > The living framework is maintained at https://directframework.org, from which data is periodically exported into this repository.
 > 
 > Unless you are part of the DIRECT team, please do not submit pull requests to modify data in the [/framework](./framework/) folder before talking to us.

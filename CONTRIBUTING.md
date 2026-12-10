@@ -25,7 +25,7 @@ Open an [issue](https://github.com/direct-framework/digital-research-competencie
 
 Search the open and closed issues first, because many skills and resources have been proposed before.
 
-Use one issue per skill, tool or learning resource, so that each proposal can be discussed and closed separately.
+Use one issue per skill, tool/methodology/language, learning provider/resource, or a proposed change so that each proposal can be discussed and closed separately.
 
 If possible, include the following information.
 

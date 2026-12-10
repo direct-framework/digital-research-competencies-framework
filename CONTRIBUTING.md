@@ -43,8 +43,6 @@ Maintainers will triage and add labels to issues.
 
 Once you opened an issue or commented on an existing issue - wait for the approval before you start doing any work.
 
-You can also contact us on [#direct-framework channel][slack] within the UKRSE Society Slack or via [email][contact] to discuss any planned work. 
-
 ### Reviewing proposed changes
 
 The Framework Working Group maintains the framework and discusses proposals in the issue and at its meetings.

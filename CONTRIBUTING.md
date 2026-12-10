@@ -23,9 +23,9 @@ The CSV and JSON files in [`framework/`](framework/) folder of this repository a
 
 Open an [issue](https://github.com/direct-framework/digital-research-competencies-framework/issues) for each proposal.
 
-Search the open and closed issues first, because many skills and resources have been proposed before.
+Search the open and closed issues first, because many resources have been proposed before.
 
-Use one issue per skill, tool/methodology/language, learning provider/resource, or a proposed change so that each proposal can be discussed and closed separately.
+Use one issue per skill, tool/methodology/language, learning provider/resource, or a proposed change so that each proposal can be discussed separately.
 
 If possible, include the following information.
 

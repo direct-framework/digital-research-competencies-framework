@@ -1,4 +1,14 @@
 name,description,slug,kind,url,learning_resources
+Classification Web Plus,A web-based tool for searching and applying Library of Congress classification schedules and subject headings to support cataloguing and subject indexing.,classification-web-plus,tool,https://www.loc.gov/cds/classweb/,
+Getty Art & Architecture Thesaurus (AAT),"A structured vocabulary of concepts and terminology relating to art, architecture and cultural heritage, supporting consistent description, indexing and retrieval.",getty-art-achitecture-thesaurus-att,tool,https://www.getty.edu/research-conservation/tools-databases/vocabularies/about/,
+Medical Subject Headings (MeSH),"A hierarchical controlled vocabulary developed by the US National Library of Medicine for indexing, cataloguing and searching biomedical and life sciences information.",medical-subject-headings-mesh,tool,https://www.nlm.nih.gov/mesh/,
+Library of Congress Subject Headings (LCSH),"A controlled vocabulary of subject headings used to describe, index and support the discovery of library and information resources.",library-of-Congress-subject-headings-lcss,tool,https://www.loc.gov/aba/cataloging/subject,
+Subject indexing,"A method of analysing the subject content of information resources and assigning appropriate keywords, subject headings or classification terms, using controlled vocabularies or classification schemes where appropriate, to support consistent organisation, discovery and retrieval.",subject-indexing,methodology,https://www.loc.gov/aba/publications/FreeSHM/H0180.pdf?utm_source=chatgpt.com,
+Empirical research,"A research methodology based on systematic observation, measurement and collection of evidence to investigate research questions, test hypotheses and draw conclusions.",empirical-research,methodology,https://concepts.sagepub.com/vocabularies/social-science/en/page/?uri=https://concepts.sagepub.com/social-science/concept/empirical_research,
+The Carpentries Workbench,"The Workbench is a complete redesign of The Carpentries lesson websites, with new features prioritising accessibility and navigation for Learners and Instructors. By separating the tools from the content of the lesson, The Workbench makes it easier for Maintainers and Authors to focus on the content of the lesson and not the tooling.",the-carpentries-workbench,tool,https://carpentries.github.io/workbench/,
+Gutenberg,"Gutenberg is a teaching site for presenting structured markdown-based learning material in a dynamic learning platform. It supports self-paced courses built from curated groups of sections, and scheduled events for live teaching, workshops, and cohort delivery.
+
+Gutenberg is designed to be flexible and adaptable to different teaching contexts, with a focus on simplicity and ease of use for both instructors and learners. It is built on a modern tech stack and can be deployed quickly in various environments, making it accessible for a wide range of educational settings.",gutenberg,tool,https://blog.oxrse.uk/gutenberg,
 Zotero,A free easy-to-use tool to help you collect organise cite and share research.,zotero,tool,https://www.zotero.org/,
 Zip files,An archive file format that supports lossless data compression. ,zip-files,tool,https://en.wikipedia.org/wiki/ZIP_(file_format),
 YouTube,An online video sharing platform owned by Google.,youtube,tool,https://www.youtube.com,
@@ -102,7 +112,7 @@ Simplifying technical jargon,The skill of explaining complex concepts in accessi
 SimGrid,A scientific framework to simulate the behavior of large-scale distributed systems.,simgrid,tool,https://simgrid.org/,
 Signals,Asynchronous notifications sent to a process to notify it of an event or trigger specific behavior.,signals,methodology,https://en.wikipedia.org/wiki/Signal_(IPC),
 Shiny,An R package that makes it easy to build interactive web apps directly from R.,shiny,tool,https://shiny.posit.co/,
-Shell scripting,The process of writing programs for the Unix/Linux shells to automate tasks.,shell-scripting,methodology,https://en.wikipedia.org/wiki/Scripting_language,
+Shell scripting,The process of writing programs for the Unix/Linux shells to automate tasks.,shell-scripting,language,https://en.wikipedia.org/wiki/Scripting_language,
 Shared Memory Programming,Programming model where multiple threads operate on shared memory space and coordinate through synchronisation mechanisms.,shared-memory-programming,methodology,https://vinayak2002590.medium.com/shared-memory-programming-a-concept-to-understand-the-complexity-of-multithreading-493b4b41c3f4,
 Setting agenda,The act of defining the topics to be discussed in a formal meeting.,setting-agenda,methodology,https://en.wikipedia.org/wiki/Agenda_(meeting),
 Server Message Block (SMB) ,"Server Message Block (SMB) is a communication protocol used to share files, printers and serial ports between nodes on a network.",server-message-block-smb,tool,https://en.wikipedia.org/wiki/Server_Message_Block,
@@ -303,7 +313,7 @@ Kro,A tool used for creating and managing data visualisations and diagrams.,kro,
 KNIME,An open-source data analytics reporting and integration platform.,knime,tool,https://www.knime.com/,
 Keras,An open-source software library that provides a Python interface for artificial neural networks.,keras,tool,https://keras.io/,
 Karma,A test runner for JavaScript that allows you to execute code in multiple real browsers.,karma,tool,https://karma-runner.github.io/,
-Jupyter Notebooks,An interactive web application for creating and sharing documents containing live code and text.,jupyter-notebooks,tool,https://jupyter.org/,
+Jupyter Notebooks,An interactive web application for creating and sharing documents containing live code and text.,jupyter-notebooks,tool,https://jupyter.org/,jupyter-notebooks-tutorial|jupyter-project
 Junit,A unit testing framework for the Java programming language.,junit,tool,https://junit.org/,
 Julia,"A high-level, high-performance dynamic language for technical computing.",julia,language,https://julialang.org/,
 JSON,JavaScript Object Notation a lightweight data-interchange format.,json,methodology,https://www.json.org/json-en.html,

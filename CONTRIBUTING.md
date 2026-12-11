@@ -24,16 +24,15 @@ The CSV and JSON files in [`framework/`](framework/) folder of this repository a
 - Search the open and closed issues first, many resources or changes have been proposed or discussed before.
 - Open an [issue](https://github.com/direct-framework/digital-research-competencies-framework/issues) for each proposal.
 - Use one issue per skill, tool/methodology/language, learning provider/resource, or a proposed change so that each proposal can be discussed separately.
+- If possible, include the following information.
 
-If possible, include the following information.
-
-| Proposal | Information 
-| --- | --- |
-| New learning resource | name, URL, provider, language, and the skills or tool, language or methodology it teaches
-| New tool, language or methodology | name, description, and the relevant skills
-| New skill | name, description, the related competency, related skills
-| General changes to data | data model/type, current text, proposed text, and the reason for the change
-| Error in the data, such as a broken link | data model/type, current value and correct value
+  | Proposal | Information 
+  | --- | --- |
+  | New learning resource | name, URL, provider, language, and the skills or tool, language or methodology it teaches
+  | New tool, language or methodology | name, description, and the relevant skills
+  | New skill | name, description, the related competency, related skills
+  | General changes to data | data model/type, current text, proposed text, and the reason for the change
+  | Error in the data, such as a broken link | data model/type, current value and correct value
 
 Maintainers will triage and add labels to issues.
 

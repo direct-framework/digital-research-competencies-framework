@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # Workflows pin actions to commit SHAs; Dependabot updates the SHA and
+  # the version comment.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]

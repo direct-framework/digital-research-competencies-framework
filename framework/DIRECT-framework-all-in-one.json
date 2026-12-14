@@ -7,18 +7,23 @@
       "competencies": [
         {
           "slug": "data-engineering",
-          "name": "Data engineering",
-          "description": "Understanding and implementation of practices for data management, quality, accessibility, stewardship and compliance across data lifecycle.",
+          "name": "Data management and engineering",
+          "description": "Understanding and implementation of practices for data design, engineering, management, quality, accessibility, stewardship and compliance across data lifecycle.",
           "skills": [
+            {
+              "slug": "data-and-information-management",
+              "name": "Data and information management",
+              "description": "Ability to systematically organise, classify, structure, maintain and manage data and information resources to ensure their quality, consistency, accessibility and effective use."
+            },
             {
               "slug": "data-modelling-and-design",
               "name": "Data modelling and design",
               "description": "Ability to plan, architect and implement data systems using appropriate data formats that satisfy research requirements and manage data assets."
             },
             {
-              "slug": "data-and-database-management",
-              "name": "Data and database management",
-              "description": "Ability to effectively select a data storage system and store, retrieve, manage and analyse information within it."
+              "slug": "database-management",
+              "name": "Database management",
+              "description": "Technical ability to select, operate and use systems for storing, organising, retrieving and managing data."
             },
             {
               "slug": "data-and-database-query-languages",
@@ -26,9 +31,24 @@
               "description": "Proficiency in data or database query languages for managing and manipulating data."
             },
             {
+              "slug": "data-lifecycle-management",
+              "name": "Data lifecycle management",
+              "description": "Ability to coordinate and oversee activities across the complete data lifecycle, encompassing planning, collection, organisation, processing, storage, preservation and sharing, ensuring data quality, accessibility, compliance, protection and reuse."
+            },
+            {
+              "slug": "data-management-planning",
+              "name": "Data management planning",
+              "description": "Plan how data will be managed, including requirements, responsibilities and resources."
+            },
+            {
               "slug": "data-acquisition",
-              "name": "Data acquisition",
+              "name": "Data collection and acquisition",
               "description": "Ability to identify, collect and process data effectively using suitable methods, tools and protocols."
+            },
+            {
+              "slug": "data-access-and-sharing",
+              "name": "Data access and sharing",
+              "description": "Enable data discovery, appropriate access, sharing and reuse."
             },
             {
               "slug": "data-cleaning",
@@ -37,7 +57,7 @@
             },
             {
               "slug": "data-wrangling",
-              "name": "Data wrangling ",
+              "name": "Data wrangling",
               "description": "Ability to transform raw, messy data into clean, structured formats suitable for analysis, including cleaning, reshaping, enriching, transforming and integrating data from multiple sources."
             },
             {
@@ -46,19 +66,19 @@
               "description": "Ability to steward and enrich data to ensure it is accurate, well-annotated, properly documented, accessible and preserved for long-term reuse."
             },
             {
+              "slug": "data-governance-protection-and-ethics",
+              "name": "Data governance, protection and ethics",
+              "description": "Understanding of data governance and protection frameworks, processes and measures to ensure secure and ethical data handling practices."
+            },
+            {
+              "slug": "data-preservation-retention-and-disposal",
+              "name": "Data preservation, retention and disposal",
+              "description": "Ensure long-term preservation and manage retention and disposal decisions, protecting data and meeting ethical obligations."
+            },
+            {
               "slug": "metadata-standards",
-              "name": "Metadata standards",
-              "description": "Ability to understand and utilise metadata to ensure data quality, consistency and discoverability."
-            },
-            {
-              "slug": "data-protection-and-ethics",
-              "name": "Data protection and ethics",
-              "description": "Understanding of data protection frameworks and measures to ensure secure and ethical data handling practices."
-            },
-            {
-              "slug": "data-lifecycle-management",
-              "name": "Data lifecycle management",
-              "description": "Ability to effectively manage data throughout its lifecycle, encompassing planning, collection, organisation, processing, storage, preservation and sharing, ensuring data quality, accessibility, compliance, protection and reuse. "
+              "name": "Metadata",
+              "description": "Ability to understand, create, manage and use metadata to describe data and information resources, supporting their organisation, discoverability, accessibility and reuse."
             },
             {
               "slug": "digitisation-of-text-and-images",
@@ -67,8 +87,28 @@
             },
             {
               "slug": "computational-scientific-workflows-data-pipelines",
-              "name": "Computational scientific workflows (data pipelines)",
-              "description": "Ability to design and implement automated sequences of data processing steps that move and transform data between systems - typically within Workflow Management Systems (WMS) using workflow definition languages.  "
+              "name": "Computational scientific workflows",
+              "description": "Ability to design and implement automated sequences of data processing steps (data pipelines) that move and transform data between systems - typically within Workflow Management Systems (WMS) using workflow definition languages."
+            },
+            {
+              "slug": "copyright-intellectual-property-and-licensing",
+              "name": "Copyright, intellectual property and licensing",
+              "description": "Understanding of copyright, intellectual property rights and licensing arrangements governing the ownership, use, sharing and reuse of software, data, publications and other research outputs."
+            },
+            {
+              "slug": "classification-schemes-and-taxonomies",
+              "name": "Classification schemes and taxonomies",
+              "description": "Ability to understand, develop and apply classification schemes, taxonomies, thesauri and controlled vocabularies to classify, index and organise information resources and concepts, supporting consistency, discovery and retrieval."
+            },
+            {
+              "slug": "ontologies-and-semantic-modelling",
+              "name": "Ontologies and semantic modelling",
+              "description": "Ability to understand, develop and apply ontologies and semantic models to formally represent concepts and their relationships, supporting information integration, interoperability and knowledge discovery."
+            },
+            {
+              "slug": "standards-and-interoperability",
+              "name": "Standards",
+              "description": "Ability to identify, select, apply and evaluate relevant standards for data, information, software, systems and research practices to ensure quality, consistency, compatibility and compliance."
             }
           ]
         },
@@ -78,8 +118,8 @@
           "description": "Application of analytical, statistical or machine learning techniques to extract insight and value from complex or large datasets (big data).",
           "skills": [
             {
-              "slug": "data-analysis",
-              "name": "Data analysis",
+              "slug": "data-and-statistical-analysis",
+              "name": "Data and statistical analysis",
               "description": "Ability to process, analyse and interpret data using mathematical and statistical methods."
             },
             {
@@ -130,6 +170,11 @@
               "slug": "programming",
               "name": "Programming",
               "description": "Writing code using the knowledge of programming languages - understanding syntax, algorithms, code and data structures."
+            },
+            {
+              "slug": "scientific-computing",
+              "name": "Scientific computing",
+              "description": "Ability to apply computational methods, algorithms and software tools to investigate and solve scientific and research problems, including performing scientific calculations, implementing computational models and analysing and interpreting results."
             },
             {
               "slug": "generative-ai",
@@ -207,11 +252,6 @@
               "description": "Ability to create clear, concise and comprehensive technical documentation that communicates the design, functionality and usage of a software product."
             },
             {
-              "slug": "intellectual-property-ip-and-software-licensing",
-              "name": "Intellectual Property (IP) and software licensing",
-              "description": "Understanding Intellectual Property (IP) -  who owns or controls creative work (including software) - and software licensing as the legal mechanism that grants others the right to use, modify or distribute software."
-            },
-            {
               "slug": "packaging-and-releasing-code",
               "name": "Packaging and releasing code",
               "description": "Preparing software for distribution, including compiling, bundling dependencies, versioning, preparing release notes and creating installable or deployable artifacts."
@@ -248,7 +288,7 @@
             },
             {
               "slug": "software-patterns",
-              "name": "Software patterns ",
+              "name": "Software patterns",
               "description": "Ability to identify, understand and apply well-established, reusable solutions to common problems in software development."
             },
             {
@@ -330,8 +370,8 @@
       ]
     },
     {
-      "slug": "computing-infrastructures-and-systems",
-      "name": "Computing infrastructures and systems",
+      "slug": "digital-research-infrastructures",
+      "name": "Digital research infrastructures",
       "description": "Understanding and oversight of digital infrastructure - encompassing computing, storage and networks - that underpins research, collaboration and digital service delivery.",
       "competencies": [
         {
@@ -372,7 +412,7 @@
             {
               "slug": "system-configuration-and-administration",
               "name": "System configuration and administration",
-              "description": "\nAbility to configure, manage and maintain systems to support live applications and services."
+              "description": "Ability to configure, manage and maintain systems to support live applications and services."
             },
             {
               "slug": "environment-and-package-management",
@@ -505,9 +545,9 @@
               "description": "Ability to apply scientific, technical or engineering methodologies to different domains and problems."
             },
             {
-              "slug": "specialist-technical-or-hardware-knowledge",
-              "name": "Specialist technical or hardware knowledge",
-              "description": "Knowledge of specialised computer or hardware systems designed to control specific functions within a larger device or machine"
+              "slug": "laboratory-instrumentation-and-equipment-operation",
+              "name": "Laboratory instrumentation and equipment operation",
+              "description": "Ability to operate, maintain and troubleshoot laboratory equipment and scientific instruments."
             }
           ]
         },
@@ -516,6 +556,16 @@
           "name": "Research skills",
           "description": "Conducting rigorous inquiry, including problem formulation, experimental design, critical analysis and dissemination of findings.",
           "skills": [
+            {
+              "slug": "open-research-practices",
+              "name": "Open research practices",
+              "description": "Ability to understand and apply open, transparent and reproducible research practices, including appropriate sharing of research methods, data, software and outputs, to support research integrity, accessibility, collaboration and reuse."
+            },
+            {
+              "slug": "trusted-research-and-research-security",
+              "name": "Trusted research and research security",
+              "description": "Ability to identify, assess and mitigate security risks associated with research activities, collaborations, people, information and intellectual property, applying appropriate safeguards and due diligence to protect research from theft, misuse and exploitation while enabling safe and responsible national and international collaboration."
+            },
             {
               "slug": "research-methodologies",
               "name": "Research methodologies",
@@ -537,13 +587,13 @@
               "description": "Ability to provide constructive, evidence-based feedback on other people\u2019s work to improve quality, foster learning and advance research."
             },
             {
-              "slug": "ethical-responsibility",
-              "name": "Ethical responsibility",
+              "slug": "ethical-awareness-and-responsibility-in-research",
+              "name": "Ethical awareness and responsibility in research",
               "description": "Ability to identify potential ethical concerns related to research subjects' welfare, data collection, storage and security methods, informed consent and privacy."
             },
             {
-              "slug": "legal-and-regulatory-responsibility",
-              "name": "Legal and regulatory responsibility",
+              "slug": "legal-and-regulatory-awareness",
+              "name": "Legal and regulatory awareness",
               "description": "Understanding of legislation and legal responsibilities when conducting work in specific research areas."
             }
           ]
@@ -551,14 +601,14 @@
       ]
     },
     {
-      "slug": "professional-and-people-skills",
-      "name": "Professional and people skills",
+      "slug": "professional-practice-and-behaviours",
+      "name": "Professional practice and behaviours",
       "description": "Core capabilities that enable individuals to operate effectively and ethically within diverse, multidisciplinary and evolving professional environments.",
       "competencies": [
         {
-          "slug": "personal-skills",
-          "name": "Personal skills",
-          "description": "Self-management capabilities such as initiative, adaptability, resilience, time management and a commitment to continuous learning.",
+          "slug": "personal-attributes-and-self-management",
+          "name": "Personal attributes and self-management",
+          "description": "Core behaviours and practices that enable individuals to operate effectively and ethically within diverse, multidisciplinary and evolving professional environments.",
           "skills": [
             {
               "slug": "analytical-skills-and-problem-solving",
@@ -566,9 +616,14 @@
               "description": "Ability to break down complex problems, evaluate information and available options critically, and select the most effective solution based on logical reasoning."
             },
             {
-              "slug": "curiosity",
-              "name": "Curiosity",
-              "description": "Being inquisitive and willing to ask questions, explore new ideas and seek deeper understanding."
+              "slug": "responsibility-and-accountability",
+              "name": "Responsibility and accountability",
+              "description": "Ability to take ownership of one's duties, decisions and actions, fulfil commitments reliably and in a timely manner, and be accountable for their outcomes."
+            },
+            {
+              "slug": "integrity-and-ethics",
+              "name": "Integrity and ethics",
+              "description": "Being ethical, acting with integrity, honesty, fairness and respect and upholding strong moral principles even when it is difficult or inconvenient."
             },
             {
               "slug": "positive-engagement",
@@ -591,11 +646,6 @@
               "description": "Understanding and application of fundamental business principles to make informed decisions that drive success."
             },
             {
-              "slug": "integrity-and-ethics",
-              "name": "Integrity and ethics",
-              "description": "Being ethical, acting with honesty, fairness and respect and upholding strong moral principles even when it is difficult or inconvenient."
-            },
-            {
               "slug": "goalsetting",
               "name": "Goal-setting",
               "description": "Ability to identify, plan and work toward achievable objectives, both short- and long-term, with focus and discipline."
@@ -616,6 +666,11 @@
               "description": "Ability to concentrate on a specific task despite distractions."
             },
             {
+              "slug": "curiosity",
+              "name": "Curiosity",
+              "description": "Being inquisitive and willing to ask questions, explore new ideas and seek deeper understanding."
+            },
+            {
               "slug": "decision-making",
               "name": "Decision making",
               "description": "Ability to assess information, weigh options, consider potential outcomes and choose the best course of action in a given situation."
@@ -626,16 +681,16 @@
               "description": "Awareness of emotional well-being, recognising signs of stress or burnout in yourself and others, and applying strategies for maintaining mental health."
             },
             {
-              "slug": "selfreflection",
-              "name": "Self-reflection",
-              "description": "Ability to conduct reflective practice and identify opportunities for growth and improvement."
+              "slug": "reflective-practice-and-selfreflection",
+              "name": "Reflective practice and self-reflection",
+              "description": "Ability to conduct reflective practice and identify opportunities for personal growth and improvement."
             }
           ]
         },
         {
-          "slug": "interpersonal-skills",
-          "name": "Interpersonal skills",
-          "description": "Ability to build rapport, demonstrate empathy, navigate social dynamics and communicate effectively in diverse professional settings",
+          "slug": "interpersonal-relationship-management",
+          "name": "Interpersonal relationship management",
+          "description": "Ability to build rapport, demonstrate empathy, navigate social dynamics and communicate effectively in diverse professional settings.",
           "skills": [
             {
               "slug": "cultural-awareness-and-sensitivity",
@@ -660,7 +715,7 @@
             {
               "slug": "recognising-stereotypes-and-unconscious-bias",
               "name": "Recognising stereotypes and unconscious bias",
-              "description": "Identifying automatic, often unconscious, biases - in oneself, collegues or community - and consciously challenging them to avoid discrimination."
+              "description": "Identifying automatic, often unconscious, biases - in oneself, colleagues or community - and consciously challenging them to avoid discrimination."
             },
             {
               "slug": "conflict-prevention-and-resolution",
@@ -671,6 +726,21 @@
               "slug": "influencing-persuasion-and-negotiation",
               "name": "Influencing, persuasion and negotiation",
               "description": "Communicating effectively to shape opinions, reach agreements, and achieve mutually beneficial outcomes while respecting others' viewpoints"
+            },
+            {
+              "slug": "stakeholder-management",
+              "name": "Stakeholder management",
+              "description": "Ability to identify and manage stakeholder (e.g. partners, collaborators, PIs) interests, expectations and relationships, negotiate competing priorities and maintain alignment with shared objectives."
+            },
+            {
+              "slug": "meeting-chairing-and-management",
+              "name": "Meeting chairing and management",
+              "description": "Ability to organise, chair and facilitate meetings effectively, managing discussions, encouraging constructive participation and ensuring clear decisions, outcomes and follow-up actions."
+            },
+            {
+              "slug": "stakeholder-and-user-engagement",
+              "name": "Stakeholder and user engagement",
+              "description": "Ability to actively engage stakeholders and users, understand their needs, encourage participation and gather feedback to inform the development and improvement of activities, products and services."
             }
           ]
         },
@@ -685,8 +755,8 @@
               "description": "Willingness to seek clarification, request support or ask thoughtful questions to enhance understanding and avoid mistakes."
             },
             {
-              "slug": "collaboration",
-              "name": "Collaboration",
+              "slug": "collaboration-and-team-work",
+              "name": "Collaboration and team work",
               "description": "Working effectively with others, sharing resources and coordinating efforts to achieve shared objectives."
             },
             {
@@ -704,8 +774,8 @@
       ]
     },
     {
-      "slug": "communication",
-      "name": "Communication",
+      "slug": "engagement-and-outreach",
+      "name": "Engagement and outreach",
       "description": "Ability to convey ideas, knowledge and impact across diverse audiences, fostering understanding, knowledge transfer and engagement within and beyond the organisation.",
       "competencies": [
         {
@@ -719,9 +789,19 @@
               "description": "Public speaking, presentation and communication with a diverse audience (general public, non-technical, technical or cross-disciplinary audiences)."
             },
             {
+              "slug": "public-engagement",
+              "name": "Public engagement",
+              "description": "Ability to facilitate knowledge exchange and meaningful participation in research by engaging diverse public audiences through dialogue and consultation."
+            },
+            {
               "slug": "information-synthesis-and-concise-written-communication",
               "name": "Information synthesis and concise written communication",
               "description": "Ability to structure and condense information in a written form for engaging with a diverse audience."
+            },
+            {
+              "slug": "science-and-research-communication",
+              "name": "Science and research communication",
+              "description": "Ability to communicate research concepts, methods, findings and their significance clearly and engagingly to diverse audiences, including non-specialists and the wider public, making research knowledge understandable, accessible and meaningful."
             },
             {
               "slug": "technical-writing",
@@ -749,15 +829,15 @@
               "description": "Ability to offer supportive and insightful feedback and review comments on other's work to improve quality, foster learning, and uphold standards."
             },
             {
-              "slug": "assertive-communication",
-              "name": "Assertive communication",
+              "slug": "assertiveness",
+              "name": "Assertiveness",
               "description": "Ability to be assertive in communication, including setting boundaries and declining requests firmly and politely when needed."
             }
           ]
         },
         {
-          "slug": "community-and-outreach",
-          "name": "Community and outreach",
+          "slug": "community-management",
+          "name": "Community management",
           "description": "Engaging with wider communities through knowledge sharing, collaboration and public engagement to increase the visibility and impact of work.",
           "skills": [
             {
@@ -771,8 +851,8 @@
               "description": "Establishing connections at professional gatherings to exchange knowledge, support and opportunities for growth."
             },
             {
-              "slug": "raising-awareness-of-or-advocating-for-issues",
-              "name": "Raising awareness of or advocating for issues",
+              "slug": "raising-awareness-or-advocating-for-issues",
+              "name": "Raising awareness or advocating for issues",
               "description": "Identifying, communicating and educating others about a specific problem to generate action, support or change."
             },
             {
@@ -787,7 +867,7 @@
             },
             {
               "slug": "open-project-culture-structure-and-practices",
-              "name": "Open project culture, structure and practices ",
+              "name": "Open project culture, structure and practices",
               "description": "Understanding of different open science or open source communities of practice and how they work - structures, norms, governance, incentives and sustainability."
             },
             {
@@ -847,8 +927,8 @@
           "description": "Guiding and supporting individuals and teams to achieve their potential, with attention to wellbeing, performance and professional growth.",
           "skills": [
             {
-              "slug": "team-management",
-              "name": "Team management",
+              "slug": "people-and-team-management",
+              "name": "People and team management",
               "description": "Ability to lead, coordinate and motivate a group of individuals to achieve common goals."
             },
             {
@@ -884,10 +964,15 @@
           ]
         },
         {
-          "slug": "programme-and-project-management",
-          "name": "Programme and project management",
+          "slug": "programme-project-and-operational-management",
+          "name": "Programme, project and operational management",
           "description": "Planning, coordinating and delivering projects effectively within defined scope, time and resource constraints, while managing risk and quality.",
           "skills": [
+            {
+              "slug": "operational-planning",
+              "name": "Operational planning",
+              "description": "Ability to plan and coordinate activities, resources, responsibilities and timelines to ensure the effective delivery, operation and continuity of services, systems or organisational activities."
+            },
             {
               "slug": "project-scoping-and-setting-realistic-goals",
               "name": "Project scoping and setting realistic goals",
@@ -899,8 +984,8 @@
               "description": "Knowledge of the frameworks, processes and best practices that guide how a project is planned, executed, monitored and evaluated."
             },
             {
-              "slug": "budget-management",
-              "name": "Budget management",
+              "slug": "finance-and-budget-management",
+              "name": "Finance and budget management",
               "description": "Ability to plan, allocate, monitor and control financial resources to ensure that activities are delivered within budget while meeting objectives."
             },
             {
@@ -924,14 +1009,9 @@
               "description": "Ability to effectively navigate and manage sudden, unexpected situations (crisis) and significant transformations (change) within an organisation or project."
             },
             {
-              "slug": "event-management",
-              "name": "Event management",
+              "slug": "event-organisation-and-management",
+              "name": "Event organisation and management",
               "description": "Ability to plan, organise and execute events efficiently, ensuring that all aspects are well-coordinated and meet the goals of the event."
-            },
-            {
-              "slug": "stakeholder-management",
-              "name": "Stakeholder management",
-              "description": "Ability to manage expectations of different stakeholders (e.g. partners and PIs), negotiation between partner needs and RSE practicalities."
             },
             {
               "slug": "content-and-knowledge-management",
@@ -939,24 +1019,9 @@
               "description": "Ability to organise, store, share and leverage information and resources within an organisation or community effectively making it easily accessible, well-documented and utilised in decision-making, problem-solving and innovation."
             },
             {
-              "slug": "meeting-chairing-and-management",
-              "name": "Meeting chairing and management",
-              "description": "Ability to lead and facilitate meetings effectively, ensuring they are well-organised, productive, achieve their objectives and encourage respectful and active participant engagement."
-            },
-            {
-              "slug": "understanding-institutional-bureaucracy-or-politics",
-              "name": "Understanding institutional bureaucracy or politics",
-              "description": "Ability to navigate and make sense of the complex structures, rules, power dynamics and interpersonal relationships within academic institutions."
-            },
-            {
               "slug": "gathering-and-understanding-stakeholder-requirements",
               "name": "Gathering and understanding stakeholder requirements",
               "description": "Ability to actively listen to and engage with users, funders and other stakeholders to identify their needs, expectations and constraints - including asking the right questions, clarifying assumptions and documenting requirements in a way that can guide project planning and delivery."
-            },
-            {
-              "slug": "stakeholder-and-user-engagement",
-              "name": "Stakeholder and user engagement",
-              "description": "Building and maintaining positive relationships with stakeholders or users by communicating clearly, understanding their needs, involving them in the process, gathering feedback and providing value and ensuring satisfaction with the final product or service."
             }
           ]
         },
@@ -966,8 +1031,8 @@
           "description": "Setting direction, inspiring others and making strategic decisions that align people and projects with broader institutional or organisational goals.",
           "skills": [
             {
-              "slug": "longterm-strategic-planning",
-              "name": "Long-term strategic planning",
+              "slug": "strategic-planning",
+              "name": "Strategic planning",
               "description": "Ability to do horizon scanning (identify emerging trends, technologies, risks and opportunities and anticipate their impact on research) in order to develop a roadmap for an organisation or initiative's future direction over an extended period of time."
             },
             {
@@ -978,7 +1043,7 @@
             {
               "slug": "motivation-and-inspiration",
               "name": "Motivation and inspiration",
-              "description": "Ability to encourage, energise, and empower others to take action, pursue goals, or strive for continuous improvement"
+              "description": "Ability to encourage, energise, and empower oneself and others to take action, pursue goals, or strive for continuous improvement"
             },
             {
               "slug": "business-development-and-grant-proposal-writing",
@@ -1004,6 +1069,11 @@
               "slug": "starting-an-organisation",
               "name": "Starting an organisation",
               "description": "Conceive, establish and formally structure a new entity, including defining its mission and scope, setting up governance and operational processes, securing resources, and ensuring legal, financial, and technical foundations are in place"
+            },
+            {
+              "slug": "understanding-institutional-bureaucracy-or-politics",
+              "name": "Understanding institutional bureaucracy or politics",
+              "description": "Ability to navigate and make sense of the complex structures, rules, power dynamics and interpersonal relationships within academic institutions."
             }
           ]
         }

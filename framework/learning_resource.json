@@ -1,1 +1,2106 @@
-[{"name": "GitHub Tooling for Agile - University of Manchester", "slug": "github-tooling-for-agile-university-of-manchester", "language": "en", "url": "https://uomresearchit.github.io/Course2-GitHub-Tooling-For-Agile", "provider": "the-university-of-manchester", "description": ""}, {"name": "SHAREing Training Catalogue", "slug": "shareing-training-catalogue", "language": "en", "url": "https://shareing-dri.github.io/training/external-training-menu", "provider": "shareing", "description": "Training opportunities in HPC, AI, research software engineering, programming, performance optimisation, and related topics."}, {"name": "Green Digital Certificate", "slug": "green-digital-certificate", "language": "en", "url": "https://greendigitalcertificate.inco-group.co", "provider": "inco-academy", "description": ""}, {"name": "IFGICT Green IT Certification", "slug": "ifgict-green-it-certification", "language": "en", "url": "https://ifgict.org/green-it-certification", "provider": "ifgict", "description": ""}, {"name": "Postgraduate Certificate in Green Software Engineering", "slug": "postgraduate-certificate-in-green-software-engineering", "language": "en", "url": "https://www.lsib.co.uk/courses/course/postgraduate-certificate-in-green-software-engineering-2752329", "provider": "london-school-of-international-business", "description": ""}, {"name": "Green Coding Training Courses", "slug": "green-coding-training-courses", "language": "en", "url": "https://www.green-coding.io/services/workshops-and-trainings", "provider": "green-coding-solutions-gmbh", "description": ""}, {"name": "Driving Digital Sustainability", "slug": "driving-digital-sustainability", "language": "en", "url": "https://www.jisc.ac.uk/training/driving-digital-sustainability", "provider": "jisc", "description": ""}, {"name": "Carbon Literacy", "slug": "carbon-literacy", "language": "en", "url": "https://carbonliteracy.com/become-carbon-literate", "provider": "the-carbon-literacy-trust", "description": ""}, {"name": "Responsible AI Risk Register", "slug": "responsible-ai-risk-register", "language": "en", "url": "https://github.com/jshng-glasgow/Responsible-AI-Risk-Register", "provider": "institute-for-research-software", "description": "A community-maintained register of risks associated with the use of AI in Research Software Engineering, maintained by the Institute for Research Software's Responsible AI Study Group."}, {"name": "SPARKHub Training and Guidance", "slug": "sparkhub-training-and-guidance", "language": "en", "url": "https://sparkhub.eu/training-and-guidance/", "provider": "sparkhub", "description": ""}, {"name": "Principles of Sustainable Software Engineering", "slug": "principles-of-sustainable-software-engineering", "language": "en", "url": "https://learn.microsoft.com/en-us/training/modules/sustainable-software-engineering-overview/", "provider": "microsoft-learn", "description": ""}, {"name": "Green Software use on HPC", "slug": "green-software-use-on-hpc", "language": "en", "url": "https://carpentries-incubator.github.io/green-software-hpc/", "provider": "the-carpentries", "description": ""}, {"name": "The Software Organisational Framework for Technology", "slug": "the-software-organisational-framework-for-technology", "language": "en", "url": "http://grnsft.org/mov-plat-soft-essentials", "provider": "green-software-foundation", "description": ""}, {"name": "Green Software Practitioner", "slug": "green-software-practitioner", "language": "en", "url": "https://learn.greensoftware.foundation/", "provider": "green-software-foundation", "description": ""}, {"name": "Sustainable Computing in Science", "slug": "sustainable-computing-in-science", "language": "en", "url": "https://www.ebi.ac.uk/training/online/courses/sustainable-computing-in-science/", "provider": "embl-ebi", "description": ""}, {"name": "Advocacy for Sustainable Research", "slug": "advocacy-for-sustainable-research", "language": "en", "url": "https://kirstypringle.github.io/advocacy-for-sustainable-research/", "provider": "institute-for-research-software", "description": ""}, {"name": "Exploring the Experiences of Marginalised Groups in Research Software Careers: Preliminary Findings", "slug": "exploring-the-experiences-of-marginalised-groups-in-research-software-careers-preliminary-findings", "language": "en", "url": "https://doi.org/10.71535/fb0b1101-0202-4250-8309-6f57cb82b99e", "provider": "institute-for-research-software", "description": "Report on how experiences of discrimination influence career decisions; how precarity in UK academia shapes career and\nprofessional identity; and how confidence in RSE skills is a protective factor in the workplace"}, {"name": "Equity, Diversity, Inclusivity and Accessibility in Research Software Engineering: Guidelines for Making a Difference", "slug": "equity-diversity-inclusivity-and-accessibility-in-research-software-engineering-guidelines-for-making-a-difference", "language": "en", "url": "https://doi.org/10.71535/1be8e290-4f1c-48d4-b58c-edf4db1047b3", "provider": "institute-for-research-software", "description": "Report sharing background on the author's research with members of the UK RSE community with marginalised identities, outlining components and criticisms of EDIA initiatives, and offering approaches they believe most likely to lead to improved equity in RSE specifically and in Science, Technology, Engineering and Mathematics (STEM) more broadly."}, {"name": "Research Community Management 101 - Part Two - Video Recording", "slug": "research-community-management-101-part-two-video-recording", "language": "en", "url": "https://youtu.be/Nz2A_O_XSPQ", "provider": "rcm-cooperative", "description": "Public recording of Research Community Management 101 - Part Two, covering community maturation and engagement strategies, from planning participation levels to mapping your community and prioritising next steps for sustainable growth"}, {"name": "Research Community Management 101 - Part One - Video Recording", "slug": "research-community-management-101-part-one-video-recording", "language": "en", "url": "https://youtu.be/2DOujzudzB4", "provider": "rcm-cooperative", "description": "Public recording of Research Community Management 101 - Part One, covering the foundations of research community management, including key roles, skills frameworks, and a reflective activity to map your own competencies and those of your community"}, {"name": "Research Community Management 101 - Part One & Part Two - Presentation", "slug": "research-community-management-101-part-one-part-two-presentation", "language": "en", "url": "https://zenodo.org/records/20128621", "provider": "rcm-cooperative", "description": "Slides for RCM 101 Part One and Part Two sessions"}, {"name": "Open Leadership in Practice: building open initiatives - Presentation", "slug": "open-leadership-in-practice-building-open-initiatives-presentation", "language": "en", "url": "https://doi.org/10.5281/zenodo.20642495", "provider": "ols", "description": "Slides from Open Leadership in Practice session, including reflections by Seun Olufemi on building Bioinformatics Outreach Nigeria"}, {"name": "Open Leadership in Practice - Video Recording", "slug": "open-leadership-in-practice-video-recording", "language": "en", "url": "https://youtu.be/ZkLhWx4W-nY", "provider": "ols", "description": "Public recording of Leadership in Practice session, including reflections by Sarah Gibson and Seun Olufemi"}, {"name": "Tools for Open Collaboration: Contribution Guidelines and CoC - Video Recording", "slug": "tools-for-open-collaboration-contribution-guidelines-and-coc-video-recording", "language": "en", "url": "https://youtu.be/ufE9XyDoQDs", "provider": "ols", "description": "Public recording, covering ways to develop Contribution Guidelines for an open project and how to define and use a Code of Conduct for Open Collaboration"}, {"name": "Tools for Open Collaboration: Contribution Guidelines and CoC - Presentation", "slug": "tools-for-open-collaboration-contribution-guidelines-and-coc-presentation", "language": "en", "url": "https://doi.org/10.5281/zenodo.20146883", "provider": "ols", "description": "Tools for Open Collaboration slides, covering ways to develop Contribution Guidelines for an open project and how to define and use a Code of Conduct for Open Collaboration"}, {"name": "Tools for Open Collaboration: Licences & READMEs - Video Recording", "slug": "tools-for-open-collaboration-licences-readmes-video-recording", "language": "en", "url": "https://youtu.be/OkK2TDnFwc8", "provider": "ols", "description": "Public recording of Tools for Open Collaboration, covering different licences types and how to prepare a READme for your own project"}, {"name": "Tools for Open Collaboration: Licences & READMEs - Presentation", "slug": "tools-for-open-collaboration-licences-readmes-presentation", "language": "en", "url": "https://doi.org/10.5281/zenodo.20155912", "provider": "ols", "description": "Tools for Open Collaboration slides, covering different licences types and how to prepare a READme for your own project"}, {"name": "Tooling for Project Design - Video Recording", "slug": "tooling-for-project-design-video-recording", "language": "en", "url": "https://youtu.be/Fvltq5zwByo", "provider": "ols", "description": "Public recording for Tooling for Project Design session, covering Open Canvas and roadmapping techniques for project management"}, {"name": "Tooling for Project Design - Presentation", "slug": "tooling-for-project-design-presentation", "language": "en", "url": "https://doi.org/10.5281/zenodo.20921729", "provider": "ols", "description": "Presentation slides for Tooling for Project Design session, covering Open Canvas and roadmapping techniques for project management"}, {"name": "Open Science Essentials - Presentation", "slug": "open-science-essentials-presentation", "language": "en", "url": "https://doi.org/10.5281/zenodo.20920869", "provider": "ols", "description": "Presentation slides for Open Science session, covering an introduction to Open Science definitions and frameworks, Open Data work and introduction to FAIR Data"}, {"name": "Open Science Essentials - Video Recording", "slug": "open-science-essentials-video-recording", "language": "en", "url": "https://youtu.be/8lZCuOMOGHw", "provider": "ols", "description": "Public recording for Open Science session, covering an introduction to Open Science definitions and frameworks, Open Data work and introduction to FAIR Data"}, {"name": "What is Open Source Software (OSS)?", "slug": "what-is-open-source-software-oss", "language": "en", "url": "https://github.com/resources/articles/what-is-open-source-software", "provider": "github", "description": ""}, {"name": "What is Authorization and Access Control?", "slug": "what-is-authorization-and-access-control", "language": "en", "url": "https://www.icann.org/en/blogs/details/what-is-authorization-and-access-control-2-12-2015-en", "provider": "", "description": ""}, {"name": "What are Metadata Standards - DCC", "slug": "what-are-metadata-standards-dcc", "language": "en", "url": "https://www.dcc.ac.uk/guidance/briefing-papers/standards-watch-papers/what-are-metadata-standards", "provider": "dcc", "description": ""}, {"name": "WebAIM Accessibility Resources", "slug": "webaim-accessibility-resources", "language": "en", "url": "https://webaim.org/articles/", "provider": "webaim", "description": ""}, {"name": "Version Control with Git", "slug": "version-control-with-git", "language": "en", "url": "https://swcarpentry.github.io/git-novice", "provider": "software-carpentry", "description": ""}, {"name": "Version Control for Data - The Turing Way", "slug": "version-control-for-data-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/vcs/vcs-data/", "provider": "the-turing-way", "description": ""}, {"name": "Version Control - The Turing Way", "slug": "version-control-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/vcs/", "provider": "the-turing-way", "description": ""}, {"name": "Using Databases and SQL", "slug": "using-databases-and-sql", "language": "en", "url": "https://swcarpentry.github.io/sql-novice-survey", "provider": "software-carpentry", "description": ""}, {"name": "Agile Fundamentals - University of Manchester", "slug": "agile-fundamentals-university-of-manchester", "language": "en", "url": "https://uomresearchit.github.io/Agile-Fundamentals-Training", "provider": "the-university-of-manchester", "description": ""}, {"name": "Understanding neurodiversity", "slug": "understanding-neurodiversity", "language": "en", "url": "https://www.acas.org.uk/neurodiversity-at-work", "provider": "acas", "description": ""}, {"name": "UKRI's guide to applying for funding", "slug": "ukris-guide-to-applying-for-funding", "language": "en", "url": "https://www.ukri.org/apply-for-funding/", "provider": "uk-research-and-innovation-ukri", "description": ""}, {"name": "UK research funding model", "slug": "uk-research-funding-model", "language": "en", "url": "https://www.universitiesuk.ac.uk/what-we-do/policy-and-research/publications/features/research-and-innovation-facts-and/funding", "provider": "", "description": ""}, {"name": "Tuesday Tools & Techniques for High Performance Computing", "slug": "tuesday-tools-techniques-for-high-performance-computing", "language": "en", "url": "https://scicomp.aalto.fi/training/scip/ttt4hpc-2024/", "provider": "coderefinery", "description": ""}, {"name": "TLDRLegal", "slug": "tldrlegal", "language": "en", "url": "https://www.tldrlegal.com/", "provider": "tldrlegal", "description": ""}, {"name": "Tidy Data for Librarians", "slug": "tidy-data-for-librarians", "language": "en", "url": "https://librarycarpentry.github.io/lc-spreadsheets/", "provider": "library-carpentry", "description": ""}, {"name": "The Unix Shell - Software Carpentry", "slug": "the-unix-shell-software-carpentry", "language": "en", "url": "https://swcarpentry.github.io/shell-novice/", "provider": "software-carpentry", "description": ""}, {"name": "The Unix Shell - Library Carpentry", "slug": "the-unix-shell-library-carpentry", "language": "en", "url": "https://librarycarpentry.github.io/lc-shell/", "provider": "library-carpentry", "description": ""}, {"name": "The Turing Way handbook", "slug": "the-turing-way-handbook", "language": "en", "url": "https://book.the-turing-way.org/community-handbook/community-handbook/", "provider": "the-turing-way", "description": ""}, {"name": "The FAIR Principles - The Turing Way", "slug": "the-fair-principles-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-fair/", "provider": "the-turing-way", "description": ""}, {"name": "The Culture Map by Erin Meyer", "slug": "the-culture-map-by-erin-meyer", "language": "en", "url": "https://erinmeyer.com/books/the-culture-map/", "provider": "erin-meyer", "description": ""}, {"name": "The benefits of mindfulness and five common myths surrounding it", "slug": "the-benefits-of-mindfulness-and-five-common-myths-surrounding-it", "language": "en", "url": "https://www.open.edu/openlearn/health-sports-psychology/mental-health/the-benefits-mindfulness-and-five-common-myths-surrounding-it", "provider": "open-university", "description": ""}, {"name": "The Art of Multiprocessor Programming", "slug": "the-art-of-multiprocessor-programming", "language": "en", "url": "https://www.cs.sfu.ca/~ashriram/Courses/CS431/assets/distrib/AMP.pdf", "provider": "", "description": ""}, {"name": "Thanks for the Feedback", "slug": "thanks-for-the-feedback", "language": "en", "url": "https://www.stoneandheen.com/thanks-feedback", "provider": "stone-and-heen", "description": ""}, {"name": "Teaching tech together", "slug": "teaching-tech-together", "language": "en|es", "url": "https://teachtogether.tech/", "provider": "greg-wilson", "description": ""}, {"name": "Task Management for Humans as Self Care: Summary and Setup", "slug": "task-management-for-humans-as-self-care-summary-and-setup", "language": "en", "url": "https://carpentries-incubator.github.io/task-management/", "provider": "the-carpentries", "description": ""}, {"name": "Task management (Wikipedia)", "slug": "task-management-wikipedia", "language": "en", "url": "https://en.wikipedia.org/wiki/Task_management", "provider": "wikipedia", "description": ""}, {"name": "SQL", "slug": "sql", "language": "en", "url": "https://librarycarpentry.github.io/lc-sql/", "provider": "library-carpentry", "description": ""}, {"name": "Social Media for Research Communications — The Turing Way", "slug": "social-media-for-research-communications-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/communication/social-media", "provider": "the-turing-way", "description": ""}, {"name": "Social coding and open software", "slug": "social-coding-and-open-software", "language": "en", "url": "https://coderefinery.github.io/social-coding/", "provider": "coderefinery", "description": ""}, {"name": "Shared documents and constructive collaboration", "slug": "shared-documents-and-constructive-collaboration", "language": "en", "url": "https://www.open.edu/openlearn/education-development/shared-documents-and-constructive-collaboration", "provider": "open-university", "description": ""}, {"name": "Scientific Python Development Guide", "slug": "scientific-python-development-guide", "language": "en", "url": "https://learn.scientific-python.org/development/", "provider": "scientific-python-library-development-guide", "description": ""}, {"name": "RSQKit", "slug": "rsqkit", "language": "en", "url": "https://everse.software/RSQKit/", "provider": "everse", "description": ""}, {"name": "rOpenSci packages", "slug": "ropensci-packages", "language": "en", "url": "https://devguide.ropensci.org/", "provider": "ropensci", "description": ""}, {"name": "Research Software Engineering Sheffield - Deep Learning", "slug": "research-software-engineering-sheffield-deep-learning", "language": "en", "url": "https://rse.shef.ac.uk/training/deeplearning/", "provider": "university-of-sheffield", "description": ""}, {"name": "Research Software Alliance (ReSA)", "slug": "research-software-alliance-resa", "language": "en", "url": "https://www.researchsoft.org/resource/resa-resources/", "provider": "", "description": ""}, {"name": "Reproducible research software development using Python (using ML example)", "slug": "reproducible-research-software-development-using-python-using-ml-example", "language": "en", "url": "https://coderefinery.github.io/reproducible-python-ml/", "provider": "coderefinery", "description": ""}, {"name": "Reproducible research software development using Python", "slug": "reproducible-research-software-development-using-python", "language": "en", "url": "https://coderefinery.github.io/reproducible-python/", "provider": "coderefinery", "description": ""}, {"name": "Reproducible research", "slug": "reproducible-research", "language": "en", "url": "https://coderefinery.github.io/reproducible-research/", "provider": "coderefinery", "description": ""}, {"name": "Reference Management: a Practical Guide", "slug": "reference-management-a-practical-guide", "language": "en", "url": "https://subjectguides.york.ac.uk/reference-management/intro", "provider": "university-of-york", "description": ""}, {"name": "RedHat Open Source Project Health Checklist", "slug": "redhat-open-source-project-health-checklist", "language": "en", "url": "https://www.redhat.com/en/resources/open-source-project-health-checklist", "provider": "redhat", "description": ""}, {"name": "RedHat Cluster Suite", "slug": "redhat-cluster-suite", "language": "en", "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/5/html/cluster_suite_overview/index", "provider": "redhat", "description": ""}, {"name": "RDMkit", "slug": "rdmkit", "language": "en", "url": "https://rdmkit.elixir-europe.org/", "provider": "elixir-europe", "description": ""}, {"name": "R para Análisis Científicos Reproducibles", "slug": "r-para-anlisis-cientficos-reproducibles", "language": "es", "url": "https://swcarpentry.github.io/r-novice-gapminder-es", "provider": "software-carpentry", "description": ""}, {"name": "R Foundation", "slug": "r-foundation", "language": "en", "url": "https://www.r-project.org/foundation/", "provider": "", "description": ""}, {"name": "R for Reproducible Scientific Analysis", "slug": "r-for-reproducible-scientific-analysis", "language": "en", "url": "https://swcarpentry.github.io/r-novice-gapminder", "provider": "software-carpentry", "description": ""}, {"name": "Python Software Foundation", "slug": "python-software-foundation", "language": "en", "url": "https://www.python.org/psf-landing/", "provider": "", "description": ""}, {"name": "Python Progression: Moving Beyond the Basics", "slug": "python-progression-moving-beyond-the-basics", "language": "en", "url": "https://coderefinery.github.io/python-progression/", "provider": "coderefinery", "description": ""}, {"name": "pyOpenSci packages", "slug": "pyopensci-packages", "language": "en", "url": "https://www.pyopensci.org/python-package-guide/index.html", "provider": "pyopensci", "description": ""}, {"name": "PTP Public Speaking courses", "slug": "ptp-public-speaking-courses", "language": "en", "url": "https://www.ptp.co.uk/training-courses/personal-development-training/public-speaking/", "provider": "ptp", "description": ""}, {"name": "Project Organization and Management for Genomics", "slug": "project-organization-and-management-for-genomics", "language": "en", "url": "https://datacarpentry.github.io/organization-genomics", "provider": "data-carpentry", "description": ""}, {"name": "Project Documentation - The Turing Way", "slug": "project-documentation-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/code-documentation/code-documentation-project", "provider": "the-turing-way", "description": ""}, {"name": "Programming with R", "slug": "programming-with-r", "language": "en", "url": "https://swcarpentry.github.io/r-novice-inflammation/", "provider": "software-carpentry", "description": ""}, {"name": "Programming with Python", "slug": "programming-with-python", "language": "en", "url": "https://swcarpentry.github.io/python-novice-inflammation", "provider": "software-carpentry", "description": ""}, {"name": "Programming with MATLAB", "slug": "programming-with-matlab", "language": "en", "url": "https://swcarpentry.github.io/matlab-novice-inflammation", "provider": "software-carpentry", "description": ""}, {"name": "Presenting Posters and Conference Talks - The Turing Way", "slug": "presenting-posters-and-conference-talks-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/communication/presentations", "provider": "the-turing-way", "description": ""}, {"name": "Plotting and Programming in Python", "slug": "plotting-and-programming-in-python", "language": "en", "url": "https://swcarpentry.github.io/python-novice-gapminder/", "provider": "software-carpentry", "description": ""}, {"name": "Parallelization and workflows", "slug": "parallelization-and-workflows", "language": "en", "url": "https://coderefinery.github.io/TTT4HPC_parallel_workflows/", "provider": "coderefinery", "description": ""}, {"name": "Parallel scaling guide", "slug": "parallel-scaling-guide", "language": "en", "url": "https://rc-docs.mines.edu/pages/user_guides/Parallel_Scaling_Guide.html", "provider": "", "description": ""}, {"name": "Parallel and High Performance Computing ", "slug": "parallel-and-high-performance-computing", "language": "en", "url": "https://www.manning.com/books/parallel-and-high-performance-computing", "provider": "", "description": ""}, {"name": "Outlining the structure of your open source software project", "slug": "outlining-the-structure-of-your-open-source-software-project", "language": "en", "url": "https://www.cncf.io/blog/2023/04/03/outlining-the-structure-of-your-open-source-software-project/", "provider": "", "description": ""}, {"name": "other community management programs", "slug": "other-community-management-programs", "language": "en", "url": "https://www.google.com/search?q=research+community+management+programmes+near+me", "provider": "", "description": ""}, {"name": "Optimize Athena performance", "slug": "optimize-athena-performance", "language": "en", "url": "https://docs.aws.amazon.com/athena/latest/ug/performance-tuning.html", "provider": "aws", "description": ""}, {"name": "OpenRefine", "slug": "openrefine", "language": "en", "url": "https://librarycarpentry.github.io/lc-open-refine/", "provider": "library-carpentry", "description": ""}, {"name": "Open Source Software (OSS) foundations", "slug": "open-source-software-oss-foundations", "language": "en", "url": "https://som-research.github.io/OSSFoundations/#/", "provider": "", "description": ""}, {"name": "Open source project culture and practices", "slug": "open-source-project-culture-and-practices", "language": "en", "url": "https://www.redhat.com/en/blog/open-source-culture-9-core-principles-and-values", "provider": "redhat", "description": ""}, {"name": "OLS Lesson", "slug": "ols-lesson", "language": "en", "url": "https://we-are-ols.org/open-science-training.html", "provider": "ols", "description": ""}, {"name": "Often offered by university libraries", "slug": "often-offered-by-university-libraries", "language": "en", "url": "https://www.google.com/search?q=university+library+courses+near+me", "provider": "", "description": ""}, {"name": "NVIDIA Deep Learning Institute", "slug": "nvidia-deep-learning-institute", "language": "en", "url": "https://www.nvidia.com/en-us/training/", "provider": "nvidia", "description": ""}, {"name": "Modular code development type-along", "slug": "modular-code-development-type-along", "language": "en", "url": "https://coderefinery.github.io/modular-type-along/", "provider": "coderefinery", "description": ""}, {"name": "Modular code development", "slug": "modular-code-development", "language": "en", "url": "http://cicero.xyz/v3/remark/0.14.0/github.com/coderefinery/modular-code-development/master/talk.md", "provider": "coderefinery", "description": ""}, {"name": "Model Cards for Model Reporting", "slug": "model-cards-for-model-reporting", "language": "en", "url": "https://arxiv.org/pdf/1810.03993", "provider": "mitchel-m-et-al", "description": ""}, {"name": "Mixed Martial Arts: Interfacing Fortran, C, C++, and Python", "slug": "mixed-martial-arts-interfacing-fortran-c-c-plus-plus-and-python", "language": "en", "url": "https://coderefinery.github.io/mma/", "provider": "coderefinery", "description": ""}, {"name": "Missions: A Beginner's guide", "slug": "missions-a-beginners-guide", "language": "en", "url": "https://www.ucl.ac.uk/bartlett/sites/bartlett/files/iipp_policy_brief_09_missions_a_beginners_guide.pdf", "provider": "", "description": ""}, {"name": "Mini toolkit - code review anxiety workbook", "slug": "mini-toolkit-code-review-anxiety-workbook", "language": "en", "url": "https://developer-success-lab.gitbook.io/code-review-anxiety-workbook-1/part-three-mini-code-review-anxiety-toolkit/mini-toolkit", "provider": "code-review-anxiety-workbook", "description": ""}, {"name": "MetaDocencia builds its governance collaboratively", "slug": "metadocencia-builds-its-governance-collaboratively", "language": "es", "url": "https://www.metadocencia.org/post/gobernanza-colaborativa/", "provider": "metadocencia", "description": ""}, {"name": "Mental Health, Free courses - Open University", "slug": "mental-health-free-courses-open-university", "language": "en", "url": "https://www.open.edu/openlearn/body-mind/all-content?filter=date/grid/201/freecourses/all/all/all/all", "provider": "open-university", "description": ""}, {"name": "Linux Foundation", "slug": "linux-foundation", "language": "en", "url": "https://training.linuxfoundation.org/resources/free-courses/", "provider": "", "description": ""}, {"name": "Licensing - The Turing Way", "slug": "licensing-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/licensing", "provider": "the-turing-way", "description": ""}, {"name": "Library Carpentry: Introduction to Regular Expressions", "slug": "library-carpentry-introduction-to-regular-expressions", "language": "en", "url": "https://librarycarpentry.github.io/lc-data-intro/01-regular-expressions.html", "provider": "library-carpentry", "description": ""}, {"name": "Library Carpentry - Data Cleaning", "slug": "library-carpentry-data-cleaning", "language": "en", "url": "https://librarycarpentry.github.io/lc-open-refine/", "provider": "library-carpentry", "description": ""}, {"name": "Leadership and followership", "slug": "leadership-and-followership", "language": "en", "url": "https://www.open.edu/openlearn/education-development/learning/leadership-and-followership/content-section-overview?active-tab=description-tab", "provider": "open-university", "description": ""}, {"name": "La Terminal de Unix", "slug": "la-terminal-de-unix", "language": "es", "url": "https://swcarpentry.github.io/shell-novice-es", "provider": "software-carpentry", "description": ""}, {"name": "Know your legal and ethical responsibilities", "slug": "know-your-legal-and-ethical-responsibilities", "language": "en", "url": "https://www.uwe.ac.uk/study/library/research-support/manage-your-research-data/planning-your-project/know-your-legal-and-ethical-responsibilities", "provider": "uwe-bristol", "description": ""}, {"name": "Kaggle - Data Cleaning", "slug": "kaggle-data-cleaning", "language": "en", "url": "https://www.kaggle.com/learn/data-cleaning", "provider": "kaggle", "description": ""}, {"name": "Jupyter Project", "slug": "jupyter-project", "language": "en", "url": "https://jupyter.org/", "provider": "", "description": ""}, {"name": "Jupyter notebooks", "slug": "jupyter-notebooks", "language": "en", "url": "https://coderefinery.github.io/jupyter", "provider": "coderefinery", "description": ""}, {"name": "Introduction to Working with Data (Regular Expressions)", "slug": "introduction-to-working-with-data-regular-expressions", "language": "en", "url": "https://librarycarpentry.github.io/lc-data-intro/", "provider": "library-carpentry", "description": ""}, {"name": "Introduction to Web Accessibility", "slug": "introduction-to-web-accessibility", "language": "en", "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/", "provider": "w3c", "description": ""}, {"name": "Introduction to version control", "slug": "introduction-to-version-control", "language": "en", "url": "https://coderefinery.github.io/git-intro/", "provider": "coderefinery", "description": ""}, {"name": "Introduction to the Command Line for Genomics", "slug": "introduction-to-the-command-line-for-genomics", "language": "en", "url": "https://datacarpentry.github.io/shell-genomics/", "provider": "data-carpentry", "description": ""}, {"name": "Introduction to R for Librarians", "slug": "introduction-to-r-for-librarians", "language": "en", "url": "https://librarycarpentry.github.io/lc-r/", "provider": "library-carpentry", "description": ""}, {"name": "Introduction to R for Geospatial Data", "slug": "introduction-to-r-for-geospatial-data", "language": "en", "url": "https://datacarpentry.github.io/r-intro-geospatial", "provider": "data-carpentry", "description": ""}, {"name": "Introduction to Python for Librarians", "slug": "introduction-to-python-for-librarians", "language": "en", "url": "https://librarycarpentry.github.io/lc-python-intro/", "provider": "library-carpentry", "description": ""}, {"name": "Introduction to parallel programming by the Carpentries", "slug": "introduction-to-parallel-programming-by-the-carpentries", "language": "en", "url": "https://carpentries-incubator.github.io/lesson-parallel-python/introduction.html", "provider": "the-carpentries", "description": ""}, {"name": "Introduction to Parallel Computing", "slug": "introduction-to-parallel-computing", "language": "en", "url": "https://dehesa.unex.es/server/api/core/bitstreams/c697d0af-8091-47a3-92fe-9ddd7233f9ff/content", "provider": "", "description": ""}, {"name": "Introduction to Machine Learning with Scikit Learn", "slug": "introduction-to-machine-learning-with-scikit-learn", "language": "en", "url": "https://carpentries-incubator.github.io/machine-learning-novice-sklearn/", "provider": "the-carpentries", "description": ""}, {"name": "Introduction to good practices in research software development by the Carpentries", "slug": "introduction-to-good-practices-in-research-software-development-by-the-carpentries", "language": "en", "url": "https://carpentries-incubator.github.io/good-practices-lesson/instructor/index.html", "provider": "the-carpentries", "description": ""}, {"name": "Introduction to Git", "slug": "introduction-to-git", "language": "en", "url": "https://librarycarpentry.github.io/lc-git/", "provider": "library-carpentry", "description": ""}, {"name": "Introduction to Geospatial Raster and Vector Data with R", "slug": "introduction-to-geospatial-raster-and-vector-data-with-r", "language": "en", "url": "https://datacarpentry.github.io/r-raster-vector-geospatial", "provider": "data-carpentry", "description": ""}, {"name": "Introduction to Geospatial Concepts", "slug": "introduction-to-geospatial-concepts", "language": "en", "url": "https://datacarpentry.github.io/organization-geospatial/", "provider": "data-carpentry", "description": ""}, {"name": "Introduction to deep learning by The Carpentries", "slug": "introduction-to-deep-learning-by-the-carpentries", "language": "en", "url": "https://carpentries-lab.github.io/deep-learning-intro/", "provider": "the-carpentries", "description": ""}, {"name": "Introduction to Data for Archivists", "slug": "introduction-to-data-for-archivists", "language": "en", "url": "https://librarycarpentry.github.io/lc-data-intro-archives/", "provider": "library-carpentry", "description": ""}, {"name": "Introduction to Cloud Computing for Genomics", "slug": "introduction-to-cloud-computing-for-genomics", "language": "en", "url": "https://datacarpentry.github.io/cloud-genomics", "provider": "data-carpentry", "description": ""}, {"name": "Introducing Computational Thinking ", "slug": "introducing-computational-thinking", "language": "en", "url": "https://librarycarpentry.github.io/lc-computational-thinking/", "provider": "library-carpentry", "description": ""}, {"name": "Intro to R and RStudio for Genomics", "slug": "intro-to-r-and-rstudio-for-genomics", "language": "en", "url": "https://datacarpentry.github.io/genomics-r-intro/", "provider": "data-carpentry", "description": ""}, {"name": "Interviews with end-users of the software", "slug": "interviews-with-end-users-of-the-software", "language": "en", "url": "https://www.nngroup.com/articles/user-interviews/", "provider": "nngroup", "description": ""}, {"name": "Intermediate Research Software Development Skills (Python)", "slug": "intermediate-research-software-development-skills-python", "language": "en", "url": "https://carpentries-incubator.github.io/python-intermediate-development/", "provider": "software-carpentry", "description": ""}, {"name": "Improv, yes-and exercise", "slug": "improv-yes-and-exercise", "language": "en", "url": "https://www.radicalagreement.com/post/yes-and-and-improv-teamwork", "provider": "", "description": ""}, {"name": "Image Processing with Python", "slug": "image-processing-with-python", "language": "en", "url": "https://datacarpentry.github.io/image-processing/", "provider": "data-carpentry", "description": ""}, {"name": "HPC Resources: RAM, CPUs/GPUs, I/O", "slug": "hpc-resources-ram-cpusgpus-io", "language": "en", "url": "https://coderefinery.github.io/TTT4HPC_resource_management/", "provider": "coderefinery", "description": ""}, {"name": "How to write a good application", "slug": "how-to-write-a-good-application", "language": "en", "url": "https://www.ukri.org/councils/esrc/guidance-for-applicants/how-to-write-a-good-application/", "provider": "economic-and-social-research-council-esrc", "description": ""}, {"name": "How to start a nonprofit organisation in the UK", "slug": "how-to-start-a-nonprofit-organisation-in-the-uk", "language": "en", "url": "https://uk.indeed.com/career-advice/starting-new-job/non-profit-organisation-uk", "provider": "", "description": ""}, {"name": "How to say no at work without guilt or conflict", "slug": "how-to-say-no-at-work-without-guilt-or-conflict", "language": "en", "url": "https://www.open.edu/openlearn/education-development/how-say-no-work-without-guilt-or-conflict", "provider": "open-university", "description": ""}, {"name": "How to make good code reviews better", "slug": "how-to-make-good-code-reviews-better", "language": "en", "url": "https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/", "provider": "stack-overflow", "description": ""}, {"name": "How to document your research software", "slug": "how-to-document-your-research-software", "language": "en", "url": "https://coderefinery.github.io/documentation/", "provider": "coderefinery", "description": ""}, {"name": "How to build a skills-based organisation in 5 steps", "slug": "how-to-build-a-skills-based-organisation-in-5-steps", "language": "en", "url": "https://www.muchskills.com/blog/mastering-the-skill-revolution-a-guide-to-becoming-a-skills-based-organisation-in-5-steps", "provider": "", "description": ""}, {"name": "Harvard Business Review Project Management Handbook: How to Launch, Lead, and Sponsor Successful Projects", "slug": "harvard-business-review-project-management-handbook-how-to-launch-lead-and-sponsor-successful-projects", "language": "en", "url": "https://www.amazon.co.uk/Harvard-Business-Project-Management-Handbook/dp/1647821266", "provider": "hbr-handbooks", "description": ""}, {"name": "Handling conflict", "slug": "handling-conflict", "language": "en", "url": "https://third-bit.com/py-rse/teams.html#teams-conflict", "provider": "research-software-engineering-with-python-irving-et-al", "description": ""}, {"name": "Governance in The Turing Way", "slug": "governance-in-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/foreword/governance", "provider": "the-turing-way", "description": ""}, {"name": "Google Machine Learning Crash Course", "slug": "google-machine-learning-crash-course", "language": "en", "url": "https://developers.google.com/machine-learning/crash-course", "provider": "", "description": ""}, {"name": "GitHub's Building Community", "slug": "githubs-building-community", "language": "en", "url": "https://opensource.guide/building-community/", "provider": "open-source-guides", "description": ""}, {"name": "GitHub Documentation", "slug": "github-documentation", "language": "en", "url": "https://docs.github.com/en", "provider": "github", "description": ""}, {"name": "Git branch design", "slug": "git-branch-design", "language": "en", "url": "https://coderefinery.github.io/git-branch-design/", "provider": "coderefinery", "description": ""}, {"name": "GAN Implementation in PyTorch", "slug": "gan-implementation-in-pytorch", "language": "en", "url": "https://www.baeldung.com/cs/pytorch-generative-adversarial-networks", "provider": "", "description": ""}, {"name": "Galaxy Project", "slug": "galaxy-project", "language": "en", "url": "https://galaxyproject.org/", "provider": "", "description": ""}, {"name": "Futures, Foresight and Horizon scanning", "slug": "futures-foresight-and-horizon-scanning", "language": "en", "url": "https://foresightprojects.blog.gov.uk/2018/11/01/futures-foresight-and-horizon-scanning-finding-a-way-forward/", "provider": "uk-government", "description": ""}, {"name": "Funding higher education in Wales", "slug": "funding-higher-education-in-wales", "language": "en|cy", "url": "https://www.medr.cymru/en/funding-for-providers/", "provider": "", "description": ""}, {"name": "Funding higher education in Scotland", "slug": "funding-higher-education-in-scotland", "language": "en|gd", "url": "https://www.sfc.ac.uk/our-funding/university-funding/", "provider": "", "description": ""}, {"name": "Funding higher education in Northern Ireland", "slug": "funding-higher-education-in-northern-ireland", "language": "en", "url": "https://www.economy-ni.gov.uk/articles/higher-education-quality-related-research-qr-funding", "provider": "", "description": ""}, {"name": "Funding higher education in England", "slug": "funding-higher-education-in-england", "language": "en", "url": "https://www.ukri.org/publications/research-england-how-we-fund-higher-education-providers/how-we-fund-higher-education-providers/", "provider": "", "description": ""}, {"name": "Foundations of Astronomical Data Science", "slug": "foundations-of-astronomical-data-science", "language": "en", "url": "https://datacarpentry.github.io/astronomy-python/", "provider": "data-carpentry", "description": ""}, {"name": "Five things you need to know about research data management and the law", "slug": "five-things-you-need-to-know-about-research-data-management-and-the-law", "language": "en", "url": "https://www.dcc.ac.uk/sites/default/files/documents/publications/3amendedFive%20things.....%20(8-Page).pdf", "provider": "dcc", "description": ""}, {"name": "Finding Your Way To R For Data Science", "slug": "finding-your-way-to-r-for-data-science", "language": "en", "url": "https://education.rstudio.com/learn/", "provider": "rstudio", "description": ""}, {"name": "Exploring career mentoring and coaching", "slug": "exploring-career-mentoring-and-coaching", "language": "en", "url": "https://www.open.edu/openlearn/money-business/exploring-career-mentoring-and-coaching/content-section-overview?active-tab=description-tab", "provider": "open-university", "description": ""}, {"name": "Everything you wanted to know about applying for grants but didn't ask", "slug": "everything-you-wanted-to-know-about-applying-for-grants-but-didnt-ask", "language": "en|es", "url": "https://github.com/MetaDocencia/AccesoFinanciacion/blob/main/hidden-curriculum.md", "provider": "metadocencia", "description": ""}, {"name": "Event Organisation Guide", "slug": "event-organisation-guide", "language": "en", "url": "https://event-organisation-guide.readthedocs.io/en/latest/index.html", "provider": "institute-for-research-software", "description": ""}, {"name": "Ethics and law - The Turing Way", "slug": "ethics-and-law-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/ethical-research/law-policy/law-policy-ethics", "provider": "the-turing-way", "description": ""}, {"name": "Ethical and legal issues (University of Oxford)", "slug": "ethical-and-legal-issues-university-of-oxford", "language": "en", "url": "https://researchdata.ox.ac.uk/ethical-and-legal-issues", "provider": "research-data-oxford", "description": ""}, {"name": "Ethical and Legal Issues (University of Liverpool)", "slug": "ethical-and-legal-issues-university-of-liverpool", "language": "en", "url": "https://www.liverpool.ac.uk/library/research-data-management/essentials/ethical-and-legal/", "provider": "university-of-liverpool", "description": ""}, {"name": "Enseñando tecnología en comunidad(Spanish)", "slug": "enseando-tecnologa-en-comunidadspanish", "language": "es", "url": "https://yabellini.github.io/t3es/", "provider": "", "description": ""}, {"name": "El Control de Versiones con Git", "slug": "el-control-de-versiones-con-git", "language": "es", "url": "https://swcarpentry.github.io/git-novice-es", "provider": "software-carpentry", "description": ""}, {"name": "Effective communication in the workplace", "slug": "effective-communication-in-the-workplace", "language": "en", "url": "https://www.open.edu/openlearn/money-business/effective-communication-the-workplace/content-section-overview?active-tab=description-tab", "provider": "open-university", "description": ""}, {"name": "Digital Humanities Climate Coalition Toolkit", "slug": "digital-humanities-climate-coalition-toolkit", "language": "en", "url": "https://sas-dhrh.github.io/dhcc-toolkit/", "provider": "digital-humanities-climate-coalition", "description": ""}, {"name": "Difficult Conversations: How to discuss what matters most", "slug": "difficult-conversations-how-to-discuss-what-matters-most", "language": "en", "url": "https://www.stoneandheen.com/difficult-conversations", "provider": "stone-and-heen", "description": ""}, {"name": "Diataxis Framework", "slug": "diataxis-framework", "language": "en", "url": "https://diataxis.fr/", "provider": "diataxis", "description": ""}, {"name": "Day-to-day working on clusters", "slug": "day-to-day-working-on-clusters", "language": "en", "url": "https://coderefinery.github.io/TTT4HPC_Interactive/", "provider": "coderefinery", "description": ""}, {"name": "Datasheets for Datasets", "slug": "datasheets-for-datasets", "language": "en", "url": "http://dx.doi.org/10.1145/3458723", "provider": "acm-digital-library", "description": ""}, {"name": "Databases and SQL by The Carpentries", "slug": "databases-and-sql-by-the-carpentries", "language": "en", "url": "https://swcarpentry.github.io/sql-novice-survey/", "provider": "the-carpentries", "description": ""}, {"name": "Data Wrangling and Processing for Genomics", "slug": "data-wrangling-and-processing-for-genomics", "language": "en", "url": "https://datacarpentry.github.io/wrangling-genomics/", "provider": "data-carpentry", "description": ""}, {"name": "Data Wranglers: Overview - The Turing Way", "slug": "data-wranglers-overview-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/collaboration/research-infrastructure-roles/data-wrangler", "provider": "the-turing-way", "description": ""}, {"name": "Data visualization using Python", "slug": "data-visualization-using-python", "language": "en", "url": "https://coderefinery.github.io/data-visualization-python/", "provider": "coderefinery", "description": ""}, {"name": "Data Visualisation - The Turing Way", "slug": "data-visualisation-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-visualisation/", "provider": "the-turing-way", "description": ""}, {"name": "Data Organization in Spreadsheets for Social Scientists", "slug": "data-organization-in-spreadsheets-for-social-scientists", "language": "en", "url": "https://datacarpentry.github.io/spreadsheets-socialsci/", "provider": "data-carpentry", "description": ""}, {"name": "Data Organization in Spreadsheets for Ecologists", "slug": "data-organization-in-spreadsheets-for-ecologists", "language": "en", "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "Data Organisation in Spreadsheets - The Turing Way", "slug": "data-organisation-in-spreadsheets-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-spreadsheets", "provider": "the-turing-way", "description": ""}, {"name": "Data Management with SQL for Social Scientists", "slug": "data-management-with-sql-for-social-scientists", "language": "en", "url": "https://datacarpentry.github.io/sql-socialsci/", "provider": "data-carpentry", "description": ""}, {"name": "Data Management with SQL for Ecologists", "slug": "data-management-with-sql-for-ecologists", "language": "en", "url": "https://datacarpentry.github.io/sql-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "Data Management Plans - DCC", "slug": "data-management-plans-dcc", "language": "en", "url": "https://www.dcc.ac.uk/resources/data-management-plans", "provider": "dcc", "description": ""}, {"name": "Data Management Plan - The Turing Way", "slug": "data-management-plan-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-dmp", "provider": "the-turing-way", "description": ""}, {"name": "Data Cleaning with OpenRefine for Social Scientists", "slug": "data-cleaning-with-openrefine-for-social-scientists", "language": "en", "url": "https://datacarpentry.github.io/openrefine-socialsci/", "provider": "data-carpentry", "description": ""}, {"name": "Data Cleaning with OpenRefine for Ecologists", "slug": "data-cleaning-with-openrefine-for-ecologists", "language": "en", "url": "https://datacarpentry.github.io/OpenRefine-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "Data Carpentry - Data Cleaning", "slug": "data-carpentry-data-cleaning", "language": "en", "url": "https://datacarpentry.github.io/OpenRefine-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "Data Analysis and Visualization with R for Social Scientists", "slug": "data-analysis-and-visualization-with-r-for-social-scientists", "language": "en", "url": "https://datacarpentry.github.io/r-socialsci/", "provider": "data-carpentry", "description": ""}, {"name": "Data Analysis and Visualization with Python for Social Scientists", "slug": "data-analysis-and-visualization-with-python-for-social-scientists", "language": "en", "url": "https://datacarpentry.github.io/python-socialsci/", "provider": "data-carpentry", "description": ""}, {"name": "Data Analysis and Visualization in R for Ecologists", "slug": "data-analysis-and-visualization-in-r-for-ecologists", "language": "en", "url": "https://datacarpentry.github.io/R-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "Data Analysis and Visualization in Python for Ecologists", "slug": "data-analysis-and-visualization-in-python-for-ecologists", "language": "en", "url": "https://datacarpentry.github.io/python-ecology-lesson/", "provider": "data-carpentry", "description": ""}, {"name": "CSCCE's project management for STEM professionals", "slug": "cscces-project-management-for-stem-professionals", "language": "en", "url": "https://www.cscce.org/trainings/project-management-for-scientists/", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "CSCCE's guide on how to steward large-scale collaborations", "slug": "cscces-guide-on-how-to-steward-large-scale-collaborations", "language": "en", "url": "https://www.cscce.org/trainings/cscce-mini-workshops/", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "CSCCE mini-workshop on the topic of Giving and receiving feedback", "slug": "cscce-mini-workshop-on-the-topic-of-giving-and-receiving-feedback", "language": "en", "url": "https://www.cscce.org/trainings/cscce-mini-workshops/", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "CSCCE", "slug": "cscce", "language": "en", "url": "https://www.cscce.org/", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "Continuous integration - The Turing Way", "slug": "continuous-integration-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/ci", "provider": "the-turing-way", "description": ""}, {"name": "Containers on clusters", "slug": "containers-on-clusters", "language": "en", "url": "https://coderefinery.github.io/hpc-containers/", "provider": "coderefinery", "description": ""}, {"name": "Community Participation Model - CSCCE", "slug": "community-participation-model-cscce", "language": "en", "url": "https://www.cscce.org/resources/cpm/", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "Community governance resources", "slug": "community-governance-resources", "language": "en", "url": "https://docs.google.com/spreadsheets/d/1k8t1VPdcwKH7ZGaCA0q8NNxbFKQKkZGPth3nhfkKwAA/edit?gid=1287139202#gid=1287139202", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "Community and Community Roles - The Turing Way", "slug": "community-and-community-roles-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/foreword/community/", "provider": "the-turing-way", "description": ""}, {"name": "Collaborative version control with Git and GitHub by the Carpentries", "slug": "collaborative-version-control-with-git-and-github-by-the-carpentries", "language": "en", "url": "https://carpentries-incubator.github.io/collaborative-git-and-github-lesson/", "provider": "the-carpentries", "description": ""}, {"name": "Collaborative distributed version control", "slug": "collaborative-distributed-version-control", "language": "en", "url": "https://coderefinery.github.io/git-collaborative/", "provider": "coderefinery", "description": ""}, {"name": "Collaborating and sharing using GitHub without command line", "slug": "collaborating-and-sharing-using-github-without-command-line", "language": "en", "url": "https://coderefinery.github.io/github-without-command-line/", "provider": "coderefinery", "description": ""}, {"name": "Code Testing - The Turing Way", "slug": "code-testing-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/reproducible-research/testing", "provider": "the-turing-way", "description": ""}, {"name": "Code Styling and Linting - The Turing Way", "slug": "code-styling-and-linting-the-turing-way", "language": "en", "url": "https://book.the-turing-way.org/project-design/code-styling", "provider": "the-turing-way", "description": ""}, {"name": "CMake workshop (based on ENCCS version)", "slug": "cmake-workshop-based-on-enccs-version", "language": "en", "url": "https://coderefinery.github.io/cmake-workshop/", "provider": "coderefinery", "description": ""}, {"name": "Cloud Native Glossary", "slug": "cloud-native-glossary", "language": "en", "url": "https://glossary.cncf.io/data-center/", "provider": "cloud-native", "description": ""}, {"name": "Choose an open source license", "slug": "choose-an-open-source-license", "language": "en", "url": "https://choosealicense.com/", "provider": "choose-an-open-source-license", "description": ""}, {"name": "CHAOSS community metrics", "slug": "chaoss-community-metrics", "language": "en", "url": "https://chaoss.community/metrics/", "provider": "chaoss", "description": ""}, {"name": "Carpentries Instructor Training", "slug": "carpentries-instructor-training", "language": "en", "url": "https://carpentries.org/instructor-training/", "provider": "the-carpentries", "description": ""}, {"name": "Carpentries courses", "slug": "carpentries-courses", "language": "en|es", "url": "https://carpentries.org/workshops/upcoming-workshops/", "provider": "the-carpentries", "description": ""}, {"name": "Carpentries Collaborative Lesson Development Training", "slug": "carpentries-collaborative-lesson-development-training", "language": "en", "url": "https://carpentries.github.io/lesson-development-training/", "provider": "the-carpentries", "description": ""}, {"name": "Building Better Research Software", "slug": "building-better-research-software", "language": "en", "url": "https://carpentries-incubator.github.io/better-research-software/", "provider": "software-carpentry", "description": ""}, {"name": "Budget allocations for UK Research and Innovation", "slug": "budget-allocations-for-uk-research-and-innovation", "language": "en", "url": "https://www.ukri.org/publications/explainer-ukri-budget-allocations/budget-allocations-for-uk-research-and-innovation/", "provider": "", "description": ""}, {"name": "Bringing up problems at work (without making things worse)", "slug": "bringing-up-problems-at-work-without-making-things-worse", "language": "en", "url": "https://www.open.edu/openlearn/education-development/bringing-problems-work-without-making-things-worse", "provider": "open-university", "description": ""}, {"name": "Automation and Make", "slug": "automation-and-make", "language": "en", "url": "https://swcarpentry.github.io/make-novice", "provider": "software-carpentry", "description": ""}, {"name": "Automated testing", "slug": "automated-testing", "language": "en", "url": "https://coderefinery.github.io/testing/", "provider": "coderefinery", "description": ""}, {"name": "Assessing the health of open source communities", "slug": "assessing-the-health-of-open-source-communities", "language": "en", "url": "https://james.howison.name/pubs/CrowstonHowison-AssessingHealth.pdf", "provider": "", "description": ""}, {"name": "Apache Software Foundation", "slug": "apache-software-foundation", "language": "en", "url": "https://www.apache.org/", "provider": "", "description": ""}, {"name": "Análisis y visualización de datos usando Python", "slug": "anlisis-y-visualizacin-de-datos-usando-python", "language": "es", "url": "https://datacarpentry.github.io/python-ecology-lesson-es/", "provider": "data-carpentry", "description": ""}, {"name": "An R reproducibility toolkit for the practical researcher", "slug": "an-r-reproducibility-toolkit-for-the-practical-researcher", "language": "en", "url": "https://reproducibility.rocks/", "provider": "reproducibility-rocks", "description": ""}, {"name": "Ally Skills Training", "slug": "ally-skills-training", "language": "en", "url": "https://www.open.edu/openlearn/money-business/diversity-and-inclusion-the-workplace/content-section-overview?active-tab=description-tab", "provider": "open-university", "description": ""}, {"name": "Accelerator and GPU programming", "slug": "accelerator-and-gpu-programming", "language": "en", "url": "https://medium.com/@mahdiall99/gpu-programming-a-brief-introduction-1150f8a53f15", "provider": "", "description": ""}, {"name": "academic writing workshops/courses", "slug": "academic-writing-workshopscourses", "language": "en", "url": "https://www.google.com/search?q=academic+writing+workshops+courses+near+me", "provider": "", "description": ""}, {"name": "A guide to using virtual events to facilitate community building: Selecting and testing online tools", "slug": "a-guide-to-using-virtual-events-to-facilitate-community-building-selecting-and-testing-online-tools", "language": "en", "url": "https://zenodo.org/records/4521211", "provider": "cscce-center-for-scientific-collaboration-and-community-engagement", "description": ""}, {"name": "3 metrics to measure your open source community health", "slug": "3-metrics-to-measure-your-open-source-community-health", "language": "en", "url": "https://opensource.com/article/20/3/community-metrics", "provider": "opensource-com", "description": ""}, {"name": "10 ways to be respectful", "slug": "10-ways-to-be-respectful", "language": "en", "url": "https://www.uwl.ac.uk/student-life/building-uwl-community/10-ways-be-respectful", "provider": "university-of-west-london", "description": ""}, {"name": "10 simple rules for writing '10 Simple Rules' papers", "slug": "10-simple-rules-for-writing-10-simple-rules-papers", "language": "en", "url": "https://scientistseessquirrel.wordpress.com/2023/10/31/10-simple-rules-for-writing-10-simple-rules-papers/", "provider": "scientist-sees-squirrel", "description": ""}, {"name": "Reproducible computational environment with Docker", "slug": "reproducible-computational-environment-with-docker", "language": "en", "url": "https://reproducibility.rocks/materials/day4/01-docker/", "provider": "reproducibility-rocks", "description": ""}]
+[
+  {
+    "name": "What is open source?",
+    "slug": "what-is-open-source",
+    "language": "en",
+    "url": "https://www.redhat.com/en/topics/open-source/what-is-open-source",
+    "provider": "redhat",
+    "description": "Open source is a term that originally referred to open source software (OSS). Open source software is code that is designed to be publicly accessible—anyone can see, modify, and distribute the code as they see fit."
+  },
+  {
+    "name": "Understanding open source",
+    "slug": "understanding-open-source",
+    "language": "en",
+    "url": "https://www.redhat.com/en/topics/open-source",
+    "provider": "redhat",
+    "description": "Open source is a series of principles, processes, people, and technologies that makes information publicly accessible—so anyone can see, modify, and distribute the information as they see fit."
+  },
+  {
+    "name": "Prompt Engineering",
+    "slug": "prompt-engineering",
+    "language": "en",
+    "url": "https://github.com/nuitrcs/promptEngineering",
+    "provider": "northwestern-university",
+    "description": "Best practices in prompt engineering for coding with LLMs"
+  },
+  {
+    "name": "Organizational Change",
+    "slug": "organizational-change",
+    "language": "en",
+    "url": "https://third-bit.com/change/",
+    "provider": "greg-wilson",
+    "description": "A short introduction to organizational change for people with backgrounds in research."
+  },
+  {
+    "name": "Research Software Engineering with Python",
+    "slug": "research-software-engineering-with-python",
+    "language": "en",
+    "url": "https://third-bit.com/py-rse/",
+    "provider": "greg-wilson",
+    "description": "An openly available book by Damien Irving, Kate Hertweck, Luke Johnston, Joel Ostblom, Charlotte Wickham, and Greg Wilson that teaches researchers practical software engineering skills, including version control, testing, automation, documentation and reproducible computational workflows but also working in teams and handling conflicts among collaborators."
+  },
+  {
+    "name": "Enseñar Tecnología en Comunidad",
+    "slug": "ensenar-tecnologia-en-comunidad",
+    "language": "en|es",
+    "url": "https://teachtogether.tech/es/index.html",
+    "provider": "greg-wilson",
+    "description": "Cómo crear y dar lecciones que funcionen y construir una comunidad docente a su alrededor. This is the version of Greg Wilson's \"Teaching Tech Together\" book in Spanish."
+  },
+  {
+    "name": "All Resources - CAKEbox",
+    "slug": "all-resources-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/all/",
+    "provider": "cake",
+    "description": "All resources, practical advice, and lessons learned from across the CAKE community, curated by the CAKE team."
+  },
+  {
+    "name": "Tools & Workflows - CAKEbox",
+    "slug": "tools-workflows-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/tools/",
+    "provider": "cake",
+    "description": "Resources about workflows that save time or make collaboration easier."
+  },
+  {
+    "name": "Professional Development - CAKEbox",
+    "slug": "professional-development-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/professional-development/",
+    "provider": "cake",
+    "description": "Tips and resources from the community on handling different scenarios for professional development."
+  },
+  {
+    "name": "Outreach & Advocacy - CAKEbox",
+    "slug": "outreach-advocacy-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/outreach-and-advocacy/",
+    "provider": "cake",
+    "description": "Resources under this theme bring together guidance, templates and examples that support researchers and practitioners to share their work clearly, effectively and impactfully with different audiences."
+  },
+  {
+    "name": "Inclusion & Accessibility - CAKEbox",
+    "slug": "inclusion-accessibility-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/edia/",
+    "provider": "cake",
+    "description": "These resources discuss Equality, Diversity, Inclusion and Accessibility (EDIA). EDIA is fundamental to building a community where everyone feels welcomed, included and like they can contribute meaningfully."
+  },
+  {
+    "name": "Fellowship resources - CAKEbox",
+    "slug": "fellowship-resources-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/fellowships-resources/",
+    "provider": "cake",
+    "description": "These resources were produced and shared as part of the CAKE Fellowships. These fellowships cover a range of topics and methods, but CAKEbox has been used to host a single location that shared resources can be found."
+  },
+  {
+    "name": "Events - CAKEbox",
+    "slug": "events-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/events/",
+    "provider": "cake",
+    "description": "Resources under this theme discuss preparing for conferences, events, talks. Whether you're preparing to attend, organising, or speaking, share anything that helped (or would have helped) you."
+  },
+  {
+    "name": "Engagement & Participation - CAKEbox",
+    "slug": "engagement-participation-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/engagement-and-participation/",
+    "provider": "cake",
+    "description": "Resources under this theme discuss how we can help people to engage and participate meaningfully."
+  },
+  {
+    "name": "Community Building - CAKEbox",
+    "slug": "community-building-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/community-building/",
+    "provider": "cake",
+    "description": "Resources under this theme discuss supporting meaningful engagement and lasting collaboration, focusing on how we exchange knowledge effectively, learn from one another, and build sustainable, long-term partnerships across the DRI landscape."
+  },
+  {
+    "name": "Collaboration - CAKEbox",
+    "slug": "collaboration-cakebox",
+    "language": "en",
+    "url": "https://www.cake.ac.uk/CAKEbox/themes/collaboration",
+    "provider": "cake",
+    "description": "Resources under this theme are about making collaborations feel easier, smoother and more effective. How can we support meaningful engagement and lasting collaboration, focusing on how we exchange knowledge effectively, learn from one another, and build sustainable, long-term partnerships across the DRI landscape."
+  },
+  {
+    "name": "Responsible AI tool selection for researchers",
+    "slug": "responsible-ai-tool-selection-for-researchers",
+    "language": "en",
+    "url": "https://intranet.birmingham.ac.uk/student/libraries/copyright/researchers/responsible-ai-tool-selection.aspx",
+    "provider": "university-of-birmingham",
+    "description": "Following recent advances in Generative Artifical Intelligence (Gen AI) researchers are increasingly exploring how Artifical Intelligence (AI) tools might be leveraged within the research cycle. Many of these tools are available on a free, freemium, or subscription basis and may contain problematic terms and conditions that a researcher needs to consider before the tool can be used. To help researchers navigate this landscape responsibly, this guide contains an Evaluative Framework for AI tools outlining the questions a researcher should consider before using an AI tool, and licencing review guidance to assist with reviewing terms and conditions once a tool has been identified."
+  },
+  {
+    "name": "UCL Trusted Research Guidance",
+    "slug": "ucl-trusted-research-guidance",
+    "language": "en",
+    "url": "https://www.ucl.ac.uk/research-innovation/funding-and-support/research-security/trusted-research",
+    "provider": "university-college-london",
+    "description": "Trusted Research principles help protect the integrity of international research collaborations. Find out how they apply to your work."
+  },
+  {
+    "name": "Protecting the UK's thriving Research and Innovation sector",
+    "slug": "protecting-the-uks-thriving-research-and-innovation-sector",
+    "language": "en",
+    "url": "https://www.ncsc.gov.uk/information/research-innovation",
+    "provider": "national-cyber-security-centre",
+    "description": "Guidance and resources developed specifically to protect the UK's research and innovation sector by the National Cyber Security Centre (NCSC), in collaboration with the National Protective Security Authority (NPSA)."
+  },
+  {
+    "name": "NPSA Trusted Research Guidance",
+    "slug": "npsa-trusted-research-guidance",
+    "language": "en",
+    "url": "https://www.npsa.gov.uk/system-information-security/trusted-research",
+    "provider": "national-protective-security-authority",
+    "description": "Trusted Research is advice and guidance published jointly by NPSA and the NCSC which supports the integrity of the system of international research collaboration. Designed in partnership with the sector, it provides guidance to researchers, university staff and funding organisations to help keep sensitive research and intellectual property secure from theft, misuse or exploitation."
+  },
+  {
+    "name": "Trusted Research and Innovation: principles and expectations",
+    "slug": "trusted-research-and-innovation-principles-and-expectations",
+    "language": "en",
+    "url": "https://www.ukri.org/publications/ukri-trusted-research-and-innovation-guidance/ukri-trusted-research-and-innovation-principles-and-expectations",
+    "provider": "uk-research-and-innovation",
+    "description": "Defines the protection of sensitive research, intellectual property, people and infrastructure, and emphasises proportionate risk mitigation and due diligence."
+  },
+  {
+    "name": "Peer Mentoring",
+    "slug": "peer-mentoring",
+    "language": "en",
+    "url": "https://peerladder.elixiruknode.org/docs/doc-main/",
+    "provider": "peerladder",
+    "description": "Peer mentoring is a structured form of mutual support between people at a similar career stage or with comparable professional experience."
+  },
+  {
+    "name": "Teaching Programming Across Disciplines",
+    "slug": "teaching-programming-across-disciplines",
+    "language": "en",
+    "url": "https://doi.org/10.2218/ED.9781836450795",
+    "provider": "university-of-edinburgh",
+    "description": "This book is a collection of 36 articles written by 75 educators who teach programming across disciplines and contexts. Our stories focus on teaching inclusively, driven by respect and curiosity, and learning with joy, openness, kindness, and community spirit. We are a grassroots teaching-focused community of practice who meet once a year in Edinburgh for a Winter School to discuss our teaching. Our students learn coding superpowers in psychology, music, medicine, business, art, maths, and many more disciplines. We understand coding as a way of thinking, problem solving, and empathising; not just typing words and brackets. But since many of our students did not learn to code previously, together we conquer their own (and society's) misconceptions of what code is, and who gets to become a great programmer (spoiler: they all do!). This book collects stories, experiences, and insights from our teaching; we hope that these will inspire you and give you new ideas to incorporate into your own practice."
+  },
+  {
+    "name": "UKRI Digital Research Skills Catalyst",
+    "slug": "ukri-digital-research-skills-catalyst",
+    "language": "en",
+    "url": "https://digitalskillscatalyst.ac.uk",
+    "provider": "uk-research-and-innovation",
+    "description": "The UKRI Digital Research Skills Catalyst connects researchers and innovators across the UK with cutting-edge training opportunities and sector expertise to power their professional growth. The learning portal has 50+ learning resources, providing a centralised and easily accessible hub to accelerate learning for UK based researchers and innovators. Designed to save time and enhance the user's learning experience, the portal allows users to quickly locate resources tailored to their expertise, research area, and preferred study mode. Current training resources focus on building digital research skills for bioscientists and health professionals, with plans to expand the offering with additional materials in the future."
+  },
+  {
+    "name": "EVERSE Training Catalogue",
+    "slug": "everse-training",
+    "language": "en",
+    "url": "https://everse-training.app.cern.ch/materials",
+    "provider": "european-virtual-institute-for-research-software-excellence",
+    "description": "EVERSE Training is a platform that was developed to provide a one-stop shop for trainers and trainees to discover online information and content, including training materials, events and interactive tutorials."
+  },
+  {
+    "name": "Software Project Management",
+    "slug": "software-project-management",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/software_project_management",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Courses on software project management such as on collaborative programming and continuous integration."
+  },
+  {
+    "name": "Cloud Computing",
+    "slug": "cloud-computing",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/cloud_computing",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "An introduction to cloud computing, exploring foundational concepts and the offerings of major providers, with a focus on practical applications for compute, storage, and databases. Additionally, a hands-on course focused on migrating an on-premises application to the cloud, outlining the essential steps and considerations."
+  },
+  {
+    "name": "Libraries",
+    "slug": "libraries",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/libraries",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Courses on using individual libraries."
+  },
+  {
+    "name": "Scientific Computing",
+    "slug": "scientific-computing",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/scientific_computing",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Courses on scientific computing on subjects including linear algebra, ode solving, bayesian statistics etc."
+  },
+  {
+    "name": "Introductory Courses",
+    "slug": "introductory-courses",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/introductory_courses",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Introductory courses on programming languages."
+  },
+  {
+    "name": "High Performance Computing",
+    "slug": "high-performance-computing",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/high_performance_computing",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "An introduction to high-performance computing (HPC), covering connecting to HPC resources, job schedulers (also known as batch systems), and techniques for determining the scalability of code on HPC resources."
+  },
+  {
+    "name": "Technology and Tooling",
+    "slug": "technology-and-tooling",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/technology_and_tooling",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Basic tools like bash, version control, containers, IDEs, and snakemake."
+  },
+  {
+    "name": "Software Architecture and Design",
+    "slug": "software-architecture-and-design",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/software_architecture_and_design",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Programming design concepts and patterns, such as procedural, object-orientated, functional, generic. Covers data structures, memory allocation, ownership."
+  },
+  {
+    "name": "AI: Tools and Effective Practices",
+    "slug": "ai-tools-and-effective-practices",
+    "language": "en",
+    "url": "https://train.rse.ox.ac.uk/material/HPCu/ai_tooling",
+    "provider": "oxford-research-software-engineering-group",
+    "description": "Tools and Effective Practices when using AI tools such as LLMs."
+  },
+  {
+    "name": "DisCouRSE leadership programme for dRTPs",
+    "slug": "discourse-leadership-programme",
+    "language": "en",
+    "url": "https://discourse-network.github.io/news/2026/09/23/discourse-launches-free-leadership-programme-drtp/",
+    "provider": "discourse",
+    "description": "DisCouRSE's leadership programme for dRTPs designed for both aspiring and established leaders. \n\nFor aspiring leaders it offers a foundational programme designed for dRTPs who are preparing to take their first leadership role or want to strengthen their leadership foundations.\n\nFor established leaders it offers a strategic, action-learning programme for dRTPs who are already leading teams, services or communities.\n\nParticipants will explore leadership in a strategic context and have opportunities to apply their learning to real workplace challenges."
+  },
+  {
+    "name": "GitHub Tooling for Agile - University of Manchester",
+    "slug": "github-tooling-for-agile-university-of-manchester",
+    "language": "en",
+    "url": "https://uomresearchit.github.io/Course2-GitHub-Tooling-For-Agile",
+    "provider": "university-of-manchester",
+    "description": "Practical training on using GitHub tools to support agile software development, including organising and tracking team work."
+  },
+  {
+    "name": "SHAREing Training Catalogue",
+    "slug": "shareing-training-catalogue",
+    "language": "en",
+    "url": "https://shareing-dri.github.io/training/external-training-menu",
+    "provider": "shareing",
+    "description": "Training opportunities in HPC, AI, research software engineering, programming, performance optimisation, and related topics."
+  },
+  {
+    "name": "Green Digital Certificate",
+    "slug": "green-digital-certificate",
+    "language": "en",
+    "url": "https://greendigitalcertificate.inco-group.co",
+    "provider": "inco-academy",
+    "description": "Self-paced online training in digital sustainability and environmentally responsible design practices."
+  },
+  {
+    "name": "IFGICT Green IT Certification",
+    "slug": "ifgict-green-it-certification",
+    "language": "en",
+    "url": "https://ifgict.org/green-it-certification",
+    "provider": "ifgict",
+    "description": "Professional certification programme focusing on environmentally responsible information technology and green IT practices."
+  },
+  {
+    "name": "Postgraduate Certificate in Green Software Engineering",
+    "slug": "postgraduate-certificate-in-green-software-engineering",
+    "language": "en",
+    "url": "https://www.lsib.co.uk/courses/course/postgraduate-certificate-in-green-software-engineering-2752329",
+    "provider": "london-school-of-international-business",
+    "description": "Postgraduate-level online course on applying sustainability principles to software engineering and development."
+  },
+  {
+    "name": "Green Coding Training Courses",
+    "slug": "green-coding-training-courses",
+    "language": "en",
+    "url": "https://www.green-coding.io/services/workshops-and-trainings",
+    "provider": "green-coding-solutions",
+    "description": "Workshops and training on measuring and reducing the environmental impact of software and digital systems."
+  },
+  {
+    "name": "Driving Digital Sustainability",
+    "slug": "driving-digital-sustainability",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training/driving-digital-sustainability",
+    "provider": "jisc",
+    "description": "Training on developing and implementing digital sustainability practices in education and research organisations."
+  },
+  {
+    "name": "Carbon Literacy",
+    "slug": "carbon-literacy",
+    "language": "en",
+    "url": "https://carbonliteracy.com/become-carbon-literate",
+    "provider": "carbon-literacy-trust",
+    "description": "Training and certification information on climate change, carbon emissions and practical actions to reduce environmental impact."
+  },
+  {
+    "name": "Responsible AI Risk Register",
+    "slug": "responsible-ai-risk-register",
+    "language": "en",
+    "url": "https://github.com/jshng-glasgow/Responsible-AI-Risk-Register",
+    "provider": "institute-for-research-software",
+    "description": "A community-maintained register of risks associated with the use of AI in Research Software Engineering, maintained by the Institute for Research Software's Responsible AI Study Group."
+  },
+  {
+    "name": "SPARKHub Training and Guidance",
+    "slug": "sparkhub-training-and-guidance",
+    "language": "en",
+    "url": "https://sparkhub.eu/training-and-guidance/",
+    "provider": "sparkhub",
+    "description": "A collection of training and guidance resources for environmentally sustainable research practices."
+  },
+  {
+    "name": "Principles of Sustainable Software Engineering",
+    "slug": "principles-of-sustainable-software-engineering",
+    "language": "en",
+    "url": "https://learn.microsoft.com/en-us/training/modules/sustainable-software-engineering-overview/",
+    "provider": "microsoft-learn",
+    "description": "An introductory Microsoft Learn module on sustainable software engineering principles and reducing the carbon footprint of applications."
+  },
+  {
+    "name": "Green Software use on HPC",
+    "slug": "green-software-use-on-hpc",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/green-software-hpc/",
+    "provider": "carpentries",
+    "description": "A practical lesson on reducing energy consumption and carbon emissions when using high-performance computing systems, illustrated with HPC examples."
+  },
+  {
+    "name": "Sustainable Organisational Framework for Technology (SOFT) Essentials",
+    "slug": "sustainable-organisational-framework-for-technology-soft-essentials",
+    "language": "en",
+    "url": "https://grnsft.org/mov-plat-soft-essentials",
+    "provider": "green-software-foundation",
+    "description": "SOFT Essentials - Introductory training on the Sustainable Organisational Framework for Technology (SOFT), covering the integration of green software practices into organisational strategy and operations."
+  },
+  {
+    "name": "Green Software Practitioner",
+    "slug": "green-software-practitioner",
+    "language": "en",
+    "url": "https://learn.greensoftware.foundation/",
+    "provider": "green-software-foundation",
+    "description": "Training in green software principles, including energy efficiency, carbon awareness and hardware efficiency."
+  },
+  {
+    "name": "Sustainable Computing in Science",
+    "slug": "sustainable-computing-in-science",
+    "language": "en",
+    "url": "https://www.ebi.ac.uk/training/online/courses/sustainable-computing-in-science/",
+    "provider": "embl-ebi",
+    "description": "An online course introducing environmental sustainability in scientific computing and approaches to reducing the impact of computational research."
+  },
+  {
+    "name": "Advocacy for Sustainable Research",
+    "slug": "advocacy-for-sustainable-research",
+    "language": "en",
+    "url": "https://kirstypringle.github.io/advocacy-for-sustainable-research/",
+    "provider": "institute-for-research-software",
+    "description": "Learning materials on advocating for environmentally sustainable research and encouraging changes in research practices."
+  },
+  {
+    "name": "Exploring the Experiences of Marginalised Groups in Research Software Careers: Preliminary Findings",
+    "slug": "exploring-the-experiences-of-marginalised-groups-in-research-software-careers-preliminary-findings",
+    "language": "en",
+    "url": "https://doi.org/10.71535/fb0b1101-0202-4250-8309-6f57cb82b99e",
+    "provider": "institute-for-research-software",
+    "description": "Report on how experiences of discrimination influence career decisions; how precarity in UK academia shapes career and\nprofessional identity; and how confidence in RSE skills is a protective factor in the workplace"
+  },
+  {
+    "name": "Equity, Diversity, Inclusivity and Accessibility in Research Software Engineering: Guidelines for Making a Difference",
+    "slug": "equity-diversity-inclusivity-and-accessibility-in-research-software-engineering-guidelines-for-making-a-difference",
+    "language": "en",
+    "url": "https://doi.org/10.71535/1be8e290-4f1c-48d4-b58c-edf4db1047b3",
+    "provider": "institute-for-research-software",
+    "description": "Report sharing background on the author's research with members of the UK RSE community with marginalised identities, outlining components and criticisms of EDIA initiatives, and offering approaches they believe most likely to lead to improved equity in RSE specifically and in Science, Technology, Engineering and Mathematics (STEM) more broadly."
+  },
+  {
+    "name": "Research Community Management 101 - Part Two - Video Recording",
+    "slug": "research-community-management-101-part-two-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/Nz2A_O_XSPQ",
+    "provider": "rcm-cooperative",
+    "description": "Public recording of Research Community Management 101 - Part Two, covering community maturation and engagement strategies, from planning participation levels to mapping your community and prioritising next steps for sustainable growth"
+  },
+  {
+    "name": "Research Community Management 101 - Part One - Video Recording",
+    "slug": "research-community-management-101-part-one-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/2DOujzudzB4",
+    "provider": "rcm-cooperative",
+    "description": "Public recording of Research Community Management 101 - Part One, covering the foundations of research community management, including key roles, skills frameworks, and a reflective activity to map your own competencies and those of your community"
+  },
+  {
+    "name": "Research Community Management 101 - Part One & Part Two - Presentation",
+    "slug": "research-community-management-101-part-one-part-two-presentation",
+    "language": "en",
+    "url": "https://zenodo.org/records/20128621",
+    "provider": "rcm-cooperative",
+    "description": "Slides for RCM 101 Part One and Part Two sessions"
+  },
+  {
+    "name": "Open Leadership in Practice: building open initiatives - Presentation",
+    "slug": "open-leadership-in-practice-building-open-initiatives-presentation",
+    "language": "en",
+    "url": "https://doi.org/10.5281/zenodo.20642495",
+    "provider": "ols",
+    "description": "Slides from Open Leadership in Practice session, including reflections by Seun Olufemi on building Bioinformatics Outreach Nigeria"
+  },
+  {
+    "name": "Open Leadership in Practice - Video Recording",
+    "slug": "open-leadership-in-practice-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/ZkLhWx4W-nY",
+    "provider": "ols",
+    "description": "Public recording of Leadership in Practice session, including reflections by Sarah Gibson and Seun Olufemi"
+  },
+  {
+    "name": "Tools for Open Collaboration: Contribution Guidelines and CoC - Video Recording",
+    "slug": "tools-for-open-collaboration-contribution-guidelines-and-coc-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/ufE9XyDoQDs",
+    "provider": "ols",
+    "description": "Public recording, covering ways to develop Contribution Guidelines for an open project and how to define and use a Code of Conduct for Open Collaboration"
+  },
+  {
+    "name": "Tools for Open Collaboration: Contribution Guidelines and CoC - Presentation",
+    "slug": "tools-for-open-collaboration-contribution-guidelines-and-coc-presentation",
+    "language": "en",
+    "url": "https://doi.org/10.5281/zenodo.20146883",
+    "provider": "ols",
+    "description": "Tools for Open Collaboration slides, covering ways to develop Contribution Guidelines for an open project and how to define and use a Code of Conduct for Open Collaboration"
+  },
+  {
+    "name": "Tools for Open Collaboration: Licences & READMEs - Video Recording",
+    "slug": "tools-for-open-collaboration-licences-readmes-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/OkK2TDnFwc8",
+    "provider": "ols",
+    "description": "Public recording of Tools for Open Collaboration, covering different licences types and how to prepare a READme for your own project"
+  },
+  {
+    "name": "Tools for Open Collaboration: Licences & READMEs - Presentation",
+    "slug": "tools-for-open-collaboration-licences-readmes-presentation",
+    "language": "en",
+    "url": "https://doi.org/10.5281/zenodo.20155912",
+    "provider": "ols",
+    "description": "Tools for Open Collaboration slides, covering different licences types and how to prepare a READme for your own project"
+  },
+  {
+    "name": "Tooling for Project Design - Video Recording",
+    "slug": "tooling-for-project-design-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/Fvltq5zwByo",
+    "provider": "ols",
+    "description": "Public recording for Tooling for Project Design session, covering Open Canvas and roadmapping techniques for project management"
+  },
+  {
+    "name": "Tooling for Project Design - Presentation",
+    "slug": "tooling-for-project-design-presentation",
+    "language": "en",
+    "url": "https://doi.org/10.5281/zenodo.20921729",
+    "provider": "ols",
+    "description": "Presentation slides for Tooling for Project Design session, covering Open Canvas and roadmapping techniques for project management"
+  },
+  {
+    "name": "Open Science Essentials - Presentation",
+    "slug": "open-science-essentials-presentation",
+    "language": "en",
+    "url": "https://doi.org/10.5281/zenodo.20920869",
+    "provider": "ols",
+    "description": "Presentation slides for Open Science session, covering an introduction to Open Science definitions and frameworks, Open Data work and introduction to FAIR Data"
+  },
+  {
+    "name": "Open Science Essentials - Video Recording",
+    "slug": "open-science-essentials-video-recording",
+    "language": "en",
+    "url": "https://youtu.be/8lZCuOMOGHw",
+    "provider": "ols",
+    "description": "Public recording for Open Science session, covering an introduction to Open Science definitions and frameworks, Open Data work and introduction to FAIR Data"
+  },
+  {
+    "name": "What is Open Source Software (OSS)?",
+    "slug": "what-is-open-source-software-oss",
+    "language": "en",
+    "url": "https://github.com/resources/articles/what-is-open-source-software",
+    "provider": "github",
+    "description": "An introduction to open source software, its defining characteristics and how collaborative software development works."
+  },
+  {
+    "name": "What is Authorization and Access Control?",
+    "slug": "what-is-authorization-and-access-control",
+    "language": "en",
+    "url": "https://www.icann.org/en/blogs/details/what-is-authorization-and-access-control-2-12-2015-en",
+    "provider": "internet-corporation-for-assigned-names-and-numbers",
+    "description": "An introductory explanation of authorisation and access control, including how permissions govern access to systems and resources."
+  },
+  {
+    "name": "What are Metadata Standards - DCC",
+    "slug": "what-are-metadata-standards-dcc",
+    "language": "en",
+    "url": "https://www.dcc.ac.uk/guidance/briefing-papers/standards-watch-papers/what-are-metadata-standards",
+    "provider": "digital-curation-centre",
+    "description": "A Digital Curation Centre briefing explaining metadata standards and their role in describing, managing and exchanging digital resources."
+  },
+  {
+    "name": "WebAIM Accessibility Resources",
+    "slug": "webaim-accessibility-resources",
+    "language": "en",
+    "url": "https://webaim.org/articles/",
+    "provider": "webaim",
+    "description": "Articles and practical guidance on making web content accessible to people with disabilities."
+  },
+  {
+    "name": "Version Control with Git",
+    "slug": "version-control-with-git",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/git-novice",
+    "provider": "software-carpentry",
+    "description": "An introductory hands-on lesson on tracking changes, managing repositories and collaborating with Git."
+  },
+  {
+    "name": "Version Control for Data - The Turing Way",
+    "slug": "version-control-for-data-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/vcs/vcs-data/",
+    "provider": "turing-way",
+    "description": "Handbook guidance on tracking changes to research data and choosing suitable approaches to data version control."
+  },
+  {
+    "name": "Version Control - The Turing Way",
+    "slug": "version-control-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/vcs/",
+    "provider": "turing-way",
+    "description": "An introduction to version control concepts and practices for managing changes to research materials and supporting reproducibility."
+  },
+  {
+    "name": "Using Databases and SQL",
+    "slug": "using-databases-and-sql",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/sql-novice-survey",
+    "provider": "software-carpentry",
+    "description": "An introductory lesson on querying relational databases with SQL, including filtering, aggregation and combining tables."
+  },
+  {
+    "name": "Agile Fundamentals - University of Manchester",
+    "slug": "agile-fundamentals-university-of-manchester",
+    "language": "en",
+    "url": "https://uomresearchit.github.io/Agile-Fundamentals-Training",
+    "provider": "university-of-manchester",
+    "description": "Training introducing agile principles and practices for organising and delivering collaborative project work."
+  },
+  {
+    "name": "Understanding neurodiversity",
+    "slug": "understanding-neurodiversity",
+    "language": "en",
+    "url": "https://www.acas.org.uk/neurodiversity-at-work",
+    "provider": "acas",
+    "description": "ACAS guidance on neurodiversity in the workplace and supporting neurodivergent colleagues through inclusive employment practices."
+  },
+  {
+    "name": "UKRI's guide to applying for funding",
+    "slug": "ukris-guide-to-applying-for-funding",
+    "language": "en",
+    "url": "https://www.ukri.org/apply-for-funding/",
+    "provider": "uk-research-and-innovation",
+    "description": "UKRI guide for funding and support across all academic disciplines and industrial areas from the medical and biological sciences to astronomy, physics, chemistry and engineering, social sciences, economics, environmental sciences, and the arts and humanities."
+  },
+  {
+    "name": "UK research funding model",
+    "slug": "uk-research-funding-model",
+    "language": "en",
+    "url": "https://www.universitiesuk.ac.uk/what-we-do/policy-and-research/publications/features/research-and-innovation-facts-and/funding",
+    "provider": "universities-uk",
+    "description": "An overview of research funding in UK higher education, including the sources and mechanisms through which universities receive research funding."
+  },
+  {
+    "name": "Tuesday Tools & Techniques for High Performance Computing",
+    "slug": "tuesday-tools-techniques-for-high-performance-computing",
+    "language": "en",
+    "url": "https://scicomp.aalto.fi/training/scip/ttt4hpc-2024/",
+    "provider": "coderefinery",
+    "description": "A collection of training sessions on practical tools and techniques for using high-performance computing resources effectively."
+  },
+  {
+    "name": "TLDRLegal",
+    "slug": "tldrlegal",
+    "language": "en",
+    "url": "https://www.tldrlegal.com/",
+    "provider": "tldrlegal",
+    "description": "A reference website providing plain-language explanations of software licences and their permissions, conditions and limitations."
+  },
+  {
+    "name": "Tidy Data for Librarians",
+    "slug": "tidy-data-for-librarians",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-spreadsheets/",
+    "provider": "library-carpentry",
+    "description": "A lesson for library and information professionals on structuring spreadsheet data consistently for analysis and reuse."
+  },
+  {
+    "name": "The Unix Shell - Software Carpentry",
+    "slug": "the-unix-shell-software-carpentry",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/shell-novice/",
+    "provider": "software-carpentry",
+    "description": "An introductory lesson on navigating files, manipulating data and automating repetitive tasks using the Unix shell."
+  },
+  {
+    "name": "The Unix Shell - Library Carpentry",
+    "slug": "the-unix-shell-library-carpentry",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-shell/",
+    "provider": "library-carpentry",
+    "description": "A practical introduction to Unix shell commands and working with files and text data for library and information professionals."
+  },
+  {
+    "name": "The Turing Way handbook",
+    "slug": "the-turing-way-handbook",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/community-handbook/community-handbook/",
+    "provider": "turing-way",
+    "description": "Community handbook guidance on contributing to and participating in The Turing Way and its collaborative working practices."
+  },
+  {
+    "name": "The FAIR Principles - The Turing Way",
+    "slug": "the-fair-principles-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-fair/",
+    "provider": "turing-way",
+    "description": "An introduction to the FAIR principles for making research data findable, accessible, interoperable and reusable."
+  },
+  {
+    "name": "The Culture Map by Erin Meyer",
+    "slug": "the-culture-map-by-erin-meyer",
+    "language": "en",
+    "url": "https://erinmeyer.com/books/the-culture-map/",
+    "provider": "erin-meyer",
+    "description": "A book on understanding cultural differences in workplace communication, leadership, decision-making and collaboration across cultures."
+  },
+  {
+    "name": "The benefits of mindfulness and five common myths surrounding it",
+    "slug": "the-benefits-of-mindfulness-and-five-common-myths-surrounding-it",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/health-sports-psychology/mental-health/the-benefits-mindfulness-and-five-common-myths-surrounding-it",
+    "provider": "open-university",
+    "description": "An OpenLearn article explaining mindfulness, its potential benefits and common misconceptions about the practice."
+  },
+  {
+    "name": "The Art of Multiprocessor Programming",
+    "slug": "the-art-of-multiprocessor-programming",
+    "language": "en",
+    "url": "https://www.cs.sfu.ca/~ashriram/Courses/CS431/assets/distrib/AMP.pdf",
+    "provider": "herlihy-and-shavit",
+    "description": "A textbook on concurrent and multiprocessor programming, covering synchronisation, shared-memory algorithms and concurrent data structures."
+  },
+  {
+    "name": "Thanks for the Feedback",
+    "slug": "thanks-for-the-feedback",
+    "language": "en",
+    "url": "https://www.stoneandheen.com/thanks-feedback",
+    "provider": "stone-and-heen",
+    "description": "A book on understanding and receiving feedback constructively in professional and personal settings."
+  },
+  {
+    "name": "Teaching Tech Together",
+    "slug": "teaching-tech-together",
+    "language": "en|es",
+    "url": "https://teachtogether.tech/",
+    "provider": "greg-wilson",
+    "description": "How to create and deliver lessons that work and build a teaching community around them\r\nAlso available in Spanish under the title \"Enseñar Tecnología en Comunidad\"."
+  },
+  {
+    "name": "Task Management for Humans as Self Care: Summary and Setup",
+    "slug": "task-management-for-humans-as-self-care-summary-and-setup",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/task-management/",
+    "provider": "carpentries",
+    "description": "A lesson introducing personal task management approaches that support prioritisation, organisation and sustainable working habits."
+  },
+  {
+    "name": "Task management (Wikipedia)",
+    "slug": "task-management-wikipedia",
+    "language": "en",
+    "url": "https://en.wikipedia.org/wiki/Task_management",
+    "provider": "wikipedia",
+    "description": "An encyclopaedia article introducing task management and the processes involved in planning, tracking and completing tasks."
+  },
+  {
+    "name": "SQL",
+    "slug": "sql",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-sql/",
+    "provider": "library-carpentry",
+    "description": "A practical introduction to querying and managing relational data with SQL for library and information professionals."
+  },
+  {
+    "name": "Social Media for Research Communications - The Turing Way",
+    "slug": "social-media-for-research-communications-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/communication/social-media",
+    "provider": "turing-way",
+    "description": "Handbook guidance on using social media to communicate research and engage with relevant audiences and communities."
+  },
+  {
+    "name": "Social coding and open software",
+    "slug": "social-coding-and-open-software",
+    "language": "en",
+    "url": "https://coderefinery.github.io/social-coding/",
+    "provider": "coderefinery",
+    "description": "A lesson on collaborative software development practices and sharing software openly to support reuse and contributions."
+  },
+  {
+    "name": "Shared documents and constructive collaboration",
+    "slug": "shared-documents-and-constructive-collaboration",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/education-development/shared-documents-and-constructive-collaboration",
+    "provider": "open-university",
+    "description": "An OpenLearn resource on using shared documents to collaborate constructively and communicate effectively with others."
+  },
+  {
+    "name": "Scientific Python Development Guide",
+    "slug": "scientific-python-development-guide",
+    "language": "en",
+    "url": "https://learn.scientific-python.org/development/",
+    "provider": "scientific-python-library-development-guide",
+    "description": "A guide to developing maintainable scientific Python libraries, including packaging, testing, documentation and development workflows."
+  },
+  {
+    "name": "EVERSE Research Software Quality Toolkit (RSQKit)",
+    "slug": "rsqkit",
+    "language": "en",
+    "url": "https://everse.software/RSQKit/",
+    "provider": "european-virtual-institute-for-research-software-excellence",
+    "description": "A community-developed toolkit providing guidance, practices and resources for improving research software quality throughout its lifecycle."
+  },
+  {
+    "name": "rOpenSci packages",
+    "slug": "ropensci-packages",
+    "language": "en",
+    "url": "https://devguide.ropensci.org/",
+    "provider": "ropensci",
+    "description": "A development guide for R packages covering package structure, documentation, testing and software peer review practices."
+  },
+  {
+    "name": "Research Software Engineering Sheffield - Deep Learning",
+    "slug": "research-software-engineering-sheffield-deep-learning",
+    "language": "en",
+    "url": "https://rse.shef.ac.uk/training/deeplearning/",
+    "provider": "university-of-sheffield",
+    "description": "Training materials introducing deep learning methods and their practical application in research computing."
+  },
+  {
+    "name": "Research Software Alliance (ReSA)",
+    "slug": "research-software-alliance-resa",
+    "language": "en",
+    "url": "https://www.researchsoft.org/resource/resa-resources/",
+    "provider": "research-software-alliance",
+    "description": "A collection of Research Software Alliance resources on research software and the communities, policies and practices supporting it."
+  },
+  {
+    "name": "Reproducible research software development using Python (using ML example)",
+    "slug": "reproducible-research-software-development-using-python-using-ml-example",
+    "language": "en",
+    "url": "https://coderefinery.github.io/reproducible-python-ml/",
+    "provider": "coderefinery",
+    "description": "A Python-based research software development course using machine learning examples to explore reproducibility and maintainable development practices."
+  },
+  {
+    "name": "Reproducible research software development using Python",
+    "slug": "reproducible-research-software-development-using-python",
+    "language": "en",
+    "url": "https://coderefinery.github.io/reproducible-python/",
+    "provider": "coderefinery",
+    "description": "Training on developing reproducible research software with Python, including modular design and practices that support reliable reuse."
+  },
+  {
+    "name": "Reproducible research",
+    "slug": "reproducible-research",
+    "language": "en",
+    "url": "https://coderefinery.github.io/reproducible-research/",
+    "provider": "coderefinery",
+    "description": "A lesson exploring tools and approaches for making computational research reproducible, including software environments and workflows."
+  },
+  {
+    "name": "Reference Management: a Practical Guide",
+    "slug": "reference-management-a-practical-guide",
+    "language": "en",
+    "url": "https://subjectguides.york.ac.uk/reference-management/intro",
+    "provider": "university-of-york",
+    "description": "University library guidance on managing references and using reference management tools to organise sources and citations."
+  },
+  {
+    "name": "Measuring open source project health",
+    "slug": "measuring-open-source-project-health",
+    "language": "en",
+    "url": "https://www.redhat.com/en/resources/measuring-open-source-health-brief",
+    "provider": "redhat",
+    "description": "A checklist for evaluating open source project health, including community, governance and development practices."
+  },
+  {
+    "name": "RedHat Cluster Suite",
+    "slug": "redhat-cluster-suite",
+    "language": "en",
+    "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/5/html/cluster_suite_overview/index",
+    "provider": "redhat",
+    "description": "Technical documentation introducing Red Hat Enterprise Linux 5 Cluster Suite and its clustering capabilities; relevant to legacy systems."
+  },
+  {
+    "name": "RDMkit",
+    "slug": "rdmkit",
+    "language": "en",
+    "url": "https://rdmkit.elixir-europe.org/",
+    "provider": "elixir-europe",
+    "description": "A research data management toolkit providing guidance across the data lifecycle, including planning, processing, sharing and preservation."
+  },
+  {
+    "name": "R para Análisis Científicos Reproducibles",
+    "slug": "r-para-anlisis-cientficos-reproducibles",
+    "language": "es",
+    "url": "https://swcarpentry.github.io/r-novice-gapminder-es",
+    "provider": "software-carpentry",
+    "description": "A Spanish-language Software Carpentry lesson introducing R and RStudio for reproducible scientific research. It covers programming fundamentals, data manipulation, data visualisation, functions and good practices for organising scientific code and reproducible analyses."
+  },
+  {
+    "name": "R Foundation",
+    "slug": "r-foundation",
+    "language": "en",
+    "url": "https://www.r-project.org/foundation/",
+    "provider": "r-foundation",
+    "description": "Information about the R Foundation and its role in supporting the R statistical computing environment and community."
+  },
+  {
+    "name": "R for Reproducible Scientific Analysis",
+    "slug": "r-for-reproducible-scientific-analysis",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/r-novice-gapminder",
+    "provider": "software-carpentry",
+    "description": "A hands-on introduction to R for scientific data analysis, programming and visualisation using reproducible approaches."
+  },
+  {
+    "name": "Python Software Foundation",
+    "slug": "python-software-foundation",
+    "language": "en",
+    "url": "https://www.python.org/psf-landing/",
+    "provider": "python-software-foundation",
+    "description": "Information about the Python Software Foundation, its support for Python and resources for the wider Python community."
+  },
+  {
+    "name": "Python Progression: Moving Beyond the Basics",
+    "slug": "python-progression-moving-beyond-the-basics",
+    "language": "en",
+    "url": "https://coderefinery.github.io/python-progression/",
+    "provider": "coderefinery",
+    "description": "Training for Python users who want to develop programming skills beyond introductory concepts and improve their coding practices."
+  },
+  {
+    "name": "pyOpenSci packages",
+    "slug": "pyopensci-packages",
+    "language": "en",
+    "url": "https://www.pyopensci.org/python-package-guide/index.html",
+    "provider": "pyopensci",
+    "description": "A guide to creating and maintaining scientific Python packages, including packaging, testing, documentation and distribution."
+  },
+  {
+    "name": "PTP Public Speaking courses",
+    "slug": "ptp-public-speaking-courses",
+    "language": "en",
+    "url": "https://www.ptp.co.uk/training-courses/personal-development-training/public-speaking/",
+    "provider": "ptp",
+    "description": "A catalogue of professional development courses on public speaking and delivering presentations effectively."
+  },
+  {
+    "name": "Project Organization and Management for Genomics",
+    "slug": "project-organization-and-management-for-genomics",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/organization-genomics",
+    "provider": "data-carpentry",
+    "description": "A practical lesson on organising genomic research projects, managing files and establishing reproducible project structures."
+  },
+  {
+    "name": "Project Documentation - The Turing Way",
+    "slug": "project-documentation-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/code-documentation/code-documentation-project",
+    "provider": "turing-way",
+    "description": "Handbook guidance on documenting research projects so that their purpose, organisation and outputs can be understood and reused."
+  },
+  {
+    "name": "Programming with R",
+    "slug": "programming-with-r",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/r-novice-inflammation/",
+    "provider": "software-carpentry",
+    "description": "An introductory R programming lesson covering data structures, functions and automation of scientific analyses."
+  },
+  {
+    "name": "Programming with Python",
+    "slug": "programming-with-python",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/python-novice-inflammation",
+    "provider": "software-carpentry",
+    "description": "An introductory Python programming lesson using scientific data examples to teach data manipulation, functions and automation."
+  },
+  {
+    "name": "Programming with MATLAB",
+    "slug": "programming-with-matlab",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/matlab-novice-inflammation",
+    "provider": "software-carpentry",
+    "description": "An introductory MATLAB programming lesson using scientific examples to teach data analysis and programming fundamentals."
+  },
+  {
+    "name": "Presenting Posters and Conference Talks - The Turing Way",
+    "slug": "presenting-posters-and-conference-talks-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/communication/presentations",
+    "provider": "turing-way",
+    "description": "Handbook guidance on preparing and delivering research posters and conference presentations for effective scientific communication."
+  },
+  {
+    "name": "Plotting and Programming in Python",
+    "slug": "plotting-and-programming-in-python",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/python-novice-gapminder/",
+    "provider": "software-carpentry",
+    "description": "A beginner lesson on Python programming and visualising data, using practical research-oriented examples."
+  },
+  {
+    "name": "Parallelization and workflows",
+    "slug": "parallelization-and-workflows",
+    "language": "en",
+    "url": "https://coderefinery.github.io/TTT4HPC_parallel_workflows/",
+    "provider": "coderefinery",
+    "description": "Training on parallel computing and organising computational workflows for high-performance computing environments."
+  },
+  {
+    "name": "Parallel scaling guide",
+    "slug": "parallel-scaling-guide",
+    "language": "en",
+    "url": "https://rc-docs.mines.edu/pages/user_guides/Parallel_Scaling_Guide.html",
+    "provider": "colorado-school-of-mines",
+    "description": "Technical guidance on assessing parallel application performance and selecting appropriate computing resources through scaling tests."
+  },
+  {
+    "name": "Parallel and High Performance Computing ",
+    "slug": "parallel-and-high-performance-computing",
+    "language": "en",
+    "url": "https://www.manning.com/books/parallel-and-high-performance-computing",
+    "provider": "manning-publications",
+    "description": "A book on parallel programming and high-performance computing, including techniques for improving computational performance."
+  },
+  {
+    "name": "Outlining the structure of your open source software project",
+    "slug": "outlining-the-structure-of-your-open-source-software-project",
+    "language": "en",
+    "url": "https://www.cncf.io/blog/2023/04/03/outlining-the-structure-of-your-open-source-software-project/",
+    "provider": "cloud-native",
+    "description": "Guidance on defining and documenting the structure of an open source software project to support participation and maintenance."
+  },
+  {
+    "name": "Optimize Athena performance",
+    "slug": "optimize-athena-performance",
+    "language": "en",
+    "url": "https://docs.aws.amazon.com/athena/latest/ug/performance-tuning.html",
+    "provider": "amazon-web-services",
+    "description": "AWS documentation on improving query performance in Amazon Athena through data organisation, query optimisation and related techniques."
+  },
+  {
+    "name": "Data Cleaning with OpenRefine for Librarians",
+    "slug": "data-cleaning-with-openrefine-for-librarians",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-open-refine/",
+    "provider": "library-carpentry",
+    "description": "A practical lesson on using OpenRefine to inspect, clean and transform tabular data for library and information work."
+  },
+  {
+    "name": "Open Source Software (OSS) foundations",
+    "slug": "open-source-software-oss-foundations",
+    "language": "en",
+    "url": "https://som-research.github.io/OSSFoundations/#/",
+    "provider": "som-research-lab",
+    "description": "Learning materials introducing open source software concepts, development practices and participation in open source projects."
+  },
+  {
+    "name": "Open source project culture and practices",
+    "slug": "open-source-project-culture-and-practices",
+    "language": "en",
+    "url": "https://www.redhat.com/en/blog/open-source-culture-9-core-principles-and-values",
+    "provider": "redhat",
+    "description": "An article describing principles and values associated with open source culture and collaborative working practices."
+  },
+  {
+    "name": "OLS Lesson",
+    "slug": "ols-lesson",
+    "language": "en",
+    "url": "https://we-are-ols.org/open-science-training.html",
+    "provider": "ols",
+    "description": "Open science training materials from OLS, supporting open research practices and community-based learning."
+  },
+  {
+    "name": "NVIDIA Deep Learning Institute",
+    "slug": "nvidia-deep-learning-institute",
+    "language": "en",
+    "url": "https://www.nvidia.com/en-us/training/",
+    "provider": "nvidia",
+    "description": "A training catalogue covering deep learning, accelerated computing, data science and related AI technologies."
+  },
+  {
+    "name": "Modular code development type-along",
+    "slug": "modular-code-development-type-along",
+    "language": "en",
+    "url": "https://coderefinery.github.io/modular-type-along/",
+    "provider": "coderefinery",
+    "description": "A guided coding lesson on reorganising code into reusable modules and improving the structure of research software."
+  },
+  {
+    "name": "Modular code development",
+    "slug": "modular-code-development",
+    "language": "en",
+    "url": "https://cicero.xyz/v3/remark/0.14.0/github.com/coderefinery/modular-code-development/master/talk.md",
+    "provider": "coderefinery",
+    "description": "Slide-based learning materials introducing modular code design and separating software into reusable components."
+  },
+  {
+    "name": "Model Cards for Model Reporting",
+    "slug": "model-cards-for-model-reporting",
+    "language": "en",
+    "url": "https://arxiv.org/pdf/1810.03993",
+    "provider": "margaret-mitchel",
+    "description": "A research paper proposing model cards as structured documentation of machine learning models, their intended uses, evaluation and limitations."
+  },
+  {
+    "name": "Mixed Martial Arts: Interfacing Fortran, C, C++, and Python",
+    "slug": "mixed-martial-arts-interfacing-fortran-c-c-plus-plus-and-python",
+    "language": "en",
+    "url": "https://coderefinery.github.io/mma/",
+    "provider": "coderefinery",
+    "description": "A lesson on interfacing Fortran, C, C++ and Python to combine code written in different programming languages."
+  },
+  {
+    "name": "Missions: A Beginner's guide",
+    "slug": "missions-a-beginners-guide",
+    "language": "en",
+    "url": "https://www.ucl.ac.uk/bartlett/sites/bartlett/files/iipp_policy_brief_09_missions_a_beginners_guide.pdf",
+    "provider": "university-college-london",
+    "description": "A policy briefing introducing mission-oriented approaches to innovation policy and addressing societal challenges."
+  },
+  {
+    "name": "Mini toolkit - code review anxiety workbook",
+    "slug": "mini-toolkit-code-review-anxiety-workbook",
+    "language": "en",
+    "url": "https://developer-success-lab.gitbook.io/code-review-anxiety-workbook-1/part-three-mini-code-review-anxiety-toolkit/mini-toolkit",
+    "provider": "code-review-anxiety-workbook",
+    "description": "A practical toolkit with strategies and reflective exercises for managing anxiety associated with software code review."
+  },
+  {
+    "name": "MetaDocencia construye colaborativamente su gobernanza",
+    "slug": "metadocencia--construye-colaborativamente-su-gobernanza",
+    "language": "es",
+    "url": "https://www.metadocencia.org/post/gobernanza-colaborativa/",
+    "provider": "metadocencia",
+    "description": "MetaDocencia builds its governance collaboratively - a case study describing MetaDocencia's collaborative approach to developing its organisational governance. It explores community participation, transparent decision-making and the development of governance structures that reflect shared values and support sustainable community development."
+  },
+  {
+    "name": "Mental Health, Free courses - Open University",
+    "slug": "mental-health-free-courses-open-university",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/body-mind/all-content?filter=date/grid/201/freecourses/all/all/all/all",
+    "provider": "open-university",
+    "description": "A catalogue of free OpenLearn courses and resources relating to mental health and wellbeing."
+  },
+  {
+    "name": "Linux Foundation Training",
+    "slug": "linux-foundation-training",
+    "language": "en",
+    "url": "https://training.linuxfoundation.org/resources/?_sft_content_type=free-course",
+    "provider": "linux-foundation",
+    "description": "A catalogue of free Linux Foundation courses on open source technologies and related technical practices."
+  },
+  {
+    "name": "Licensing - The Turing Way",
+    "slug": "licensing-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/licensing",
+    "provider": "turing-way",
+    "description": "Handbook guidance on selecting and applying licences to research software, data and other research outputs."
+  },
+  {
+    "name": "Library Carpentry: Introduction to Regular Expressions",
+    "slug": "library-carpentry-introduction-to-regular-expressions",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-data-intro/01-regular-expressions.html",
+    "provider": "library-carpentry",
+    "description": "An introductory lesson on using regular expressions to find and manipulate patterns in text data."
+  },
+  {
+    "name": "Leadership and followership",
+    "slug": "leadership-and-followership",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/education-development/learning/leadership-and-followership/content-section-overview?active-tab=description-tab",
+    "provider": "open-university",
+    "description": "An OpenLearn course exploring leadership and followership and the relationships between these roles in organisations."
+  },
+  {
+    "name": "La Terminal de Unix",
+    "slug": "la-terminal-de-unix",
+    "language": "es",
+    "url": "https://swcarpentry.github.io/shell-novice-es",
+    "provider": "software-carpentry",
+    "description": "A Spanish-language Software Carpentry lesson introducing the Unix shell and command-line tools. It covers navigating the file system, managing files and directories, combining commands, using loops and writing shell scripts to automate repetitive research tasks."
+  },
+  {
+    "name": "Know your legal and ethical responsibilities",
+    "slug": "know-your-legal-and-ethical-responsibilities",
+    "language": "en",
+    "url": "https://www.uwe.ac.uk/study/library/research-support/manage-your-research-data/planning-your-project/know-your-legal-and-ethical-responsibilities",
+    "provider": "uwe-bristol",
+    "description": "University guidance on legal and ethical considerations when planning research and managing research data."
+  },
+  {
+    "name": "Kaggle - Data Cleaning",
+    "slug": "kaggle-data-cleaning",
+    "language": "en",
+    "url": "https://www.kaggle.com/learn/data-cleaning",
+    "provider": "kaggle",
+    "description": "A practical Kaggle course on identifying and addressing common data quality problems before analysis."
+  },
+  {
+    "name": "Jupyter Project",
+    "slug": "jupyter-project",
+    "language": "en",
+    "url": "https://jupyter.org/",
+    "provider": "project-jupyter",
+    "description": "The Project Jupyter website, providing access to tools and documentation for interactive computing and computational notebooks."
+  },
+  {
+    "name": "Jupyter Notebooks Tutorial",
+    "slug": "jupyter-notebooks-tutorial",
+    "language": "en",
+    "url": "https://coderefinery.github.io/jupyter",
+    "provider": "coderefinery",
+    "description": "A lesson on using Jupyter notebooks to combine executable code, explanatory text and computational results."
+  },
+  {
+    "name": "Introduction to Working with Data (Regular Expressions)",
+    "slug": "introduction-to-working-with-data-regular-expressions",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-data-intro/",
+    "provider": "library-carpentry",
+    "description": "A lesson for library and information professionals introducing regular expressions and pattern-based work with text data."
+  },
+  {
+    "name": "Introduction to Web Accessibility",
+    "slug": "introduction-to-web-accessibility",
+    "language": "en",
+    "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "provider": "w3c",
+    "description": "W3C guidance introducing web accessibility, its importance and the principles of making digital content accessible to disabled people."
+  },
+  {
+    "name": "Introduction to version control",
+    "slug": "introduction-to-version-control",
+    "language": "en",
+    "url": "https://coderefinery.github.io/git-intro/",
+    "provider": "coderefinery",
+    "description": "An introduction to Git version control for tracking changes and managing research software development."
+  },
+  {
+    "name": "Introduction to the Command Line for Genomics",
+    "slug": "introduction-to-the-command-line-for-genomics",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/shell-genomics/",
+    "provider": "data-carpentry",
+    "description": "A practical introduction to shell commands and file handling for genomic research workflows."
+  },
+  {
+    "name": "Introduction to R for Librarians",
+    "slug": "introduction-to-r-for-librarians",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-r/",
+    "provider": "library-carpentry",
+    "description": "An introductory R lesson for library and information professionals covering programming and data analysis fundamentals."
+  },
+  {
+    "name": "Introduction to R for Geospatial Data",
+    "slug": "introduction-to-r-for-geospatial-data",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/r-intro-geospatial",
+    "provider": "data-carpentry",
+    "description": "An introduction to R programming and data handling in preparation for working with geospatial data."
+  },
+  {
+    "name": "Introduction to Python for Librarians",
+    "slug": "introduction-to-python-for-librarians",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-python-intro/",
+    "provider": "library-carpentry",
+    "description": "A beginner Python lesson for library and information professionals introducing programming and working with data."
+  },
+  {
+    "name": "Introduction to parallel programming by the Carpentries",
+    "slug": "introduction-to-parallel-programming-by-the-carpentries",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/lesson-parallel-python/introduction.html",
+    "provider": "carpentries",
+    "description": "An introductory lesson on parallel programming in Python and using multiple computing resources to execute work."
+  },
+  {
+    "name": "Introduction to Parallel Computing",
+    "slug": "introduction-to-parallel-computing",
+    "language": "en",
+    "url": "https://dehesa.unex.es/server/api/core/bitstreams/c697d0af-8091-47a3-92fe-9ddd7233f9ff/content",
+    "provider": "university-of-extremadura",
+    "description": "Learning material introducing parallel computing concepts and approaches to executing computational tasks concurrently."
+  },
+  {
+    "name": "Introduction to Machine Learning with Scikit Learn",
+    "slug": "introduction-to-machine-learning-with-scikit-learn",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/machine-learning-novice-sklearn/",
+    "provider": "carpentries",
+    "description": "An introductory machine learning lesson using scikit-learn to explore model development and evaluation in Python."
+  },
+  {
+    "name": "Introduction to good practices in research software development by the Carpentries",
+    "slug": "introduction-to-good-practices-in-research-software-development-by-the-carpentries",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/good-practices-lesson/instructor/index.html",
+    "provider": "carpentries",
+    "description": "A lesson introducing good practices for developing reliable, maintainable and reproducible research software."
+  },
+  {
+    "name": "Introduction to Git",
+    "slug": "introduction-to-git",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-git/",
+    "provider": "library-carpentry",
+    "description": "A practical introduction to Git version control for library and information professionals."
+  },
+  {
+    "name": "Introduction to Geospatial Raster and Vector Data with R",
+    "slug": "introduction-to-geospatial-raster-and-vector-data-with-r",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/r-raster-vector-geospatial",
+    "provider": "data-carpentry",
+    "description": "A lesson on working with raster and vector geospatial data in R, including spatial data handling and visualisation."
+  },
+  {
+    "name": "Introduction to Geospatial Concepts",
+    "slug": "introduction-to-geospatial-concepts",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/organization-geospatial/",
+    "provider": "data-carpentry",
+    "description": "An introduction to geospatial data concepts, formats and coordinate systems for spatial research."
+  },
+  {
+    "name": "Introduction to deep learning by The Carpentries",
+    "slug": "introduction-to-deep-learning-by-the-carpentries",
+    "language": "en",
+    "url": "https://carpentries-lab.github.io/deep-learning-intro/",
+    "provider": "carpentries",
+    "description": "An introductory lesson on deep learning concepts and practical neural network development."
+  },
+  {
+    "name": "Introduction to Data for Archivists",
+    "slug": "introduction-to-data-for-archivists",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-data-intro-archives/",
+    "provider": "library-carpentry",
+    "description": "A lesson introducing data concepts and computational approaches relevant to archival collections and workflows."
+  },
+  {
+    "name": "Introduction to Cloud Computing for Genomics",
+    "slug": "introduction-to-cloud-computing-for-genomics",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/cloud-genomics",
+    "provider": "data-carpentry",
+    "description": "A practical introduction to cloud computing resources and their use in genomic data analysis."
+  },
+  {
+    "name": "Introducing Computational Thinking ",
+    "slug": "introducing-computational-thinking",
+    "language": "en",
+    "url": "https://librarycarpentry.github.io/lc-computational-thinking/",
+    "provider": "library-carpentry",
+    "description": "A lesson introducing computational thinking and approaches to breaking problems into manageable, structured tasks."
+  },
+  {
+    "name": "Intro to R and RStudio for Genomics",
+    "slug": "intro-to-r-and-rstudio-for-genomics",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/genomics-r-intro/",
+    "provider": "data-carpentry",
+    "description": "A practical introduction to R and RStudio for working with genomic research data."
+  },
+  {
+    "name": "Interviews with end-users of the software",
+    "slug": "interviews-with-end-users-of-the-software",
+    "language": "en",
+    "url": "https://www.nngroup.com/articles/user-interviews/",
+    "provider": "nngroup",
+    "description": "A user experience research article on planning and conducting interviews with users to understand their needs and experiences."
+  },
+  {
+    "name": "Intermediate Research Software Development Skills (Python)",
+    "slug": "intermediate-research-software-development-skills-python",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/python-intermediate-development/",
+    "provider": "software-carpentry",
+    "description": "Intermediate Python training for research software developers, focusing on software engineering practices beyond basic programming."
+  },
+  {
+    "name": "Improv, yes-and exercise",
+    "slug": "improv-yes-and-exercise",
+    "language": "en",
+    "url": "https://www.radicalagreement.com/post/yes-and-and-improv-teamwork",
+    "provider": "radical-agreement",
+    "description": "An article introducing the improvisation technique of accepting and building on others' ideas to support teamwork."
+  },
+  {
+    "name": "Image Processing with Python",
+    "slug": "image-processing-with-python",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/image-processing/",
+    "provider": "data-carpentry",
+    "description": "A practical lesson on using Python to manipulate, analyse and process digital images."
+  },
+  {
+    "name": "HPC Resources: RAM, CPUs/GPUs, I/O",
+    "slug": "hpc-resources-ram-cpusgpus-io",
+    "language": "en",
+    "url": "https://coderefinery.github.io/TTT4HPC_resource_management/",
+    "provider": "coderefinery",
+    "description": "Training on understanding and managing HPC resources, including memory, processors, accelerators and input/output."
+  },
+  {
+    "name": "How to write a good application",
+    "slug": "how-to-write-a-good-application",
+    "language": "en",
+    "url": "https://www.ukri.org/councils/esrc/guidance-for-applicants/how-to-write-a-good-application/",
+    "provider": "economic-and-social-research-council",
+    "description": "ESRC guidance on preparing research funding applications and communicating the rationale and quality of proposed research."
+  },
+  {
+    "name": "How to start a nonprofit organisation in the UK",
+    "slug": "how-to-start-a-nonprofit-organisation-in-the-uk",
+    "language": "en",
+    "url": "https://uk.indeed.com/career-advice/starting-new-job/non-profit-organisation-uk",
+    "provider": "indeed",
+    "description": "A career advice article introducing practical considerations when establishing a non-profit organisation in the UK."
+  },
+  {
+    "name": "How to say no at work without guilt or conflict",
+    "slug": "how-to-say-no-at-work-without-guilt-or-conflict",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/education-development/how-say-no-work-without-guilt-or-conflict",
+    "provider": "open-university",
+    "description": "An OpenLearn resource on setting boundaries and declining requests constructively in the workplace."
+  },
+  {
+    "name": "How to make good code reviews better",
+    "slug": "how-to-make-good-code-reviews-better",
+    "language": "en",
+    "url": "https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/",
+    "provider": "stack-overflow",
+    "description": "An article on improving software code reviews through constructive communication and effective reviewing practices."
+  },
+  {
+    "name": "How to document your research software",
+    "slug": "how-to-document-your-research-software",
+    "language": "en",
+    "url": "https://coderefinery.github.io/documentation/",
+    "provider": "coderefinery",
+    "description": "A lesson on documenting research software for users and developers to support understanding, reuse and maintenance."
+  },
+  {
+    "name": "How to build a skills-based organisation in 5 steps",
+    "slug": "how-to-build-a-skills-based-organisation-in-5-steps",
+    "language": "en",
+    "url": "https://www.muchskills.com/blog/mastering-the-skill-revolution-a-guide-to-becoming-a-skills-based-organisation-in-5-steps",
+    "provider": "muchskills",
+    "description": "An article outlining steps for adopting a skills-based approach to workforce planning and organisational development."
+  },
+  {
+    "name": "Harvard Business Review Project Management Handbook: How to Launch, Lead, and Sponsor Successful Projects",
+    "slug": "harvard-business-review-project-management-handbook-how-to-launch-lead-and-sponsor-successful-projects",
+    "language": "en",
+    "url": "https://www.amazon.co.uk/Harvard-Business-Project-Management-Handbook/dp/1647821266",
+    "provider": "hbr-handbooks",
+    "description": "A handbook on initiating, managing, leading and sponsoring projects, including practical approaches to project delivery."
+  },
+  {
+    "name": "Handling conflict",
+    "slug": "handling-conflict",
+    "language": "en",
+    "url": "https://third-bit.com/py-rse/teams.html#teams-conflict",
+    "provider": "",
+    "description": "Guidance on recognising and managing conflict within research software teams, from Research Software Engineering with Python."
+  },
+  {
+    "name": "Governance in The Turing Way",
+    "slug": "governance-in-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/foreword/governance",
+    "provider": "turing-way",
+    "description": "A description of governance arrangements and decision-making practices within The Turing Way community."
+  },
+  {
+    "name": "Google Machine Learning Crash Course",
+    "slug": "google-machine-learning-crash-course",
+    "language": "en",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "provider": "google",
+    "description": "A practical online introduction to machine learning concepts, model training, evaluation and common modelling challenges."
+  },
+  {
+    "name": "GitHub's Building Community",
+    "slug": "githubs-building-community",
+    "language": "en",
+    "url": "https://opensource.guide/building-community/",
+    "provider": "open-source-guides",
+    "description": "An open source guide on attracting contributors, supporting participation and building a welcoming project community."
+  },
+  {
+    "name": "GitHub Documentation",
+    "slug": "github-documentation",
+    "language": "en",
+    "url": "https://docs.github.com/en",
+    "provider": "github",
+    "description": "Technical documentation and guidance on using GitHub for repository hosting, collaboration, automation and software development."
+  },
+  {
+    "name": "Git branch design",
+    "slug": "git-branch-design",
+    "language": "en",
+    "url": "https://coderefinery.github.io/git-branch-design/",
+    "provider": "coderefinery",
+    "description": "A lesson on choosing and organising Git branching strategies to support collaborative software development."
+  },
+  {
+    "name": "GAN Implementation in PyTorch",
+    "slug": "gan-implementation-in-pytorch",
+    "language": "en",
+    "url": "https://www.baeldung.com/cs/pytorch-generative-adversarial-networks",
+    "provider": "baeldung",
+    "description": "A tutorial introducing generative adversarial networks and implementing them using PyTorch."
+  },
+  {
+    "name": "Galaxy Project",
+    "slug": "galaxy-project",
+    "language": "en",
+    "url": "https://galaxyproject.org/",
+    "provider": "galaxy-project",
+    "description": "The Galaxy project website, providing access to a platform and resources for accessible, reproducible computational analysis."
+  },
+  {
+    "name": "Futures, Foresight and Horizon scanning",
+    "slug": "futures-foresight-and-horizon-scanning",
+    "language": "en",
+    "url": "https://foresightprojects.blog.gov.uk/2018/11/01/futures-foresight-and-horizon-scanning-finding-a-way-forward/",
+    "provider": "uk-government",
+    "description": "A UK Government blog article introducing futures thinking, foresight and horizon scanning for anticipating change and informing decisions."
+  },
+  {
+    "name": "Funding higher education in Wales",
+    "slug": "funding-higher-education-in-wales",
+    "language": "en|cy",
+    "url": "https://www.medr.cymru/en/funding-for-providers/",
+    "provider": "medr",
+    "description": "Official information on funding arrangements for higher education providers in Wales."
+  },
+  {
+    "name": "Funding higher education in Scotland",
+    "slug": "funding-higher-education-in-scotland",
+    "language": "en|gd",
+    "url": "https://www.sfc.ac.uk/our-funding/university-funding/",
+    "provider": "scottish-funding-council",
+    "description": "Official guidance on university funding in Scotland and the role of the Scottish Funding Council."
+  },
+  {
+    "name": "Funding Higher Education in Northern Ireland",
+    "slug": "funding-higher-education-in-northern-ireland",
+    "language": "en",
+    "url": "https://www.economy-ni.gov.uk/articles/higher-education-quality-related-research-qr-funding",
+    "provider": "department-for-economy-northern-ireland",
+    "description": "Official information on quality-related research funding for higher education in Northern Ireland."
+  },
+  {
+    "name": "Funding higher education in England",
+    "slug": "funding-higher-education-in-england",
+    "language": "en",
+    "url": "https://www.ukri.org/publications/research-england-how-we-fund-higher-education-providers/how-we-fund-higher-education-providers/",
+    "provider": "uk-research-and-innovation",
+    "description": "Research England guidance explaining funding mechanisms for higher education providers in England."
+  },
+  {
+    "name": "Foundations of Astronomical Data Science",
+    "slug": "foundations-of-astronomical-data-science",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/astronomy-python/",
+    "provider": "data-carpentry",
+    "description": "A practical lesson on working with astronomical data using Python and computational data science techniques."
+  },
+  {
+    "name": "Five things you need to know about research data management and the law",
+    "slug": "five-things-you-need-to-know-about-research-data-management-and-the-law",
+    "language": "en",
+    "url": "https://www.dcc.ac.uk/sites/default/files/documents/publications/3amendedFive%20things.....%20(8-Page).pdf",
+    "provider": "digital-curation-centre",
+    "description": "A Digital Curation Centre briefing introducing legal issues relevant to research data management."
+  },
+  {
+    "name": "Finding Your Way To R For Data Science",
+    "slug": "finding-your-way-to-r-for-data-science",
+    "language": "en",
+    "url": "https://education.rstudio.com/learn/",
+    "provider": "rstudio",
+    "description": "A collection of educational pathways and resources for learning R and applying it to data science."
+  },
+  {
+    "name": "Exploring career mentoring and coaching",
+    "slug": "exploring-career-mentoring-and-coaching",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/money-business/exploring-career-mentoring-and-coaching/content-section-overview?active-tab=description-tab",
+    "provider": "open-university",
+    "description": "An OpenLearn course exploring career mentoring and coaching and their use in supporting professional development."
+  },
+  {
+    "name": "Everything you wanted to know about applying for grants but didn't ask",
+    "slug": "everything-you-wanted-to-know-about-applying-for-grants-but-didnt-ask",
+    "language": "en|es",
+    "url": "https://github.com/MetaDocencia/AccesoFinanciacion/blob/main/hidden-curriculum.md",
+    "provider": "metadocencia",
+    "description": "A collaborative initiative to make the implicit knowledge, expectations and practices associated with grant applications more accessible. It explores the development of a curriculum and coaching programme to support equitable access to funding, particularly for researchers and organisations in lower-income countries."
+  },
+  {
+    "name": "Event Organisation Guide",
+    "slug": "event-organisation-guide",
+    "language": "en",
+    "url": "https://event-organisation-guide.readthedocs.io/en/latest/index.html",
+    "provider": "institute-for-research-software",
+    "description": "A practical guide to planning, organising and delivering events, including coordination and logistical considerations."
+  },
+  {
+    "name": "Ethics and law - The Turing Way",
+    "slug": "ethics-and-law-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/ethical-research/law-policy/law-policy-ethics",
+    "provider": "turing-way",
+    "description": "Handbook guidance exploring the relationship between ethical research practice, law and policy."
+  },
+  {
+    "name": "Ethical and legal issues (University of Oxford)",
+    "slug": "ethical-and-legal-issues-university-of-oxford",
+    "language": "en",
+    "url": "https://researchdata.ox.ac.uk/ethical-and-legal-issues",
+    "provider": "research-data-oxford",
+    "description": "University of Oxford guidance on ethical and legal considerations in research data management."
+  },
+  {
+    "name": "Ethical and Legal Issues (University of Liverpool)",
+    "slug": "ethical-and-legal-issues-university-of-liverpool",
+    "language": "en",
+    "url": "https://www.liverpool.ac.uk/library/research-data-management/essentials/ethical-and-legal/",
+    "provider": "university-of-liverpool",
+    "description": "University of Liverpool guidance on ethical and legal responsibilities when managing research data."
+  },
+  {
+    "name": "El Control de Versiones con Git",
+    "slug": "el-control-de-versiones-con-git",
+    "language": "es",
+    "url": "https://swcarpentry.github.io/git-novice-es",
+    "provider": "software-carpentry",
+    "description": "A Spanish-language Software Carpentry lesson introducing version control with Git. It covers creating repositories, tracking changes, exploring revision history, working with remote repositories, collaborating with others and resolving conflicts to support reproducible research and software development."
+  },
+  {
+    "name": "Effective communication in the workplace",
+    "slug": "effective-communication-in-the-workplace",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/money-business/effective-communication-the-workplace/content-section-overview?active-tab=description-tab",
+    "provider": "open-university",
+    "description": "An OpenLearn course on developing effective interpersonal and professional communication skills in the workplace."
+  },
+  {
+    "name": "Digital Humanities Climate Coalition Toolkit",
+    "slug": "digital-humanities-climate-coalition-toolkit",
+    "language": "en",
+    "url": "https://sas-dhrh.github.io/dhcc-toolkit/",
+    "provider": "digital-humanities-climate-coalition",
+    "description": "A toolkit supporting digital humanities practitioners in understanding and reducing the environmental impact of their research activities."
+  },
+  {
+    "name": "Difficult Conversations: How to discuss what matters most",
+    "slug": "difficult-conversations-how-to-discuss-what-matters-most",
+    "language": "en",
+    "url": "https://www.stoneandheen.com/difficult-conversations",
+    "provider": "stone-and-heen",
+    "description": "A book on preparing for and navigating difficult conversations, including understanding different perspectives and communicating constructively."
+  },
+  {
+    "name": "Diátaxis Framework",
+    "slug": "diataxis-framework",
+    "language": "en",
+    "url": "https://diataxis.fr/",
+    "provider": "diataxis",
+    "description": "A framework for structuring technical documentation around tutorials, how-to guides, reference material and explanations."
+  },
+  {
+    "name": "Day-to-day working on clusters",
+    "slug": "day-to-day-working-on-clusters",
+    "language": "en",
+    "url": "https://coderefinery.github.io/TTT4HPC_Interactive/",
+    "provider": "coderefinery",
+    "description": "Practical training on interactive working and routine use of high-performance computing clusters."
+  },
+  {
+    "name": "Datasheets for Datasets",
+    "slug": "datasheets-for-datasets",
+    "language": "en",
+    "url": "http://dx.doi.org/10.1145/3458723",
+    "provider": "acm-digital-library",
+    "description": "A research paper proposing structured datasheets to document dataset creation, composition, intended uses and limitations."
+  },
+  {
+    "name": "Databases and SQL by The Carpentries",
+    "slug": "databases-and-sql-by-the-carpentries",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/sql-novice-survey/",
+    "provider": "carpentries",
+    "description": "An introductory practical lesson on using SQL to query and combine data in relational databases."
+  },
+  {
+    "name": "Data Wrangling and Processing for Genomics",
+    "slug": "data-wrangling-and-processing-for-genomics",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/wrangling-genomics/",
+    "provider": "data-carpentry",
+    "description": "A lesson on processing and managing genomic data through command-line tools and computational workflows."
+  },
+  {
+    "name": "Data Wranglers: Overview - The Turing Way",
+    "slug": "data-wranglers-overview-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/collaboration/research-infrastructure-roles/data-wrangler",
+    "provider": "turing-way",
+    "description": "Handbook guidance introducing the role of data wranglers and their contributions to research infrastructure and data workflows."
+  },
+  {
+    "name": "Data visualization using Python",
+    "slug": "data-visualization-using-python",
+    "language": "en",
+    "url": "https://coderefinery.github.io/data-visualization-python/",
+    "provider": "coderefinery",
+    "description": "A lesson on creating and interpreting data visualisations using Python tools."
+  },
+  {
+    "name": "Data Visualisation - The Turing Way",
+    "slug": "data-visualisation-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-visualisation/",
+    "provider": "turing-way",
+    "description": "Handbook guidance on presenting research data visually and choosing appropriate approaches to communicating findings."
+  },
+  {
+    "name": "Data Organization in Spreadsheets for Social Scientists",
+    "slug": "data-organization-in-spreadsheets-for-social-scientists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/spreadsheets-socialsci/",
+    "provider": "data-carpentry",
+    "description": "A lesson on organising social science data in spreadsheets to support consistent, reliable analysis."
+  },
+  {
+    "name": "Data Organization in Spreadsheets for Ecologists",
+    "slug": "data-organization-in-spreadsheets-for-ecologists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/",
+    "provider": "data-carpentry",
+    "description": "A lesson on structuring ecological data in spreadsheets and avoiding common data organisation problems."
+  },
+  {
+    "name": "Data Organisation in Spreadsheets - The Turing Way",
+    "slug": "data-organisation-in-spreadsheets-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-spreadsheets",
+    "provider": "turing-way",
+    "description": "Handbook guidance on organising spreadsheet data consistently to improve quality, analysis and reuse."
+  },
+  {
+    "name": "Data Management with SQL for Social Scientists",
+    "slug": "data-management-with-sql-for-social-scientists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/sql-socialsci/",
+    "provider": "data-carpentry",
+    "description": "A practical SQL lesson for social scientists on querying, filtering and combining data in relational databases."
+  },
+  {
+    "name": "Data Management with SQL for Ecologists",
+    "slug": "data-management-with-sql-for-ecologists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/sql-ecology-lesson/",
+    "provider": "data-carpentry",
+    "description": "A practical SQL lesson for ecologists on querying and managing relational research data."
+  },
+  {
+    "name": "Data Management Plans - DCC",
+    "slug": "data-management-plans-dcc",
+    "language": "en",
+    "url": "https://www.dcc.ac.uk/resources/data-management-plans",
+    "provider": "digital-curation-centre",
+    "description": "A collection of guidance and resources for preparing data management plans and addressing research data requirements."
+  },
+  {
+    "name": "Data Management Plan - The Turing Way",
+    "slug": "data-management-plan-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/rdm/rdm-dmp",
+    "provider": "turing-way",
+    "description": "Handbook guidance on developing data management plans for documenting how research data will be handled throughout a project."
+  },
+  {
+    "name": "Data Cleaning with OpenRefine for Social Scientists",
+    "slug": "data-cleaning-with-openrefine-for-social-scientists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/openrefine-socialsci/",
+    "provider": "data-carpentry",
+    "description": "A lesson for social scientists on using OpenRefine to identify inconsistencies, clean and transform tabular research data."
+  },
+  {
+    "name": "Data Cleaning with OpenRefine for Ecologists",
+    "slug": "data-cleaning-with-openrefine-for-ecologists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/OpenRefine-ecology-lesson/",
+    "provider": "data-carpentry",
+    "description": "A practical lesson for ecologists on cleaning and transforming research data using OpenRefine."
+  },
+  {
+    "name": "Data Analysis and Visualization with R for Social Scientists",
+    "slug": "data-analysis-and-visualization-with-r-for-social-scientists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/r-socialsci/",
+    "provider": "data-carpentry",
+    "description": "A lesson on using R to manipulate, analyse and visualise social science research data."
+  },
+  {
+    "name": "Data Analysis and Visualization with Python for Social Scientists",
+    "slug": "data-analysis-and-visualization-with-python-for-social-scientists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/python-socialsci/",
+    "provider": "data-carpentry",
+    "description": "A lesson on using Python to manipulate, analyse and visualise social science research data."
+  },
+  {
+    "name": "Data Analysis and Visualization in R for Ecologists",
+    "slug": "data-analysis-and-visualization-in-r-for-ecologists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/R-ecology-lesson/",
+    "provider": "data-carpentry",
+    "description": "A practical R lesson covering data manipulation, analysis and visualisation using ecological research examples."
+  },
+  {
+    "name": "Data Analysis and Visualization in Python for Ecologists",
+    "slug": "data-analysis-and-visualization-in-python-for-ecologists",
+    "language": "en",
+    "url": "https://datacarpentry.github.io/python-ecology-lesson/",
+    "provider": "data-carpentry",
+    "description": "A practical Python lesson on manipulating, analysing and visualising ecological research data."
+  },
+  {
+    "name": "CSCCE's project management for STEM professionals",
+    "slug": "cscces-project-management-for-stem-professionals",
+    "language": "en",
+    "url": "https://www.cscce.org/trainings/project-management-for-scientists/",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "Professional training on planning, coordinating and managing projects in scientific and technical settings."
+  },
+  {
+    "name": "CSCCE's guide on how to steward large-scale collaborations",
+    "slug": "cscces-guide-on-how-to-steward-large-scale-collaborations",
+    "language": "en",
+    "url": "https://www.cscce.org/trainings/cscce-mini-workshops/",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "A link to CSCCE mini-workshops, including learning opportunities relevant to coordinating and stewarding collaborative research communities."
+  },
+  {
+    "name": "CSCCE mini-workshop on the topic of giving and receiving feedback",
+    "slug": "cscce-mini-workshop-on-the-topic-of-giving-and-receiving-feedback",
+    "language": "en",
+    "url": "https://www.cscce.org/trainings/cscce-mini-workshops/",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "A link to CSCCE mini-workshops, including training on constructive feedback in scientific and community settings."
+  },
+  {
+    "name": "CSCCE catalogue",
+    "slug": "cscce",
+    "language": "en",
+    "url": "https://www.cscce.org/",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "The CSCCE website, providing access to training, resources and guidance for scientific community management and collaboration."
+  },
+  {
+    "name": "Continuous integration - The Turing Way",
+    "slug": "continuous-integration-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/ci",
+    "provider": "turing-way",
+    "description": "Handbook guidance on using continuous integration to automate checks and improve the reliability of research software."
+  },
+  {
+    "name": "Containers on clusters",
+    "slug": "containers-on-clusters",
+    "language": "en",
+    "url": "https://coderefinery.github.io/hpc-containers/",
+    "provider": "coderefinery",
+    "description": "A lesson on using containerised software environments on high-performance computing clusters to support portability and reproducibility."
+  },
+  {
+    "name": "CSCCE community participation model",
+    "slug": "cscce-community-participation-model",
+    "language": "en",
+    "url": "https://www.cscce.org/resources/cpm/",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "A model describing different modes of participation in scientific communities and supporting intentional community engagement."
+  },
+  {
+    "name": "Community governance resources",
+    "slug": "community-governance-resources",
+    "language": "en",
+    "url": "https://docs.google.com/spreadsheets/d/1k8t1VPdcwKH7ZGaCA0q8NNxbFKQKkZGPth3nhfkKwAA/edit?gid=1287139202#gid=1287139202",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "A spreadsheet collecting resources on community governance and organisational decision-making practices."
+  },
+  {
+    "name": "Community and Community Roles - The Turing Way",
+    "slug": "community-and-community-roles-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/foreword/community/",
+    "provider": "turing-way",
+    "description": "Handbook guidance on community participation and the different roles that support The Turing Way project."
+  },
+  {
+    "name": "Collaborative version control with Git and GitHub by the Carpentries",
+    "slug": "collaborative-version-control-with-git-and-github-by-the-carpentries",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/collaborative-git-and-github-lesson/",
+    "provider": "carpentries",
+    "description": "A practical lesson on using Git and GitHub for collaborative software development, including managing changes across contributors."
+  },
+  {
+    "name": "Collaborative distributed version control",
+    "slug": "collaborative-distributed-version-control",
+    "language": "en",
+    "url": "https://coderefinery.github.io/git-collaborative/",
+    "provider": "coderefinery",
+    "description": "A lesson on collaborative Git workflows, working with shared repositories and integrating contributions from multiple developers."
+  },
+  {
+    "name": "Collaborating and sharing using GitHub without command line",
+    "slug": "collaborating-and-sharing-using-github-without-command-line",
+    "language": "en",
+    "url": "https://coderefinery.github.io/github-without-command-line/",
+    "provider": "coderefinery",
+    "description": "A lesson on using the GitHub web interface to share and collaborate on repositories without command-line tools."
+  },
+  {
+    "name": "Code Testing - The Turing Way",
+    "slug": "code-testing-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/testing",
+    "provider": "turing-way",
+    "description": "Handbook guidance introducing software testing and practices for checking the reliability of research code."
+  },
+  {
+    "name": "Code Styling and Linting - The Turing Way",
+    "slug": "code-styling-and-linting-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/reproducible-research/code-quality/code-quality-style/",
+    "provider": "turing-way",
+    "description": "Handbook guidance on code formatting, style conventions and linting tools to improve readability and consistency."
+  },
+  {
+    "name": "CMake workshop (based on ENCCS version)",
+    "slug": "cmake-workshop-based-on-enccs-version",
+    "language": "en",
+    "url": "https://coderefinery.github.io/cmake-workshop/",
+    "provider": "coderefinery",
+    "description": "A practical workshop on using CMake to configure and build software projects."
+  },
+  {
+    "name": "Cloud Native Glossary",
+    "slug": "cloud-native-glossary",
+    "language": "en",
+    "url": "https://glossary.cncf.io/",
+    "provider": "cloud-native",
+    "description": "The Cloud Native Glossary is a community-driven, vendor-neutral resource developed under the Cloud Native Computing Foundation (CNCF). It provides accessible definitions and explanations of cloud native concepts, technologies and practices, including cloud computing, containers, Kubernetes, distributed systems, microservices, DevOps, infrastructure management, scalability and security. It aims to make complex technical terminology understandable to both technical and non-technical audiences."
+  },
+  {
+    "name": "Choose an open source license",
+    "slug": "choose-an-open-source-license",
+    "language": "en",
+    "url": "https://choosealicense.com/",
+    "provider": "choose-open-source-license",
+    "description": "An online guide to choosing open source software licences and understanding their permissions and obligations."
+  },
+  {
+    "name": "CHAOSS community metrics",
+    "slug": "chaoss-community-metrics",
+    "language": "en",
+    "url": "https://chaoss.community/metrics/",
+    "provider": "chaoss",
+    "description": "A collection of metrics and guidance for assessing the health and sustainability of open source communities."
+  },
+  {
+    "name": "Carpentries Instructor Training",
+    "slug": "carpentries-instructor-training",
+    "language": "en",
+    "url": "https://carpentries.org/instructor-training/",
+    "provider": "carpentries",
+    "description": "Instructor training covering evidence-informed teaching practices, inclusive learning environments and delivery of Carpentries workshops."
+  },
+  {
+    "name": "Carpentries Collaborative Lesson Development Training",
+    "slug": "carpentries-collaborative-lesson-development-training",
+    "language": "en",
+    "url": "https://carpentries.github.io/lesson-development-training/",
+    "provider": "carpentries",
+    "description": "Training on collaboratively designing, developing and maintaining effective open learning materials using Carpentries lesson development practices."
+  },
+  {
+    "name": "Building Better Research Software",
+    "slug": "building-better-research-software",
+    "language": "en",
+    "url": "https://carpentries-incubator.github.io/better-research-software/",
+    "provider": "software-carpentry",
+    "description": "Training materials on improving research software through practical software engineering practices and maintainable development approaches."
+  },
+  {
+    "name": "Budget allocations for UK Research and Innovation",
+    "slug": "budget-allocations-for-uk-research-and-innovation",
+    "language": "en",
+    "url": "https://www.ukri.org/publications/explainer-ukri-budget-allocations/budget-allocations-for-uk-research-and-innovation/",
+    "provider": "uk-research-and-innovation",
+    "description": "An official UKRI explanation of research and innovation budget allocations and their distribution across funding areas."
+  },
+  {
+    "name": "Bringing up problems at work (without making things worse)",
+    "slug": "bringing-up-problems-at-work-without-making-things-worse",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/education-development/bringing-problems-work-without-making-things-worse",
+    "provider": "open-university",
+    "description": "An OpenLearn resource on raising workplace concerns constructively and managing potentially difficult discussions."
+  },
+  {
+    "name": "Automation and Make",
+    "slug": "automation-and-make",
+    "language": "en",
+    "url": "https://swcarpentry.github.io/make-novice",
+    "provider": "software-carpentry",
+    "description": "A practical lesson on using Make to automate computational tasks and manage dependencies between workflow steps."
+  },
+  {
+    "name": "Automated testing",
+    "slug": "automated-testing",
+    "language": "en",
+    "url": "https://coderefinery.github.io/testing/",
+    "provider": "coderefinery",
+    "description": "A lesson introducing automated software tests and their use in improving code reliability and reproducibility."
+  },
+  {
+    "name": "Assessing the health of open source communities",
+    "slug": "assessing-the-health-of-open-source-communities",
+    "language": "en",
+    "url": "https://james.howison.name/pubs/CrowstonHowison-AssessingHealth.pdf",
+    "provider": "crowston-and-howison",
+    "description": "A research paper examining approaches to assessing the health of open source software communities."
+  },
+  {
+    "name": "Apache Software Foundation",
+    "slug": "apache-software-foundation",
+    "language": "en",
+    "url": "https://www.apache.org/",
+    "provider": "apache-software-foundation",
+    "description": "The Apache Software Foundation website, providing information on its open source projects, community governance and development practices."
+  },
+  {
+    "name": "Análisis y visualización de datos usando Python",
+    "slug": "anlisis-y-visualizacin-de-datos-usando-python",
+    "language": "es",
+    "url": "https://datacarpentry.github.io/python-ecology-lesson-es/",
+    "provider": "data-carpentry",
+    "description": "A Spanish-language Data Carpentry lesson introducing Python for data analysis and visualisation using ecological research datasets. It covers programming fundamentals, working with tabular data, data manipulation using pandas, combining datasets and creating visualisations to support scientific research."
+  },
+  {
+    "name": "An R reproducibility toolkit for the practical researcher",
+    "slug": "an-r-reproducibility-toolkit-for-the-practical-researcher",
+    "language": "en",
+    "url": "https://reproducibility.rocks/",
+    "provider": "reproducibility-rocks",
+    "description": "A collection of training materials and tools for making R-based computational research reproducible."
+  },
+  {
+    "name": "Diversity and inclusion in the workplace",
+    "slug": "diversity-and-inclusion-in-the-workplace",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/money-business/diversity-and-inclusion-the-workplace",
+    "provider": "open-university",
+    "description": "An OpenLearn course on diversity and inclusion in the workplace, relevant to understanding inclusive behaviours and allyship."
+  },
+  {
+    "name": "Accelerator and GPU programming",
+    "slug": "accelerator-and-gpu-programming",
+    "language": "en",
+    "url": "https://medium.com/@mahdiall99/gpu-programming-a-brief-introduction-1150f8a53f15",
+    "provider": "medium",
+    "description": "An introductory article on GPU programming and using graphics processing units to accelerate computational tasks."
+  },
+  {
+    "name": "A guide to using virtual events to facilitate community building: Selecting and testing online tools",
+    "slug": "a-guide-to-using-virtual-events-to-facilitate-community-building-selecting-and-testing-online-tools",
+    "language": "en",
+    "url": "https://zenodo.org/records/4521211",
+    "provider": "center-for-scientific-collaboration-and-community-engagement",
+    "description": "A guide to selecting and testing online tools for virtual events designed to support community building."
+  },
+  {
+    "name": "3 metrics to measure your open source community health",
+    "slug": "3-metrics-to-measure-your-open-source-community-health",
+    "language": "en",
+    "url": "https://opensource.com/article/20/3/community-metrics",
+    "provider": "opensource-com",
+    "description": "An article introducing three metrics for evaluating open source community health and participation."
+  },
+  {
+    "name": "10 ways to be respectful",
+    "slug": "10-ways-to-be-respectful",
+    "language": "en",
+    "url": "https://www.uwl.ac.uk/student-life/building-uwl-community/10-ways-be-respectful",
+    "provider": "university-of-west-london",
+    "description": "University guidance on respectful behaviour and contributing to an inclusive university community."
+  },
+  {
+    "name": "10 simple rules for writing '10 Simple Rules' papers",
+    "slug": "10-simple-rules-for-writing-10-simple-rules-papers",
+    "language": "en",
+    "url": "https://scientistseessquirrel.wordpress.com/2023/10/31/10-simple-rules-for-writing-10-simple-rules-papers/",
+    "provider": "scientist-sees-squirrel",
+    "description": "A blog article offering advice on writing research communication articles in the 'Ten Simple Rules' format."
+  },
+  {
+    "name": "Reproducible computational environment with Docker",
+    "slug": "reproducible-computational-environment-with-docker",
+    "language": "en",
+    "url": "https://reproducibility.rocks/materials/day4/01-docker/",
+    "provider": "reproducibility-rocks",
+    "description": "A practical lesson on using Docker to create reproducible computational environments for research."
+  }
+]

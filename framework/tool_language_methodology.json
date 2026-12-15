@@ -1,5 +1,29 @@
 [
   {
+    "name": "MARC 21",
+    "description": "A family of formats for representing and exchanging bibliographic, authority, holdings, classification and community information records in machine-readable form, used in library catalogues.",
+    "slug": "marc-21",
+    "kind": "language",
+    "url": "https://www.loc.gov/marc/",
+    "learning_resources": "marc-to-dublin-core-crosswalk"
+  },
+  {
+    "name": "Metadata crosswalks",
+    "description": "Mapping the elements of one metadata schema to equivalent elements of another schema, for example to convert MARC 21 or MODS records to Dublin Core for discovery systems.",
+    "slug": "metadata-crosswalks",
+    "kind": "methodology",
+    "url": "https://en.wikipedia.org/wiki/Schema_crosswalk",
+    "learning_resources": "mods-to-dublin-core-metadata-element-set-mapping"
+  },
+  {
+    "name": "Metadata Object Description Schema (MODS)",
+    "description": "An XML schema for bibliographic metadata, derived from MARC 21 and using language-based element names.",
+    "slug": "mods",
+    "kind": "language",
+    "url": "https://www.loc.gov/standards/mods/,mods-to-dublin-core-metadata-element-set-mapping",
+    "learning_resources": "mods-to-dublin-core-metadata-element-set-mapping"
+  },
+  {
     "name": "Massively Parallel Processing (MPP)",
     "description": "Massively Parallel Processing (MPP) is distributed hardware/system architecture using many independent compute nodes working together. It is often paired with Message Passing Parallelism and sharing the same acronym, which is a distributed computing model where independent processes coordinate and share data by explicitly sending and receiving messages over a network.",
     "slug": "massively-parallel-processing",
@@ -89,7 +113,7 @@
   },
   {
     "name": "Zip files",
-    "description": "An archive file format that supports lossless data compression. ",
+    "description": "An archive file format that supports lossless data compression.",
     "slug": "zip-files",
     "kind": "tool",
     "url": "https://en.wikipedia.org/wiki/ZIP_(file_format)",
@@ -369,7 +393,7 @@
   },
   {
     "name": "UDP",
-    "description": "User Datagram Protocol (UDP)  is fast, lightweight, connectionless transport layer protocol used in IT networks that prioritises speed over reliability by sending data (datagrams) immediately without establishing a connection with no guarantee of packet delivery, ordering or error correction. ",
+    "description": "User Datagram Protocol (UDP) is fast, lightweight, connectionless transport layer protocol used in IT networks that prioritises speed over reliability by sending data (datagrams) immediately without establishing a connection with no guarantee of packet delivery, ordering or error correction.",
     "slug": "udp",
     "kind": "methodology",
     "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol",

@@ -1,5 +1,47 @@
 [
   {
+    "name": "Library of Congress",
+    "slug": "library-of-congress",
+    "url": "https://www.loc.gov",
+    "ror": "https://ror.org/04p405e02",
+    "description": "The national library of the United States. It maintains the MARC 21 and MODS metadata standards."
+  },
+  {
+    "name": "Teaching Open Source (TOS)",
+    "slug": "tos",
+    "url": "https://teachingopensource.org",
+    "ror": "",
+    "description": "A community of educators and practitioners involving students in open source"
+  },
+  {
+    "name": "ICT4SEdu Collective",
+    "slug": "ict4sedu-collective",
+    "url": "https://github.com/ICT4SEdu-Collective",
+    "ror": "",
+    "description": "The ICT4SEdu Collective is an open community of educators and researchers focused on integrating sustainability into Information and Communication Technology (ICT) and computing education.\r\nPart of the broader ICT4S (Information and Communication Technologies for Sustainability) Education Initiative, the group builds shared, open-access teaching materials about sustainability in computing."
+  },
+  {
+    "name": "Newcastle University",
+    "slug": "newcastle-university",
+    "url": "https://www.ncl.ac.uk/",
+    "ror": "https://ror.org/01kj2bm70",
+    "description": "The University of Newcastle upon Tyne, which trades as Newcastle University, is a public research university based in Newcastle upon Tyne, England. It has overseas campuses in Singapore and Malaysia."
+  },
+  {
+    "name": "N8 Centre of Excellence in Computationally Intensive Research (N8 CIR)",
+    "slug": "n8cir",
+    "url": "https://n8cir.org.uk",
+    "ror": "",
+    "description": "The N8 Centre of Excellence in Computationally Intensive Research (N8 CIR) focuses on the creation of a Centre of Excellence (CoE) in CIR methods, skills, and facilities to underpin the strategic research objectives of the N8 universities (Durham, Lancaster, Leeds, Liverpool, Manchester, Newcastle, Sheffield and York)."
+  },
+  {
+    "name": "LinkedIn Learning",
+    "slug": "linkedin-learning",
+    "url": "https://www.linkedin.com/learning/",
+    "ror": "",
+    "description": "LinkedIn Learning is an online skill-building platform offering expert-led courses across business, technology, and creative topics, plus certification prep and AI learning pathways."
+  },
+  {
     "name": "Northwestern University",
     "slug": "northwestern-university",
     "url": "https://www.northwestern.edu/",

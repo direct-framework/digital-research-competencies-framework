@@ -4,8 +4,8 @@
     "description": "Ability to understand, develop and apply classification schemes, taxonomies, thesauri and controlled vocabularies to classify, index and organise information resources and concepts, supporting consistency, discovery and retrieval.",
     "slug": "classification-schemes-and-taxonomies",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "subject-indexing|library-of-Congress-subject-headings-lcss|medical-subject-headings-mesh|getty-art-achitecture-thesaurus-att|classification-web-plus",
-    "learning_resources": "",
+    "tools_languages_methodologies": "subject-indexing|library-of-Congress-subject-headings-lcss|medical-subject-headings-mesh|getty-art-achitecture-thesaurus-att|classification-web-plus|mods|metadata-crosswalks|marc-21",
+    "learning_resources": "marc-to-dublin-core-crosswalk|mods-to-dublin-core-metadata-element-set-mapping",
     "related_skills": "metadata-standards",
     "rank": "1010"
   },
@@ -34,7 +34,7 @@
     "description": "Enable data discovery, appropriate access, sharing and reuse.",
     "slug": "data-access-and-sharing",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "",
+    "tools_languages_methodologies": "fair-data",
     "learning_resources": "rdmkit|the-fair-principles-the-turing-way|open-science-essentials-video-recording",
     "related_skills": "data-lifecycle-management",
     "rank": "68"
@@ -55,7 +55,7 @@
     "slug": "data-and-information-management",
     "competency": "data-engineering",
     "tools_languages_methodologies": "reference-bibliography-management",
-    "learning_resources": "data-organisation-in-spreadsheets-the-turing-way|rdmkit|tidy-data-for-librarians",
+    "learning_resources": "data-organisation-in-spreadsheets-the-turing-way|rdmkit|tidy-data-for-librarians|introduction-to-data-management",
     "related_skills": "data-modelling-and-design|database-management",
     "rank": "45"
   },
@@ -84,7 +84,7 @@
     "description": "Ability to steward and enrich data to ensure it is accurate, well-annotated, properly documented, accessible and preserved for long-term reuse.",
     "slug": "data-curation",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "",
+    "tools_languages_methodologies": "fair-data",
     "learning_resources": "rdmkit",
     "related_skills": "data-lifecycle-management",
     "rank": "78"
@@ -96,7 +96,7 @@
     "competency": "data-engineering",
     "tools_languages_methodologies": "care-principles-for-indigenous-data-governance|gdpr",
     "learning_resources": "ethics-and-law-the-turing-way|know-your-legal-and-ethical-responsibilities|responsible-ai-risk-register|responsible-ai-tool-selection-for-researchers",
-    "related_skills": "data-lifecycle-management|trusted-research-and-research-security",
+    "related_skills": "data-lifecycle-management|data-preservation-retention-and-disposal|trusted-research-and-research-security",
     "rank": "82"
   },
   {
@@ -105,7 +105,7 @@
     "slug": "data-lifecycle-management",
     "competency": "data-engineering",
     "tools_languages_methodologies": "care-principles-for-indigenous-data-governance|data-citation|data-management-plans|data-versioning|dmponline|fair-data|open-formats|persistent-identifiers-pid",
-    "learning_resources": "data-management-plan-the-turing-way|data-management-plans-dcc|rdmkit|the-fair-principles-the-turing-way|version-control-for-data-the-turing-way",
+    "learning_resources": "introduction-to-data-management",
     "related_skills": "data-management-planning|data-acquisition|data-access-and-sharing|data-curation|data-governance-protection-and-ethics|data-preservation-retention-and-disposal",
     "rank": "55"
   },
@@ -114,13 +114,13 @@
     "description": "Plan how data will be managed, including requirements, responsibilities and resources.",
     "slug": "data-management-planning",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "",
+    "tools_languages_methodologies": "fair-data",
     "learning_resources": "data-management-plan-the-turing-way|data-management-plans-dcc|rdmkit",
     "related_skills": "data-lifecycle-management",
     "rank": "59"
   },
   {
-    "name": "Data modelling and design",
+    "name": "Data modelling, formats and design",
     "description": "Ability to plan, architect and implement data systems using appropriate data formats that satisfy research requirements and manage data assets.",
     "slug": "data-modelling-and-design",
     "competency": "data-engineering",
@@ -131,12 +131,12 @@
   },
   {
     "name": "Data preservation, retention and disposal",
-    "description": "Ensure long-term preservation and manage retention and disposal decisions, protecting data and meeting ethical obligations.",
+    "description": "Understanding of long-term data preservation (archiving), retention and disposal practices to protect data and meet legal, regulatory and ethical obligations.",
     "slug": "data-preservation-retention-and-disposal",
     "competency": "data-engineering",
     "tools_languages_methodologies": "",
     "learning_resources": "rdmkit",
-    "related_skills": "data-lifecycle-management",
+    "related_skills": "data-lifecycle-management|data-governance-protection-and-ethics",
     "rank": "95"
   },
   {
@@ -174,8 +174,8 @@
     "description": "Ability to understand, create, manage and use metadata to describe data and information resources, supporting their organisation, discoverability, accessibility and reuse.",
     "slug": "metadata-standards",
     "competency": "data-engineering",
-    "tools_languages_methodologies": "subject-indexing",
-    "learning_resources": "what-are-metadata-standards-dcc",
+    "tools_languages_methodologies": "subject-indexing|mods|metadata-crosswalks|marc-21",
+    "learning_resources": "what-are-metadata-standards-dcc|marc-to-dublin-core-crosswalk|mods-to-dublin-core-metadata-element-set-mapping",
     "related_skills": "classification-schemes-and-taxonomies",
     "rank": "100"
   },
@@ -365,7 +365,7 @@
     "slug": "green-computing",
     "competency": "software-engineering",
     "tools_languages_methodologies": "",
-    "learning_resources": "digital-humanities-climate-coalition-toolkit|advocacy-for-sustainable-research|sustainable-computing-in-science|green-software-practitioner|sustainable-organisational-framework-for-technology-soft-essentials|green-software-use-on-hpc|principles-of-sustainable-software-engineering|sparkhub-training-and-guidance|carbon-literacy|driving-digital-sustainability|green-coding-training-courses|postgraduate-certificate-in-green-software-engineering|ifgict-green-it-certification|green-digital-certificate",
+    "learning_resources": "digital-humanities-climate-coalition-toolkit|advocacy-for-sustainable-research|sustainable-computing-in-science|green-software-practitioner|sustainable-organisational-framework-for-technology-soft-essentials|green-software-use-on-hpc|principles-of-sustainable-software-engineering|sparkhub-training-and-guidance|carbon-literacy|driving-digital-sustainability|green-coding-training-courses|postgraduate-certificate-in-green-software-engineering|ifgict-green-it-certification|green-digital-certificate|ict4sedu-collective-courses-on-sustainable-and-green-computing",
     "related_skills": "profiling-and-optimising-code",
     "rank": "530"
   },
@@ -785,7 +785,7 @@
     "slug": "hpc-software-stack",
     "competency": "hpc-infrastructure",
     "tools_languages_methodologies": "binary-executables|blas|compilers|cuda|gcc|gdb|intel-vtune|lapack|libraries|linux|message-passing-interface-mpi|nvidia-hpc-sdk|nvidia-nsight|openmp|operating-systems|spack-io|unix|valgrind",
-    "learning_resources": "shareing-training-catalogue",
+    "learning_resources": "shareing-training-catalogue|n8-cir-internships",
     "related_skills": "environment-and-package-management|highperformance-storage-systems|cluster-management",
     "rank": "830"
   },
@@ -805,7 +805,7 @@
     "slug": "parallel-computing-and-usage-of-hpc-systems",
     "competency": "hpc-infrastructure",
     "tools_languages_methodologies": "apache-spark|apptainer|cuda|distributed-computing|hpc-tiers|load-balancing|memory-hierarchies|post-processing|ray|scalability-analysis|sylc",
-    "learning_resources": "shareing-training-catalogue",
+    "learning_resources": "shareing-training-catalogue|n8-cir-internships",
     "related_skills": "scientific-computing|parallel-programming|job-scheduling-and-resource-management|performance-analysis-and-optimisation",
     "rank": "870"
   },
@@ -931,7 +931,7 @@
   },
   {
     "name": "Legal and regulatory awareness",
-    "description": "Understanding of legislation and legal responsibilities when conducting work in specific research areas.",
+    "description": "Understanding of legislation, legal responsibilities and regulatory obligations when conducting work in specific research areas.",
     "slug": "legal-and-regulatory-awareness",
     "competency": "research-skills",
     "tools_languages_methodologies": "clinical-trials-regulations|export-control|gdpr|intellectual-property-ip|licensing|medical-devices",
@@ -1001,13 +1001,13 @@
   },
   {
     "name": "Analytical skills and problem solving",
-    "description": "Ability to break down complex problems, evaluate information and available options critically, and select the most effective solution based on logical reasoning.",
+    "description": "Ability to break down complex problems, evaluate information and available options critically, and select the most effective solution through logical reasoning.",
     "slug": "analytical-skills-and-problem-solving",
     "competency": "personal-attributes-and-self-management",
     "tools_languages_methodologies": "",
     "learning_resources": "introducing-computational-thinking",
     "related_skills": "",
-    "rank": "940"
+    "rank": "10"
   },
   {
     "name": "Business acumen",
@@ -1018,6 +1018,16 @@
     "learning_resources": "",
     "related_skills": "",
     "rank": "990"
+  },
+  {
+    "name": "Critical thinking",
+    "description": "Ability to critically evaluate information, evidence, arguments and assumptions, recognise biases and limitations, and draw independent, well-reasoned conclusions and judgements.",
+    "slug": "critical-thinking",
+    "competency": "personal-attributes-and-self-management",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "",
+    "rank": "12"
   },
   {
     "name": "Curiosity",
@@ -1070,6 +1080,16 @@
     "rank": "955"
   },
   {
+    "name": "Leadership and influence",
+    "description": "Ability to take initiative, provide direction, lead by example and positively influence and empower others to work towards shared goals, regardless of formal authority or position.",
+    "slug": "Leadership-and-influence",
+    "competency": "personal-attributes-and-self-management",
+    "tools_languages_methodologies": "",
+    "learning_resources": "influence-skills-for-leaders-and-managers",
+    "related_skills": "",
+    "rank": "1000"
+  },
+  {
     "name": "Maintaining focus",
     "description": "Ability to concentrate on a specific task despite distractions.",
     "slug": "maintaining-focus",
@@ -1080,7 +1100,7 @@
     "rank": "1040"
   },
   {
-    "name": "Positive engagement",
+    "name": "Motivation and positive engagement",
     "description": "Demonstrating a genuine interest, energy, enthusiasm and positive attitude toward tasks, learning and collaboration.",
     "slug": "positive-engagement",
     "competency": "personal-attributes-and-self-management",
@@ -1180,16 +1200,6 @@
     "rank": "1100"
   },
   {
-    "name": "Influencing, persuasion and negotiation",
-    "description": "Communicating effectively to shape opinions, reach agreements, and achieve mutually beneficial outcomes while respecting others' viewpoints",
-    "slug": "influencing-persuasion-and-negotiation",
-    "competency": "interpersonal-relationship-management",
-    "tools_languages_methodologies": "",
-    "learning_resources": "",
-    "related_skills": "understanding-other-peoples-goals-and-motivations",
-    "rank": "1150"
-  },
-  {
     "name": "Meeting chairing and management",
     "description": "Ability to organise, chair and facilitate meetings effectively, managing discussions, encouraging constructive participation and ensuring clear decisions, outcomes and follow-up actions.",
     "slug": "meeting-chairing-and-management",
@@ -1208,6 +1218,16 @@
     "learning_resources": "",
     "related_skills": "",
     "rank": "1110"
+  },
+  {
+    "name": "Persuasion and negotiation",
+    "description": "Communicating effectively to shape opinions, reach agreements, and achieve mutually beneficial outcomes while respecting others' viewpoints.",
+    "slug": "influencing-persuasion-and-negotiation",
+    "competency": "interpersonal-relationship-management",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "understanding-other-peoples-goals-and-motivations",
+    "rank": "1150"
   },
   {
     "name": "Recognising stereotypes and unconscious bias",
@@ -1261,7 +1281,7 @@
   },
   {
     "name": "Understanding, extracting and documenting other people's ideas or knowledge",
-    "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person’s insights or expertise for shared use.",
+    "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person's insights or expertise for shared use.",
     "slug": "understanding-extracting-and-documenting-other-peoples-ideas-or-knowledge",
     "competency": "teamwork",
     "tools_languages_methodologies": "",
@@ -1525,7 +1545,7 @@
     "slug": "people-and-team-management",
     "competency": "people-and-team-management",
     "tools_languages_methodologies": "",
-    "learning_resources": "",
+    "learning_resources": "succeeding-as-a-new-manager",
     "related_skills": "",
     "rank": "1230"
   },
@@ -1655,7 +1675,7 @@
     "slug": "project-management",
     "competency": "programme-project-and-operational-management",
     "tools_languages_methodologies": "agile|delegation|prince2|scrum|waterfall",
-    "learning_resources": "cscces-project-management-for-stem-professionals|harvard-business-review-project-management-handbook-how-to-launch-lead-and-sponsor-successful-projects|agile-fundamentals-university-of-manchester|tooling-for-project-design-presentation|tooling-for-project-design-video-recording",
+    "learning_resources": "cscces-project-management-for-stem-professionals|harvard-business-review-project-management-handbook-how-to-launch-lead-and-sponsor-successful-projects|agile-fundamentals-university-of-manchester|tooling-for-project-design-presentation|tooling-for-project-design-video-recording|succeeding-as-a-new-manager",
     "related_skills": "project-scoping-and-setting-realistic-goals|meeting-chairing-and-management|stakeholder-and-user-engagement",
     "rank": "1410"
   },

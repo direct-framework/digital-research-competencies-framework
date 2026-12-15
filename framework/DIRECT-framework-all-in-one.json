@@ -17,7 +17,7 @@
             },
             {
               "slug": "data-modelling-and-design",
-              "name": "Data modelling and design",
+              "name": "Data modelling, formats and design",
               "description": "Ability to plan, architect and implement data systems using appropriate data formats that satisfy research requirements and manage data assets."
             },
             {
@@ -73,7 +73,7 @@
             {
               "slug": "data-preservation-retention-and-disposal",
               "name": "Data preservation, retention and disposal",
-              "description": "Ensure long-term preservation and manage retention and disposal decisions, protecting data and meeting ethical obligations."
+              "description": "Understanding of long-term data preservation (archiving), retention and disposal practices to protect data and meet legal, regulatory and ethical obligations."
             },
             {
               "slug": "metadata-standards",
@@ -594,7 +594,7 @@
             {
               "slug": "legal-and-regulatory-awareness",
               "name": "Legal and regulatory awareness",
-              "description": "Understanding of legislation and legal responsibilities when conducting work in specific research areas."
+              "description": "Understanding of legislation, legal responsibilities and regulatory obligations when conducting work in specific research areas."
             }
           ]
         }
@@ -613,7 +613,12 @@
             {
               "slug": "analytical-skills-and-problem-solving",
               "name": "Analytical skills and problem solving",
-              "description": "Ability to break down complex problems, evaluate information and available options critically, and select the most effective solution based on logical reasoning."
+              "description": "Ability to break down complex problems, evaluate information and available options critically, and select the most effective solution through logical reasoning."
+            },
+            {
+              "slug": "critical-thinking",
+              "name": "Critical thinking",
+              "description": "Ability to critically evaluate information, evidence, arguments and assumptions, recognise biases and limitations, and draw independent, well-reasoned conclusions and judgements."
             },
             {
               "slug": "responsibility-and-accountability",
@@ -627,7 +632,7 @@
             },
             {
               "slug": "positive-engagement",
-              "name": "Positive engagement",
+              "name": "Motivation and positive engagement",
               "description": "Demonstrating a genuine interest, energy, enthusiasm and positive attitude toward tasks, learning and collaboration."
             },
             {
@@ -644,6 +649,11 @@
               "slug": "business-acumen",
               "name": "Business acumen",
               "description": "Understanding and application of fundamental business principles to make informed decisions that drive success."
+            },
+            {
+              "slug": "Leadership-and-influence",
+              "name": "Leadership and influence",
+              "description": "Ability to take initiative, provide direction, lead by example and positively influence and empower others to work towards shared goals, regardless of formal authority or position."
             },
             {
               "slug": "goalsetting",
@@ -724,8 +734,8 @@
             },
             {
               "slug": "influencing-persuasion-and-negotiation",
-              "name": "Influencing, persuasion and negotiation",
-              "description": "Communicating effectively to shape opinions, reach agreements, and achieve mutually beneficial outcomes while respecting others' viewpoints"
+              "name": "Persuasion and negotiation",
+              "description": "Communicating effectively to shape opinions, reach agreements, and achieve mutually beneficial outcomes while respecting others' viewpoints."
             },
             {
               "slug": "stakeholder-management",
@@ -767,7 +777,7 @@
             {
               "slug": "understanding-extracting-and-documenting-other-peoples-ideas-or-knowledge",
               "name": "Understanding, extracting and documenting other people's ideas or knowledge",
-              "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person\u2019s insights or expertise for shared use."
+              "description": "Ability to actively listen, ask clarifying questions and accurately capture and organise another person's insights or expertise for shared use."
             }
           ]
         }

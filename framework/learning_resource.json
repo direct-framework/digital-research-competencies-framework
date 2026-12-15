@@ -1,5 +1,69 @@
 [
   {
+    "name": "MODS to Dublin Core Metadata Element Set Mapping",
+    "slug": "mods-to-dublin-core-metadata-element-set-mapping",
+    "language": "en",
+    "url": "https://www.loc.gov/standards/mods/mods-dcsimple.html",
+    "provider": "library-of-congress",
+    "description": "Mapping of MODS elements to the 15 elements of the Dublin Core Metadata Element Set."
+  },
+  {
+    "name": "MARC to Dublin Core Crosswalk",
+    "slug": "marc-to-dublin-core-crosswalk",
+    "language": "en",
+    "url": "https://www.loc.gov/marc/marc2dc.html",
+    "provider": "library-of-congress",
+    "description": "Mapping of MARC 21 fields to unqualified and qualified Dublin Core elements."
+  },
+  {
+    "name": "Requirements Engineering",
+    "slug": "requirement-engineering",
+    "language": "en",
+    "url": "https://teachingopensource.org/Requirements_Engineering,_CSU_Long_Beach,_Penzenstadler",
+    "provider": "tos",
+    "description": "This course aims to equip students to develop techniques of software-intensive systems through successful requirements analysis techniques and requirements engineering.\r\nStudents learn systematic process of developing requirements through cooperative problem analysis, representation, and validation."
+  },
+  {
+    "name": "ICT4SEdu Collective Courses on Sustainable and Green Computing",
+    "slug": "ict4sedu-collective-courses-on-sustainable-and-green-computing",
+    "language": "en",
+    "url": "https://github.com/ICT4SEdu-Collective/ict4sedu/blob/main/Courses.md",
+    "provider": "ict4sedu-collective",
+    "description": "This repository is a collection of resources for teaching and learning about sustainability in computing."
+  },
+  {
+    "name": "Introduction to Data Management",
+    "slug": "introduction-to-data-management",
+    "language": "en",
+    "url": "https://newcastlerse-training.github.io/data-management-carpentry/",
+    "provider": "newcastle-university",
+    "description": "Research increasingly depends on digital data. Whether you are collecting measurements in the field, analysing simulation outputs, recording interviews, working with images, or managing spreadsheets, the data you create must be stored, organised, documented, and maintained throughout its lifecycle.\r\nGood data management makes research more efficient, more reproducible, and easier to share with collaborators. Poor data management can result in wasted time, duplicated effort, lost information, and difficulty reproducing results."
+  },
+  {
+    "name": "N8 CIR Internships",
+    "slug": "n8-cir-internships",
+    "language": "en",
+    "url": "https://n8cir.org.uk/internships/",
+    "provider": "n8cir",
+    "description": "The N8 Centre of Excellence in Computationally Intensive Research (N8 CIR) offers paid eight-week internships that give students the opportunity to contribute to real research projects while developing computational and digital research skills. Working alongside researchers and digital Research Technical Professionals (dRTPs), interns gain hands-on experience of research, software, data and high-performance computing while exploring potential careers in digital research and innovation."
+  },
+  {
+    "name": "Influence Skills for Leaders and Managers",
+    "slug": "influence-skills-for-leaders-and-managers",
+    "language": "en",
+    "url": "https://www.linkedin.com/learning/influence-skills-for-leaders-and-managers/influencing-at-the-leadership-level-25859458",
+    "provider": "linkedin-learning",
+    "description": "Influence is the art and science of positively impacting people’s beliefs and actions to produce results. To influence others, you need to build relationships to lead and manage people. In this course, instructor Melody Wilding shares her experiences and scientifically-backed tools so you can start inspiring your teams to act and get things done."
+  },
+  {
+    "name": "Succeeding as a New Manager",
+    "slug": "succeeding-as-a-new-manager",
+    "language": "en",
+    "url": "https://www.linkedin.com/learning/paths/succeeding-as-a-new-manager-professional-certificate-by-linkedin-learning",
+    "provider": "linkedin-learning",
+    "description": "These courses equip you with the essential tools needed to succeed as a modern leader, from effective communication and performance management to employee engagement, change management, and fostering diversity and inclusion."
+  },
+  {
     "name": "What is open source?",
     "slug": "what-is-open-source",
     "language": "en",

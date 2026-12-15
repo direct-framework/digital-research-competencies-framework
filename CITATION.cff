@@ -39,7 +39,7 @@ authors:
     family-names: Hogan
     email: emma.hogan@metoffice.gov.uk
     affiliation: Met Office
-    orcid: ''    
+    orcid: 'https://orcid.org/0009-0007-8920-4200'    
   - given-names: "Adrian"
     family-names: "D'Alessandro"
     email: a.dalessandro@imperial.ac.uk

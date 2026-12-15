@@ -8,10 +8,9 @@
 
 # DIgital REsearch CompeTencies (DIRECT) Framework
 
-This work is part of the [DIRECT project](https://github.com/direct-framework). This repository contains the definition a competencies framework for digital Research Technology Professionals (dRPTs).
+This work is part of the [DIRECT project](https://github.com/direct-framework). This repository contains the definition of a competencies framework for digital Research Technical Professionals (dRTPs).
 
-The DIgital REsearch CompeTencies (DIRECT) Framework helps classify and describe a wide range of technical and non-technical skills used across various digital research roles. These include digital Research Technical Professionals (dRTPs) across domains (such as Research Software 
-Engineers (RSEs), data managers, stewards, specialists and archivists, community managers, research software group leads, lab technicians), researchers, principal investigators (PIs), and many more. 
+The DIgital REsearch CompeTencies (DIRECT) Framework helps classify and describe a wide range of technical and non-technical skills used across various digital research roles. These include digital Research Technical Professionals (dRTPs) across domains (such as Research Software Engineers (RSEs), data managers, stewards, specialists and archivists, community managers, research software group leads, lab technicians), researchers, principal investigators (PIs), and many more.
 
 The DIRECT Framework brings together **skills** (abilities to perform tasks or behaviours we possess) together with **technology tools, methodologies and programming or data description languages** that demonstrate knowledge and proficiency, alongside **learning resources** to support skill development. The framework also provides a [shared language](#terminology-definitions) for recognising expertise, planning training, and mapping career pathways.
 
@@ -19,36 +18,36 @@ A [sister repository](https://github.com/direct-framework/direct-webapp) contain
 
 ## DIRECT competency framework
 
-The framework definition is located in the [framework folder](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework) of this repository.
+The framework definition is located in the [framework folder](framework) of this repository.
 Data files are provided in JSON and CSV formats.
 
 ### Terminology definitions
 
-[Definitions of terms](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/terminology.md) we use in the framework provide a shared language for use across various user communities.
+[Definitions of terms](framework/terminology.md) we use in the framework provide a shared language for use across various user communities.
 
 ### Skills and competencies
 
 **Skills** are classified in **competencies** which are in turn contained in bigger **competency domains**.
 
-A [**skill**](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/skill.csv) is a specific, learnable and demonstrable behaviour or ability to perform a task to an expected standard and guided by certain community values or practices.
+A [**skill**](framework/skill.csv) is a specific, learnable and demonstrable behaviour or ability to perform a task to an expected standard and guided by certain community values or practices.
 Skills are observable, trainable and assessable. Multiple skills may contribute to the development of a broader competency.
 
-A [**competency**](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/competency.csv) is an integrated set of skills - knowledge, behaviours and professional practices required to perform effectively in a defined context.
+A [**competency**](framework/competency.csv) is an integrated set of skills - knowledge, behaviours and professional practices required to perform effectively in a defined context.
 Competencies describe what effective performance looks like, combining technical capability with application, responsibility and professional conduct.
 
-A [**competency domain**](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/competency_domain.csv) is a high-level thematic grouping of related competencies that together represent a broad area of technical or professional capability.
+A [**competency domain**](framework/competency_domain.csv) is a high-level thematic grouping of related competencies that together represent a broad area of technical or professional capability.
 Competency domains provide the structural framework for organising the competencies and skills within the framework and help users navigate related capability areas.
 
 ### Skill levels
 
-A [**skill level**](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/skill_level.csv) describes the degree of proficiency, autonomy or awareness demonstrated in applying a skill (performing a task or a behaviour).
-Skill levels are used during creation of personal profiles ("skill wheels") when a user their skills either through self-assessment or together with a line manager as part of professional development review.
+A [**skill level**](framework/skill_level.csv) describes the degree of proficiency, autonomy or awareness demonstrated in applying a skill (performing a task or a behaviour).
+Skill levels are used during creation of personal profiles ("skill wheels") when a user assesses their skills either through self-assessment or together with a line manager as part of professional development review.
 
 ### Professional development resources
 
 #### Demonstrator resources
 
-[Tools, methodologies and languages](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/tool_methodology_language.csv) are demonstrators of skills.
+[Tools, methodologies and languages](framework/tool_language_methodology.csv) are demonstrators of skills.
 
 A **(computational) tool** is a software application, platform or system used to perform computational tasks or support research activities.
 Computational tools enable the execution of tasks associated with a skill but do not themselves constitute the skill.
@@ -60,11 +59,11 @@ Methodologies provide conceptual technical or non-technical frameworks for apply
 
 #### Learning resources
 
-A [**learning resource**](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework/learning_resource.csv) is a material or an activity that helps individuals develop skills or learn to use tools, languages, and methodologies relevant to their role or specialty.
+A [**learning resource**](framework/learning_resource.csv) is a material or an activity that helps individuals develop skills or learn to use tools, languages, and methodologies relevant to their role or specialty.
 
 ## Data model
 
-See the [framework data model](https://github.com/direct-framework/digital-research-competencies-framework/tree/main/framework#data-model).
+See the [framework data model](framework/README.md#data-model).
 
 ### Related skills & competencies frameworks
 
@@ -126,8 +125,8 @@ See [LICENSE.md](./LICENSE.md) for details.
 
 Please cite this work as follows:
 
-```
-Nenadic, A., Reed, P., Horsfall, D., Goel, A., Chadwick, E., Hogan, E., D'Alessandro, A., de Boer, L., Cooper, J., & Katz, D. (2026). DIRECT competencies framework for digital Research Technical Professionals (v2.0.0). Zenodo. https://doi.org/10.5281/zenodo.19485964
+```text
+Nenadic, A., Reed, P., Horsfall, D., Goel, A., Chadwick, E., Hogan, E., D'Alessandro, A., de Boer, L., Cooper, J., & Katz, D. (2026). DIRECT competencies framework for digital Research Technical Professionals (v2.3.0). Zenodo. https://doi.org/10.5281/zenodo.19485964
 ```
 
 ## Acknowledgements

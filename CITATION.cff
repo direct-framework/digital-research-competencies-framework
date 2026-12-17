@@ -32,7 +32,7 @@ authors:
     family-names: Hogan
     email: emma.hogan@metoffice.gov.uk
     affiliation: Met Office
-    orcid: ''
+    orcid: 'https://orcid.org/0009-0007-8920-4200'
   - given-names: Adrian
     family-names: D'Alessandro
     email: a.dalessandro@imperial.ac.uk
@@ -67,6 +67,10 @@ authors:
     email: l.saul@soton.ac.uk
     affiliation: University of Southampton
     orcid: 'https://orcid.org/0009-0000-6422-0342'
+  - given-names: Mark
+    family-names: Colley
+    affiliation: UCL
+    orcid: 'https://orcid.org/0000-0001-5207-5029'
 repository-code: 'https://github.com/direct-framework/digital-research-competencies-framework'
 url: 'https://github.com/direct-framework/digital-research-competencies-framework'
 abstract: >-

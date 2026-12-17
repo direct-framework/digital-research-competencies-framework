@@ -1,1 +1,891 @@
-[{"name": "SHAREing", "slug": "shareing", "url": "https://shareing-dri.github.io/training", "ror": "", "description": "Discover external training opportunities in HPC, AI, research software engineering, programming, performance optimisation, and related topics.\r\n\r\nThis is a signposting resource created by the SHAREing project. SHAREing support has been used to curate, organise, and present publicly available training opportunities in a searchable format. The courses listed here are provided by third-party organisations and are not funded, delivered, or maintained by SHAREing unless explicitly stated. Course content, availability, schedules, and registration are the responsibility of the individual providers."}, {"name": "INCO Academy", "slug": "inco-academy", "url": "https://www.academy.inco-group.co/", "ror": "", "description": ""}, {"name": "IFGICT", "slug": "ifgict", "url": "https://ifgict.org", "ror": "", "description": ""}, {"name": "London School of International Business", "slug": "london-school-of-international-business", "url": "https://www.lsib.co.uk", "ror": "", "description": ""}, {"name": "Green Coding Solutions GmbH", "slug": "green-coding-solutions-gmbh", "url": "https://www.green-coding.io", "ror": "", "description": ""}, {"name": "Jisc", "slug": "jisc", "url": "https://www.jisc.ac.uk/", "ror": "https://ror.org/01rv9gx86", "description": ""}, {"name": "The Carbon Literacy Trust", "slug": "the-carbon-literacy-trust", "url": "https://carbonliteracy.com/about-us/trustees/", "ror": "", "description": ""}, {"name": "SPARKHub", "slug": "sparkhub", "url": "https://sparkhub.eu", "ror": "", "description": ""}, {"name": "Microsoft Learn", "slug": "microsoft-learn", "url": "https://learn.microsoft.com", "ror": "", "description": ""}, {"name": "EMBL-EBI", "slug": "embl-ebi", "url": "https://www.ebi.ac.uk/", "ror": "https://ror.org/02catss52", "description": ""}, {"name": "NetDRIVE", "slug": "netdrive", "url": "https://uknetdrive.org", "ror": "", "description": ""}, {"name": "RCM Cooperative", "slug": "rcm-cooperative", "url": "https://www.rcmcooperative.com/", "ror": "", "description": "RCM Cooperative works with and for communities to develop and refine their capacity for equitable, resilient and collaborative research."}, {"name": "Institute for Research Software", "slug": "institute-for-research-software", "url": "https://www.software.ac.uk/", "ror": "https://ror.org/0455awd29", "description": "The Institute for Research Software, previously the Software Sustainability Institute, is the UK’s national centre of expertise for research software."}, {"name": "HPC Carpentry", "slug": "hpc-carpentry", "url": "https://www.hpc-carpentry.org", "ror": "", "description": ""}, {"name": "CodeRefinery", "slug": "coderefinery", "url": "https://coderefinery.org", "ror": "", "description": ""}, {"name": "UK Government", "slug": "uk-government", "url": "https://gov.uk", "ror": "", "description": ""}, {"name": "Greg Wilson", "slug": "greg-wilson", "url": "https://third-bit.com/about/", "ror": "", "description": ""}, {"name": "Software Carpentry", "slug": "software-carpentry", "url": "https://software-carpentry.org/", "ror": "https://ror.org/03vebqe40", "description": ""}, {"name": "NNGroup", "slug": "nngroup", "url": "https://www.nngroup.com/", "ror": "", "description": ""}, {"name": "Opensource.com", "slug": "opensource-com", "url": "https://opensource.com/", "ror": "", "description": ""}, {"name": "CHAOSS", "slug": "chaoss", "url": "https://chaoss.community/", "ror": "", "description": ""}, {"name": "Open Source Guides", "slug": "open-source-guides", "url": "https://opensource.guide/", "ror": "", "description": ""}, {"name": "Research Software Engineering with Python (Irving et al)", "slug": "research-software-engineering-with-python-irving-et-al", "url": "https://third-bit.com/py-rse/", "ror": "", "description": ""}, {"name": "Scientist Sees Squirrel", "slug": "scientist-sees-squirrel", "url": "https://scientistseessquirrel.wordpress.com/", "ror": "", "description": ""}, {"name": "Acas", "slug": "acas", "url": "https://www.acas.org.uk/", "ror": "", "description": ""}, {"name": "GitHub", "slug": "github", "url": "https://github.com/", "ror": "", "description": ""}, {"name": "UK Research and Innovation (UKRI)", "slug": "uk-research-and-innovation-ukri", "url": "https://www.ukri.org/", "ror": "", "description": ""}, {"name": "Economic and Social Research Council (ESRC)", "slug": "economic-and-social-research-council-esrc", "url": "https://www.ukri.org/councils/esrc/", "ror": "", "description": ""}, {"name": "University of York", "slug": "university-of-york", "url": "https://www.york.ac.uk/", "ror": "", "description": ""}, {"name": "University of West London", "slug": "university-of-west-london", "url": "https://www.uwl.ac.uk/", "ror": "https://ror.org/03e5mzp60", "description": ""}, {"name": "WebAIM", "slug": "webaim", "url": "https://webaim.org/", "ror": "", "description": ""}, {"name": "EVERSE", "slug": "everse", "url": "https://everse.software/", "ror": "", "description": ""}, {"name": "Wikipedia", "slug": "wikipedia", "url": "https://www.wikipedia.org/", "ror": "", "description": ""}, {"name": "W3C", "slug": "w3c", "url": "https://www.w3.org/", "ror": "https://ror.org/0059y1582", "description": ""}, {"name": "UWE Bristol", "slug": "uwe-bristol", "url": "https://www.uwe.ac.uk/", "ror": "https://ror.org/02nwg5t34", "description": ""}, {"name": "University of Sheffield", "slug": "university-of-sheffield", "url": "https://www.sheffield.ac.uk/", "ror": "https://ror.org/05krs5044", "description": ""}, {"name": "University of Liverpool", "slug": "university-of-liverpool", "url": "https://www.liverpool.ac.uk/", "ror": "https://ror.org/04xs57h96", "description": ""}, {"name": "TOP500", "slug": "top500", "url": "https://www.top500.org/", "ror": "", "description": ""}, {"name": "TLDRLegal", "slug": "tldrlegal", "url": "https://tldrlegal.com/", "ror": "", "description": ""}, {"name": "The University of Manchester", "slug": "the-university-of-manchester", "url": "https://www.manchester.ac.uk/", "ror": "https://ror.org/027m9bs27", "description": ""}, {"name": "The Turing Way", "slug": "the-turing-way", "url": "https://the-turing-way.netlify.app/", "ror": "https://ror.org/035dkdb55", "description": ""}, {"name": "The Carpentries", "slug": "the-carpentries", "url": "https://carpentries.org/", "ror": "https://ror.org/0356fgm10", "description": ""}, {"name": "Stone and Heen", "slug": "stone-and-heen", "url": "https://stoneandheen.com/", "ror": "", "description": ""}, {"name": "Stack Overflow", "slug": "stack-overflow", "url": "https://stackoverflow.com/", "ror": "", "description": ""}, {"name": "Scientific Python Library Development Guide", "slug": "scientific-python-library-development-guide", "url": "https://learn.scientific-python.org/development/", "ror": "", "description": ""}, {"name": "RStudio", "slug": "rstudio", "url": "https://posit.co/", "ror": "", "description": ""}, {"name": "rOpenSci", "slug": "ropensci", "url": "https://ropensci.org/", "ror": "https://ror.org/019jywm96", "description": ""}, {"name": "Research Data Oxford", "slug": "research-data-oxford", "url": "https://researchdata.ox.ac.uk/", "ror": "https://ror.org/052gg0110", "description": ""}, {"name": "Reproducibility Rocks", "slug": "reproducibility-rocks", "url": "http://reproducibility.rocks/", "ror": "", "description": ""}, {"name": "RedHat", "slug": "redhat", "url": "https://www.redhat.com/", "ror": "", "description": ""}, {"name": "pyOpenSci", "slug": "pyopensci", "url": "https://www.pyopensci.org/", "ror": "https://ror.org/01hqyj078", "description": ""}, {"name": "PTP", "slug": "ptp", "url": "https://www.ptptraining.com/", "ror": "", "description": ""}, {"name": "Open University", "slug": "open-university", "url": "https://www.open.ac.uk/", "ror": "https://ror.org/05mzfcs16", "description": ""}, {"name": "OLS", "slug": "ols", "url": "https://openlifesci.org/", "ror": "https://ror.org/02epwtt47", "description": ""}, {"name": "NVIDIA", "slug": "nvidia", "url": "https://www.nvidia.com/", "ror": "", "description": ""}, {"name": "Mitchel, M. et al", "slug": "mitchel-m-et-al", "url": "https://www.m-mitchell.com/", "ror": "", "description": ""}, {"name": "MetaDocencia", "slug": "metadocencia", "url": "https://www.metadocencia.org/", "ror": "", "description": ""}, {"name": "Library Carpentry", "slug": "library-carpentry", "url": "https://librarycarpentry.org/", "ror": "", "description": ""}, {"name": "Kaggle", "slug": "kaggle", "url": "https://www.kaggle.com/", "ror": "", "description": ""}, {"name": "HBR Handbooks", "slug": "hbr-handbooks", "url": "https://hbr.org/", "ror": "", "description": ""}, {"name": "Green Software Foundation", "slug": "green-software-foundation", "url": "https://greensoftware.foundation/", "ror": "", "description": ""}, {"name": "Erin Meyer", "slug": "erin-meyer", "url": "https://erinmeyer.com/", "ror": "", "description": ""}, {"name": "ELIXIR Europe", "slug": "elixir-europe", "url": "https://elixir-europe.org/", "ror": "https://ror.org/044rwnt51", "description": ""}, {"name": "Digital Humanities Climate Coalition", "slug": "digital-humanities-climate-coalition", "url": "https://digitalhumanities-uk-ie.org/community-interest-groups/digital-humanities-climate-coalition/", "ror": "", "description": ""}, {"name": "Diataxis", "slug": "diataxis", "url": "https://diataxis.fr/", "ror": "", "description": ""}, {"name": "DCC", "slug": "dcc", "url": "https://www.dcc.ac.uk/", "ror": "https://ror.org/01k9d6864", "description": ""}, {"name": "Data Carpentry", "slug": "data-carpentry", "url": "https://datacarpentry.org/", "ror": "", "description": ""}, {"name": "CSCCE: Center for Scientific Collaboration and Community Engagement", "slug": "cscce-center-for-scientific-collaboration-and-community-engagement", "url": "https://www.cscce.org/", "ror": "https://ror.org/03xaryf14", "description": ""}, {"name": "Code Review Anxiety Workbook", "slug": "code-review-anxiety-workbook", "url": "https://developer-success-lab.gitbook.io/code-review-anxiety-workbook-1", "ror": "", "description": ""}, {"name": "Cloud Native", "slug": "cloud-native", "url": "https://www.cncf.io/", "ror": "", "description": ""}, {"name": "Choose an open source license", "slug": "choose-an-open-source-license", "url": "https://choosealicense.com/", "ror": "", "description": ""}, {"name": "AWS", "slug": "aws", "url": "https://aws.amazon.com/", "ror": "", "description": ""}, {"name": "ACM Digital Library", "slug": "acm-digital-library", "url": "https://dl.acm.org/", "ror": "", "description": ""}]
+[
+  {
+    "name": "Strategic TEchnical Platform for University Technical Professionals (STEP-UP)",
+    "slug": "step-up",
+    "url": "https://step-up.ac.uk/",
+    "ror": "",
+    "description": "Strategic TEchnical Platform for University Technical Professionals (STEP-UP) supports \"digital Research Technical Professionals\" (dRTPs) and researchers working with research software, research data and research computing infrastructure, in the London region and beyond."
+  },
+  {
+    "name": "Society of Research Software Engineering (SocRSE)",
+    "slug": "soc-rse",
+    "url": "https://society-rse.org",
+    "ror": "",
+    "description": "The Society of Research Software Engineering aims to establish a research environment that recognises the vital role of software in research. They work to increase software skills across everyone in research, promote collaboration between researchers and software experts, and support the creation of an academic career path for Research Software Engineers."
+  },
+  {
+    "name": "Advance HE",
+    "slug": "advance-he",
+    "url": "https://advance-he.ac.uk",
+    "ror": "https://ror.org/00r1xj860",
+    "description": "Advance HE (formerly the Higher Education Academy) is a British charity and professional membership scheme promoting excellence in higher education. It advocates evidence-based teaching methods and awards fellowships as professional recognition for university teachers."
+  },
+  {
+    "name": "Mozilla Foundation",
+    "slug": "mozilla-foundation",
+    "url": "https://www.mozillafoundation.org",
+    "ror": "https://ror.org/01y8r3379",
+    "description": "The Mozilla Foundation is an American nonprofit organization that exists to support and collectively lead the open source Mozilla project."
+  },
+  {
+    "name": "AI for Science",
+    "slug": "ai-for-science",
+    "url": "https://aiforscience.eu",
+    "ror": "",
+    "description": "A living record of best practices for applying agentic AI to science."
+  },
+  {
+    "name": "HSF Training Center",
+    "slug": "hsf-training-center",
+    "url": "https://hsf-training.org/training-center",
+    "ror": "",
+    "description": "The HSF Training Center is a catalog of training material for the High Energy Physics (HEP) community, maintained by the HSF Training group together with IRIS-HEP."
+  },
+  {
+    "name": "HPC in Europe Portal",
+    "slug": "hpc-in-europe-portal",
+    "url": "https://hpc-portal.eu/",
+    "ror": "",
+    "description": "The HPC in Europe Portal aims to function as the central access point for information concerning EU-funded High-Performance Computing (HPC) stakeholders, thereby significantly enhancing the visibility and accessibility of these projects. This objective is achieved by consolidating disparate resources into a unified platform, thus simplifying access to essential information for all relevant stakeholders across the HPC ecosystem."
+  },
+  {
+    "name": "Glittr",
+    "slug": "glittr",
+    "url": "https://glittr.org/",
+    "ror": "",
+    "description": "Glittr.org is a curated list of educational material for the computational life sciences."
+  },
+  {
+    "name": "Framework for Open and Reproducible Research Training (FORRT)",
+    "slug": "forrt",
+    "url": "https://forrt.org/",
+    "ror": "",
+    "description": "FORRT is a community of researchers and educators who develop, share and teach open scholarship. FORRT provides a pedagogical infrastructure and open educational resources designed to support the teaching and mentoring of open and reproducible science."
+  },
+  {
+    "name": "Library of Open Educational Resources",
+    "slug": "library-of-open-educational-resources",
+    "url": "https://aoe.fi",
+    "ror": "",
+    "description": "The Library of Open Educational Resources is a service of the Finnish National Agency for Education that compiles open educational resources (OER) into a single view shared by all levels of education.\r\n\r\nIt seeks to promote the use of such resources by providing a platform on which materials produced by individuals or in the context of various projects can gain visibility and longevity. By saving educational resources in the service users can ensure that the materials will remain available for use long after the project that produced them has concluded. They can then be utilized by users both in educational institutions and outside them."
+  },
+  {
+    "name": "Digital Research Academy",
+    "slug": "digital-research-academy",
+    "url": "https://digital-research.academy",
+    "ror": "",
+    "description": "The Digital Research Academy is a grassroots trainer network. They offer training with the goal of improving the quality of research."
+  },
+  {
+    "name": "MaterialsCommons",
+    "slug": "materialscommons",
+    "url": "https://www.materialscommons.eu/",
+    "ror": "",
+    "description": "MaterialsCommons brings together shared digital resources, data and workflow tools into a connected European infrastructure, accessible through a single entry point."
+  },
+  {
+    "name": "HPC Certification Forum (HPC-CF)",
+    "slug": "hpc-cf",
+    "url": "https://www.hpc-certification.org/",
+    "ror": "",
+    "description": "The HPC Certification Forum (HPC-CF) aims to standardise the HPC knowledge representation into fine-grained competencies, establish internationally recognised certificates attesting knowledge and support an ecosystem around the HPC competencies."
+  },
+  {
+    "name": "EuroHPC Virtual Training Academy (EVITA)",
+    "slug": "evita",
+    "url": "https://www.evitahpc.eu/",
+    "ror": "",
+    "description": "EVITA is a Europe-wide initiative dedicated to strengthening skills by building a unified, high-quality training ecosystem for High-Performance Computing (HPC) and emerging technologies."
+  },
+  {
+    "name": "Library of Congress",
+    "slug": "library-of-congress",
+    "url": "https://www.loc.gov",
+    "ror": "https://ror.org/04p405e02",
+    "description": "The national library of the United States. It maintains the MARC 21 and MODS metadata standards."
+  },
+  {
+    "name": "Teaching Open Source (TOS)",
+    "slug": "tos",
+    "url": "https://teachingopensource.org",
+    "ror": "",
+    "description": "A community of educators and practitioners involving students in open source"
+  },
+  {
+    "name": "ICT4SEdu Collective",
+    "slug": "ict4sedu-collective",
+    "url": "https://github.com/ICT4SEdu-Collective",
+    "ror": "",
+    "description": "The ICT4SEdu Collective is an open community of educators and researchers focused on integrating sustainability into Information and Communication Technology (ICT) and computing education.\r\nPart of the broader ICT4S (Information and Communication Technologies for Sustainability) Education Initiative, the group builds shared, open-access teaching materials about sustainability in computing."
+  },
+  {
+    "name": "Newcastle University",
+    "slug": "newcastle-university",
+    "url": "https://www.ncl.ac.uk/",
+    "ror": "https://ror.org/01kj2bm70",
+    "description": "The University of Newcastle upon Tyne, which trades as Newcastle University, is a public research university based in Newcastle upon Tyne, England. It has overseas campuses in Singapore and Malaysia."
+  },
+  {
+    "name": "N8 Centre of Excellence in Computationally Intensive Research (N8 CIR)",
+    "slug": "n8cir",
+    "url": "https://n8cir.org.uk",
+    "ror": "",
+    "description": "The N8 Centre of Excellence in Computationally Intensive Research (N8 CIR) focuses on the creation of a Centre of Excellence (CoE) in CIR methods, skills, and facilities to underpin the strategic research objectives of the N8 universities (Durham, Lancaster, Leeds, Liverpool, Manchester, Newcastle, Sheffield and York)."
+  },
+  {
+    "name": "LinkedIn Learning",
+    "slug": "linkedin-learning",
+    "url": "https://www.linkedin.com/learning/",
+    "ror": "",
+    "description": "LinkedIn Learning is an online skill-building platform offering expert-led courses across business, technology, and creative topics, plus certification prep and AI learning pathways."
+  },
+  {
+    "name": "Northwestern University",
+    "slug": "northwestern-university",
+    "url": "https://www.northwestern.edu/",
+    "ror": "https://ror.org/000e0be47",
+    "description": "Northwestern is a comprehensive research university that is deeply interdisciplinary across multiple schools and units. Our rigorous yet empathetic academic environment provides a robust mixture of theory and practice, with an emphasis on top-tier research, new knowledge, creative expression and practical application."
+  },
+  {
+    "name": "Apache Software Foundation",
+    "slug": "apache-software-foundation",
+    "url": "https://www.apache.org/",
+    "ror": "",
+    "description": "A non-profit organisation supporting community-led open source software projects. It provides guidance on project governance, collaborative development, licensing and sustainable software communities."
+  },
+  {
+    "name": "Crowston and Howison",
+    "slug": "crowston-and-howison",
+    "url": "https://james.howison.name/pubs/CrowstonHowison-AssessingHealth.pdf",
+    "ror": "",
+    "description": "Kevin Crowston and James Howison are researchers whose collaborative work examines open source software development, distributed collaboration and the health of software communities."
+  },
+  {
+    "name": "Northern Ireland Department for the Economy",
+    "slug": "department-for-economy-northern-ireland",
+    "url": "https://www.economy-ni.gov.uk/",
+    "ror": "",
+    "description": "A Northern Ireland government department responsible for economic policy, skills and higher education, including research funding and guidance for higher education institutions."
+  },
+  {
+    "name": "Scottish Funding Council (SFC)",
+    "slug": "scottish-funding-council",
+    "url": "https://www.sfc.ac.uk/",
+    "ror": "",
+    "description": "The public body responsible for funding further and higher education and research in Scotland, providing funding information, policy guidance and sector evidence."
+  },
+  {
+    "name": "Medr",
+    "slug": "medr",
+    "url": "https://www.medr.cymru/en/",
+    "ror": "",
+    "description": "The Commission for Tertiary Education and Research in Wales, responsible for funding and oversight of tertiary education and research. It publishes guidance and information for education and research providers."
+  },
+  {
+    "name": "Galaxy Project",
+    "slug": "galaxy-project",
+    "url": "https://galaxyproject.org/",
+    "ror": "",
+    "description": "An open source platform and community supporting accessible and reproducible computational research, with tools, workflows, documentation and training resources for data-intensive science."
+  },
+  {
+    "name": "Baeldung",
+    "slug": "baeldung",
+    "url": "https://www.baeldung.com/",
+    "ror": "",
+    "description": "An online technical education publisher providing tutorials and explanations on programming, software development, computer science and related technologies."
+  },
+  {
+    "name": "Google",
+    "slug": "google",
+    "url": "https://developers.google.com/",
+    "ror": "",
+    "description": "A technology company providing developer documentation, tutorials and courses on software engineering, machine learning, cloud computing and other digital technologies."
+  },
+  {
+    "name": "MuchSkills",
+    "slug": "muchskills",
+    "url": "https://www.muchskills.com/",
+    "ror": "",
+    "description": "A skills management platform providing resources on skills mapping, workforce development, team capabilities and skills-based organisational practices."
+  },
+  {
+    "name": "Indeed",
+    "slug": "indeed",
+    "url": "https://uk.indeed.com/",
+    "ror": "",
+    "description": "An employment platform providing career advice and practical guidance on job seeking, workplace skills, professional development and employment-related topics."
+  },
+  {
+    "name": "Radical Agreement",
+    "slug": "radical-agreement",
+    "url": "https://www.radicalagreement.com/",
+    "ror": "",
+    "description": "A provider of applied improvisation resources and activities supporting teamwork, communication, collaboration and creative problem-solving."
+  },
+  {
+    "name": "University of Extremadura",
+    "slug": "university-of-extremadura",
+    "url": "https://www.unex.es/",
+    "ror": "https://ror.org/0174shg90",
+    "description": "A public university in Spain providing education and research across disciplines. Its institutional repository provides access to research publications and academic materials, including computing resources."
+  },
+  {
+    "name": "Project Jupyter",
+    "slug": "project-jupyter",
+    "url": "https://jupyter.org/",
+    "ror": "",
+    "description": "An open source project and community developing interactive computing tools, including Jupyter notebooks, with documentation and resources supporting computational research and education."
+  },
+  {
+    "name": "The Linux Foundation",
+    "slug": "linux-foundation",
+    "url": "https://www.linuxfoundation.org/",
+    "ror": "",
+    "description": "A non-profit organisation supporting open source technology and collaborative development. It provides training, certification and educational resources on Linux, cloud native technologies and related computing practices."
+  },
+  {
+    "name": "SOM Research Lab",
+    "slug": "som-research-lab",
+    "url": "https://som-research.github.io/OSSFoundations/",
+    "ror": "",
+    "description": "A software engineering research group associated with the Open University of Catalonia, producing research and resources on software development, modelling, open source communities and governance."
+  },
+  {
+    "name": "Manning Publications",
+    "slug": "manning-publications",
+    "url": "https://www.manning.com/",
+    "ror": "",
+    "description": "A technical publisher offering books and learning materials on software development, data science, computing infrastructure and related technologies."
+  },
+  {
+    "name": "Colorado School of Mines",
+    "slug": "colorado-school-of-mines",
+    "url": "https://www.mines.edu/",
+    "ror": "https://ror.org/04raf6v53",
+    "description": "A public research university in Colorado, USA, specialising in engineering and applied science. Its research computing services provide guidance on high-performance computing and parallel application performance."
+  },
+  {
+    "name": "Python Software Foundation",
+    "slug": "python-software-foundation",
+    "url": "https://www.python.org/psf-landing/",
+    "ror": "",
+    "description": "A non-profit organisation supporting the Python programming language and its community, including open source development, documentation, education and outreach."
+  },
+  {
+    "name": "The R Foundation",
+    "slug": "r-foundation",
+    "url": "https://www.r-project.org/foundation/",
+    "ror": "",
+    "description": "A non-profit organisation supporting the development and dissemination of R, an open source language and environment for statistical computing and graphics."
+  },
+  {
+    "name": "Research Software Alliance (ReSA)",
+    "slug": "research-software-alliance",
+    "url": "https://www.researchsoft.org/",
+    "ror": "",
+    "description": "An international initiative bringing together research software communities to advance recognition, sustainability and good practice through collaboration, reports and community resources."
+  },
+  {
+    "name": "Herlihy and Shavit",
+    "slug": "herlihy-and-shavit",
+    "url": "https://www.cs.sfu.ca/~ashriram/Courses/CS431/assets/distrib/AMP.pdf",
+    "ror": "",
+    "description": "Maurice Herlihy and Nir Shavit are computer scientists and authors of The Art of Multiprocessor Programming, a textbook on concurrent algorithms, synchronisation and shared-memory programming."
+  },
+  {
+    "name": "Universities UK (UUK)",
+    "slug": "universities-uk",
+    "url": "https://www.universitiesuk.ac.uk/",
+    "ror": "",
+    "description": "A representative organisation for UK universities providing policy analysis, evidence and guidance on higher education, research funding and institutional practice."
+  },
+  {
+    "name": "Internet Corporation for Assigned Names and Numbers (ICANN)",
+    "slug": "internet-corporation-for-assigned-names-and-numbers",
+    "url": "https://www.icann.org/",
+    "ror": "",
+    "description": "A non-profit organisation coordinating the Internet's unique identifiers, including domain names and IP addresses. It provides educational resources on Internet governance, technical coordination and security."
+  },
+  {
+    "name": "Accelerated Compute Infrastructure Training (ACIT) Hub",
+    "slug": "acit-hub",
+    "url": "https://acit.surrey.ac.uk",
+    "ror": "",
+    "description": "The Accelerated Compute Infrastructure Training Hub (ACIT Hub) is a UKRI funded GBP 3.9m national training hub designed to support the people who work with the supercomputer hardware. This includes System Administrators, Research Platform Engineers, and all other Research Infrastructure Engineers (RIEs) who work with HPC."
+  },
+  {
+    "name": "University of Birmingham",
+    "slug": "university-of-birmingham",
+    "url": "https://birmingham.ac.uk/",
+    "ror": "https://ror.org/03angcq70",
+    "description": "The University of Birmingham is a public research university and Russell Group member based in Edgbaston and Selly Oak, Birmingham, England, with an additional campus in Dubai."
+  },
+  {
+    "name": "University College London (UCL)",
+    "slug": "university-college-london",
+    "url": "https://www.ucl.ac.uk",
+    "ror": "https://ror.org/02jx3x895",
+    "description": "Founded in 1826 in the heart of London, UCL is London's leading multidisciplinary university, with more than 18,000 staff and 51,000 students from over 150 different countries."
+  },
+  {
+    "name": "National Cyber Security Centre (NCSC)",
+    "slug": "national-cyber-security-centre",
+    "url": "https://www.ncsc.gov.uk/",
+    "ror": "",
+    "description": "The National Cyber Security Centre, a part of GCHQ, helps businesses, the public sector and individuals protect the online services and devices that we all depend on."
+  },
+  {
+    "name": "National Protective Security Authority (NPSA)",
+    "slug": "national-protective-security-authority",
+    "url": "https://www.npsa.gov.uk/system-information-security/",
+    "ror": "",
+    "description": "The National Protective Security Authority (NPSA) is the UK government's National Technical Authority for physical and personnel protective security."
+  },
+  {
+    "name": "PeerLadder",
+    "slug": "peerladder",
+    "url": "https://peerladder.elixiruknode.org/",
+    "ror": "",
+    "description": "PeerLadder is a peer-mentoring initiative that empowers underrepresented dRTPs to climb the leadership ladder together - building confidence, community and inclusive leadership across UK research-performing organisations."
+  },
+  {
+    "name": "Computational Abilities Knowledge Exchange (CAKE)",
+    "slug": "cake",
+    "url": "https://www.cake.ac.uk",
+    "ror": "",
+    "description": "The Computational Abilities Knowledge Exchange (CAKE) NetworkPlus supports collaboration and community building across the Digital Research Infrastructure (DRI) programme and the UK's wider large-scale computing landscape. It acts as a central hub, connecting projects, sharing successes and insights, and enabling communities to work together more effectively. CAKE removes the barriers to knowledge exchange. By sharing best practices, tools, and resources, we enable you to focus on connecting, collaborating, and driving progress."
+  },
+  {
+    "name": "University of Edinburgh",
+    "slug": "university-of-edinburgh",
+    "url": "https://www.ed.ac.uk/",
+    "ror": "https://ror.org/01nrxwf90",
+    "description": "The University of Edinburgh is a public research university based in Edinburgh, Scotland."
+  },
+  {
+    "name": "Oxford Research Software Engineering Group",
+    "slug": "oxford-research-software-engineering-group",
+    "url": "https://www.rse.ox.ac.uk",
+    "ror": "",
+    "description": "The Oxford Research Software Engineering Group supports researchers at the University of Oxford in developing reliable, maintainable research software. It provides software engineering expertise, consultancy, training and resources for computational research."
+  },
+  {
+    "name": "DisCouRSE",
+    "slug": "discourse",
+    "url": "https://discourse-network.github.io",
+    "ror": "",
+    "description": "DisCouRSE is a UKRI-funded Network+ project that encourages and supports the development of leaders across all digital Research Technical Professional (dRTP) roles, resulting in an empowered and connected community equipped to shape the future of digital research."
+  },
+  {
+    "name": "Medium",
+    "slug": "medium",
+    "url": "https://medium.com",
+    "ror": "",
+    "description": "Medium is a home for human stories and ideas where anyone can share knowledge and wisdom with the world."
+  },
+  {
+    "name": "SHAREing",
+    "slug": "shareing",
+    "url": "https://shareing-dri.github.io/training",
+    "ror": "",
+    "description": "SHAREing is a UK-wide initiative that empowers researchers and Research Technology Professionals (RTPs) to unlock the full potential of accelerated computing. The initiative is fostering an ecosystem in which Research Technology Professionals and other stakeholders can design, prototype, and assess the most effective accelerated software–hardware combinations for their research."
+  },
+  {
+    "name": "INCO Academy",
+    "slug": "inco-academy",
+    "url": "https://www.academy.inco-group.co/",
+    "ror": "",
+    "description": "INCO Academy provides skills development and career support programmes, with a focus on widening access to employment in the digital and green economies. Its training covers technology, sustainability and professional skills."
+  },
+  {
+    "name": "IFGICT",
+    "slug": "ifgict",
+    "url": "https://ifgict.org",
+    "ror": "",
+    "description": "The International Federation of Global and Green ICT (IFGICT) provides standards, professional certification and training in information and communication technology, including sustainable IT practices and green ICT infrastructure."
+  },
+  {
+    "name": "London School of International Business",
+    "slug": "london-school-of-international-business",
+    "url": "https://www.lsib.co.uk",
+    "ror": "",
+    "description": "The London School of International Business (LSIB) provides online education and professional development courses in business, management, leadership and related disciplines."
+  },
+  {
+    "name": "Green Coding Solutions",
+    "slug": "green-coding-solutions",
+    "url": "https://www.green-coding.io",
+    "ror": "",
+    "description": "Green Coding Solutions develops tools and provides consultancy and training to help organisations measure and reduce the energy consumption and carbon emissions of software and digital services."
+  },
+  {
+    "name": "Jisc",
+    "slug": "jisc",
+    "url": "https://www.jisc.ac.uk/",
+    "ror": "https://ror.org/01rv9gx86",
+    "description": "Jisc is a UK not-for-profit organisation providing digital infrastructure, services, advice and training for education and research. Its resources cover digital capabilities, research management, data, cyber security and technology adoption."
+  },
+  {
+    "name": "The Carbon Literacy Trust",
+    "slug": "carbon-literacy-trust",
+    "url": "https://carbonliteracy.com/about-us/trustees/",
+    "ror": "",
+    "description": "The Carbon Literacy Trust is the charity behind the Carbon Literacy Project, which supports climate change education and action through accredited training, learning resources and certification for individuals and organisations."
+  },
+  {
+    "name": "SPARKHub",
+    "slug": "sparkhub",
+    "url": "https://sparkhub.eu",
+    "ror": "",
+    "description": "SPARKHub is an open-access platform supporting environmentally sustainable research practices. It provides standards, practical guidance and training resources for researchers, technical staff and research organisations, including guidance on digital sustainability."
+  },
+  {
+    "name": "Microsoft Learn",
+    "slug": "microsoft-learn",
+    "url": "https://learn.microsoft.com",
+    "ror": "",
+    "description": "Microsoft Learn is an online learning platform providing technical documentation, self-paced learning modules and certification preparation for Microsoft technologies, including cloud computing, data, AI, security and software development."
+  },
+  {
+    "name": "European Bioinformatics Institute (EMBL-EBI)",
+    "slug": "embl-ebi",
+    "url": "https://www.ebi.ac.uk/",
+    "ror": "https://ror.org/02catss52",
+    "description": "The European Bioinformatics Institute (EMBL-EBI) is an intergovernmental organization (IGO) which, as part of the European Molecular Biology Laboratory (EMBL) family, focuses on research and services in bioinformatics. EMBL-EBI hosts training programs that teach scientists the fundamentals of the work with biological data and promote the plethora of bioinformatic tools available for their research."
+  },
+  {
+    "name": "NetDRIVE",
+    "slug": "netdrive",
+    "url": "https://uknetdrive.org",
+    "ror": "",
+    "description": "NetDRIVE is a UK network supporting the transition towards environmentally sustainable digital research infrastructure. It brings together research and technical communities through collaborative projects, knowledge exchange, training and practical resources."
+  },
+  {
+    "name": "RCM Cooperative",
+    "slug": "rcm-cooperative",
+    "url": "https://www.rcmcooperative.com/",
+    "ror": "",
+    "description": "RCM Cooperative works with and for communities to develop and refine their capacity for equitable, resilient and collaborative research."
+  },
+  {
+    "name": "Institute for Research Software",
+    "slug": "institute-for-research-software",
+    "url": "https://www.software.ac.uk/",
+    "ror": "https://ror.org/0455awd29",
+    "description": "The Institute for Research Software, previously the Software Sustainability Institute, is the UK's national centre of expertise for research software."
+  },
+  {
+    "name": "HPC Carpentry",
+    "slug": "hpc-carpentry",
+    "url": "https://www.hpc-carpentry.org",
+    "ror": "",
+    "description": "HPC Carpentry is a lesson programme within The Carpentries that develops and delivers openly available training in foundational high-performance computing skills, including the use of computing clusters and batch job schedulers."
+  },
+  {
+    "name": "CodeRefinery",
+    "slug": "coderefinery",
+    "url": "https://coderefinery.org",
+    "ror": "",
+    "description": "CodeRefinery is a project within the Nordic e-Infrastructure Collaboration (NeIC) that provides training and infrastructure for researchers, who often need to use computational tools but have little training in tools beyond basic programming."
+  },
+  {
+    "name": "UK Government",
+    "slug": "uk-government",
+    "url": "https://gov.uk",
+    "ror": "",
+    "description": "The UK Government provides official information, guidance and learning resources through GOV.UK, including material on legislation, public policy, digital services, data protection, security and professional practice."
+  },
+  {
+    "name": "Greg Wilson",
+    "slug": "greg-wilson",
+    "url": "https://third-bit.com/about/",
+    "ror": "",
+    "description": "Greg Wilson is a programmer, author and educator who co-founded Software Carpentry. His books and openly available learning materials cover software engineering, programming, research computing and effective teaching practices."
+  },
+  {
+    "name": "Software Carpentry",
+    "slug": "software-carpentry",
+    "url": "https://software-carpentry.org/",
+    "ror": "https://ror.org/03vebqe40",
+    "description": "Software Carpentry is a lesson programme within The Carpentries that teaches researchers foundational computing skills, including programming, the Unix shell and version control, to support efficient and reproducible research."
+  },
+  {
+    "name": "NNGroup",
+    "slug": "nngroup",
+    "url": "https://www.nngroup.com/",
+    "ror": "",
+    "description": "Nielsen Norman Group (NN/g) is a research, consulting and training organisation specialising in user experience (UX). It provides evidence-based articles, courses and guidance on usability, interaction design and user research."
+  },
+  {
+    "name": "Opensource.com",
+    "slug": "opensource-com",
+    "url": "https://opensource.com/",
+    "ror": "",
+    "description": "Opensource.com is an online publication with community-contributed articles, tutorials and guides on open source software, tools, development practices and collaborative communities."
+  },
+  {
+    "name": "Community Health Analytics in Open Source Software (CHAOSS)",
+    "slug": "chaoss",
+    "url": "https://chaoss.community/",
+    "ror": "",
+    "description": "Community Health Analytics in Open Source Software (CHAOSS) is a Linux Foundation project focused on creating metrics, metrics models, and software to better understand open source community health on a global scale."
+  },
+  {
+    "name": "Open Source Guides",
+    "slug": "open-source-guides",
+    "url": "https://opensource.guide/",
+    "ror": "",
+    "description": "Open Source Guides is a collection of openly available guidance, initiated by GitHub, on starting, contributing to, maintaining and building sustainable communities around open source projects."
+  },
+  {
+    "name": "Scientist Sees Squirrel",
+    "slug": "scientist-sees-squirrel",
+    "url": "https://scientistseessquirrel.wordpress.com/",
+    "ror": "",
+    "description": "Scientist Sees Squirrel is a blog by ecologist Stephen B. Heard exploring scientific writing, publishing, research practice and academic life. It provides articles and resources to support researchers in developing their scientific communication skills."
+  },
+  {
+    "name": "Acas",
+    "slug": "acas",
+    "url": "https://www.acas.org.uk/",
+    "ror": "",
+    "description": "Acas gives employees and employers free, impartial advice on workplace rights, rules and best practice. They also offer training and help to resolve disputes."
+  },
+  {
+    "name": "GitHub",
+    "slug": "github",
+    "url": "https://github.com/",
+    "ror": "",
+    "description": "GitHub is a platform for hosting Git repositories and collaborating on software development. It provides documentation and learning resources on version control, collaborative development, automation and software security."
+  },
+  {
+    "name": "UK Research and Innovation (UKRI)",
+    "slug": "uk-research-and-innovation",
+    "url": "https://www.ukri.org/",
+    "ror": "https://ror.org/001aqnf71",
+    "description": "UK Research and Innovation (UKRI) is the UK public body that brings together the research councils, Innovate UK and Research England. It funds research, innovation and skills development and provides guidance on research policy, funding and responsible research practices."
+  },
+  {
+    "name": "Economic and Social Research Council (ESRC)",
+    "slug": "economic-and-social-research-council",
+    "url": "https://www.ukri.org/councils/esrc/",
+    "ror": "https://ror.org/03n0ht308",
+    "description": "The Economic and Social Research Council (ESRC) is part of UK Research and Innovation, a non-departmental public body funded by a grant-in-aid from the UK government. They fund research, data and postgraduate training in the economic, behavioural, social and data sciences to understand people and the world."
+  },
+  {
+    "name": "University of York",
+    "slug": "university-of-york",
+    "url": "https://www.york.ac.uk/",
+    "ror": "https://ror.org/04m01e293",
+    "description": "The University of York is a public research university in York, England, providing higher education, research and professional development across a range of disciplines."
+  },
+  {
+    "name": "University of West London",
+    "slug": "university-of-west-london",
+    "url": "https://www.uwl.ac.uk/",
+    "ror": "https://ror.org/03e5mzp60",
+    "description": "The University of West London is a public university in London, England, offering higher education and professional development across disciplines including computing, business and the creative industries."
+  },
+  {
+    "name": "WebAIM",
+    "slug": "webaim",
+    "url": "https://webaim.org/",
+    "ror": "",
+    "description": "WebAIM (Web Accessibility in Mind) is an initiative based at Utah State University that provides training, guidance, tools and resources to help organisations and developers make websites and digital content accessible to people with disabilities."
+  },
+  {
+    "name": "European Virtual Institute for Research Software Excellence (EVERSE)",
+    "slug": "european-virtual-institute-for-research-software-excellence",
+    "url": "https://everse.software/",
+    "ror": "",
+    "description": "The European Virtual Institute for Research Software Excellence (EVERSE) is a European initiative supporting research software quality and sustainability through community building, best practice guidance, tools, training and recognition of research software expertise."
+  },
+  {
+    "name": "Wikipedia",
+    "slug": "wikipedia",
+    "url": "https://www.wikipedia.org/",
+    "ror": "",
+    "description": "Wikipedia is a free online encyclopedia written and maintained by a community of volunteer editors through open collaboration."
+  },
+  {
+    "name": "W3C",
+    "slug": "w3c",
+    "url": "https://www.w3.org/",
+    "ror": "https://ror.org/0059y1582",
+    "description": "The World Wide Web Consortium (W3C) is an international organisation that develops open web standards and provides technical specifications and educational resources on web technologies, interoperability and accessibility."
+  },
+  {
+    "name": "UWE Bristol",
+    "slug": "uwe-bristol",
+    "url": "https://www.uwe.ac.uk/",
+    "ror": "https://ror.org/02nwg5t34",
+    "description": "UWE Bristol (University of the West of England) is a public university in Bristol, England, offering higher education, research and professional development across a range of disciplines, including computing and engineering."
+  },
+  {
+    "name": "University of Sheffield",
+    "slug": "university-of-sheffield",
+    "url": "https://www.sheffield.ac.uk/",
+    "ror": "https://ror.org/05krs5044",
+    "description": "The University of Sheffield is a public research university in Sheffield, England, providing higher education, research and professional development across a wide range of disciplines."
+  },
+  {
+    "name": "University of Liverpool",
+    "slug": "university-of-liverpool",
+    "url": "https://www.liverpool.ac.uk/",
+    "ror": "https://ror.org/04xs57h96",
+    "description": "The University of Liverpool is a public research university in Liverpool, England, providing higher education, research and professional development across a range of disciplines."
+  },
+  {
+    "name": "TOP500",
+    "slug": "top500",
+    "url": "https://www.top500.org/",
+    "ror": "",
+    "description": "TOP500 is a project that publishes rankings and information about the performance of the world's most powerful supercomputers. Its resources include benchmark results, system specifications and developments in high-performance computing."
+  },
+  {
+    "name": "TLDRLegal",
+    "slug": "tldrlegal",
+    "url": "https://tldrlegal.com/",
+    "ror": "",
+    "description": "TLDRLegal is an online reference resource providing plain-language summaries of software licences, including their permissions, conditions and limitations, to help users understand and compare licensing options."
+  },
+  {
+    "name": "The University of Manchester",
+    "slug": "university-of-manchester",
+    "url": "https://www.manchester.ac.uk/",
+    "ror": "https://ror.org/027m9bs27",
+    "description": "The University of Manchester is a public research university in Manchester, England, providing higher education, research and professional development across a wide range of disciplines, including digital and computational research skills."
+  },
+  {
+    "name": "The Turing Way",
+    "slug": "turing-way",
+    "url": "https://book.the-turing-way.org/",
+    "ror": "https://ror.org/035dkdb55",
+    "description": "The Turing Way is an open, community-developed handbook and community supporting reproducible, ethical, inclusive and collaborative data science and research. It provides guidance, examples and learning resources for researchers and technical professionals."
+  },
+  {
+    "name": "The Carpentries",
+    "slug": "carpentries",
+    "url": "https://carpentries.org/",
+    "ror": "https://ror.org/0356fgm10",
+    "description": "The Carpentries is an international non-profit organisation and community that develops openly available lessons and delivers workshops in foundational coding, data and computational skills. It also trains instructors and supports collaborative lesson development."
+  },
+  {
+    "name": "Stone and Heen",
+    "slug": "stone-and-heen",
+    "url": "https://stoneandheen.com/",
+    "ror": "",
+    "description": "Douglas Stone and Sheila Heen are authors and educators specialising in negotiation, feedback and difficult conversations. Their books and learning resources provide practical approaches to interpersonal communication and managing conflict."
+  },
+  {
+    "name": "Stack Overflow",
+    "slug": "stack-overflow",
+    "url": "https://stackoverflow.com/",
+    "ror": "",
+    "description": "Stack Overflow is an online question-and-answer platform for programmers and software developers, providing a searchable collection of community-contributed solutions and explanations of programming and software development problems."
+  },
+  {
+    "name": "Scientific Python Library Development Guide",
+    "slug": "scientific-python-library-development-guide",
+    "url": "https://learn.scientific-python.org/development/",
+    "ror": "",
+    "description": "The Scientific Python Library Development Guide is a community-maintained resource for scientists and research software engineers developing reusable Python software. It provides tutorials and guidance on packaging, testing, documentation, automation and maintainable library development."
+  },
+  {
+    "name": "RStudio",
+    "slug": "rstudio",
+    "url": "https://posit.co/",
+    "ror": "",
+    "description": "RStudio, now known as Posit, is a software company that develops open source and commercial tools for data science and statistical computing. It provides documentation, tutorials and learning resources for R, Python and reproducible analytical workflows."
+  },
+  {
+    "name": "rOpenSci",
+    "slug": "ropensci",
+    "url": "https://ropensci.org/",
+    "ror": "https://ror.org/019jywm96",
+    "description": "rOpenSci is a non-profit initiative and community supporting open and reproducible research through the R programming language. It provides research software, peer review, technical guidance, training and community support for researchers and software developers."
+  },
+  {
+    "name": "Research Data Oxford",
+    "slug": "research-data-oxford",
+    "url": "https://researchdata.ox.ac.uk/",
+    "ror": "https://ror.org/052gg0110",
+    "description": "Research Data Oxford is the University of Oxford's research data management support service and information resource. It provides guidance and signposting to training and services for planning, managing, sharing and preserving research data."
+  },
+  {
+    "name": "Reproducibility Rocks",
+    "slug": "reproducibility-rocks",
+    "url": "https://reproducibility.rocks/",
+    "ror": "",
+    "description": "Reproducibility Rocks is an openly available workshop and learning resource on reproducible research using R. It covers project organisation, version control, dependency management and computational environments to support collaboration and reproducibility."
+  },
+  {
+    "name": "RedHat",
+    "slug": "redhat",
+    "url": "https://www.redhat.com/",
+    "ror": "",
+    "description": "Red Hat is an enterprise open source software company providing technologies, documentation, training and professional certification in Linux, cloud computing, containers, automation and IT infrastructure management."
+  },
+  {
+    "name": "pyOpenSci",
+    "slug": "pyopensci",
+    "url": "https://www.pyopensci.org/",
+    "ror": "https://ror.org/01hqyj078",
+    "description": "pyOpenSci is a community supporting sustainable, open scientific Python software through peer review, mentorship and educational resources. Its guidance covers Python packaging, testing, documentation and software maintenance."
+  },
+  {
+    "name": "PTP",
+    "slug": "ptp",
+    "url": "https://www.ptptraining.com/",
+    "ror": "",
+    "description": "PTP is a UK professional training provider offering courses and continuing professional development (CPD), particularly in accounting and taxation, through public and in-house training programmes."
+  },
+  {
+    "name": "Open University",
+    "slug": "open-university",
+    "url": "https://www.open.ac.uk/",
+    "ror": "https://ror.org/05mzfcs16",
+    "description": "The Open University is a UK public university specialising in distance and flexible learning. It offers formal qualifications, professional development and free online learning resources through OpenLearn, including courses in computing, data and management, but also diversity and inclusion, leadership, communication and working in teams."
+  },
+  {
+    "name": "OLS",
+    "slug": "ols",
+    "url": "https://openlifesci.org/",
+    "ror": "https://ror.org/02epwtt47",
+    "description": "OLS (formerly Open Life Science) is a not-for-profit organisation supporting open research and inclusive research leadership through community-based training, mentoring and capacity building for researchers and research professionals worldwide."
+  },
+  {
+    "name": "NVIDIA",
+    "slug": "nvidia",
+    "url": "https://www.nvidia.com/",
+    "ror": "https://ror.org/03jdj4y14",
+    "description": "Nvidia Corporation is an American multinational technology company that develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+  },
+  {
+    "name": "Margaret Mitchell",
+    "slug": "margaret-mitchel",
+    "url": "https://www.m-mitchell.com/",
+    "ror": "",
+    "description": "Margaret Mitchell is an AI Research Scientist whose work with collaborators covers responsible AI, machine learning bias and transparency. She helped pioneer model cards as a way to document machine learning models, their intended uses and limitations."
+  },
+  {
+    "name": "MetaDocencia",
+    "slug": "metadocencia",
+    "url": "https://www.metadocencia.org/",
+    "ror": "",
+    "description": "MetaDocencia is a community-driven organisation that builds scientific and technical capacity in Latin America and beyond. It provides training, resources and community support to promote equitable participation in open science and research."
+  },
+  {
+    "name": "Library Carpentry",
+    "slug": "library-carpentry",
+    "url": "https://librarycarpentry.org/",
+    "ror": "",
+    "description": "Library Carpentry is a lesson programme within The Carpentries that teaches foundational software and data skills to library and information professionals, supporting their work with digital collections, data and research services."
+  },
+  {
+    "name": "Kaggle",
+    "slug": "kaggle",
+    "url": "https://www.kaggle.com/",
+    "ror": "",
+    "description": "Kaggle is an online community and platform for data science and machine learning. It provides datasets, computational notebooks, competitions and practical learning resources for developing data analysis and machine learning skills."
+  },
+  {
+    "name": "HBR Handbooks",
+    "slug": "hbr-handbooks",
+    "url": "https://hbr.org/",
+    "ror": "",
+    "description": "Harvard Business Review (HBR) publishes handbooks and other learning resources on management and professional development, covering topics such as leadership, communication, teamwork, decision-making and organisational practice."
+  },
+  {
+    "name": "Green Software Foundation",
+    "slug": "green-software-foundation",
+    "url": "https://greensoftware.foundation/",
+    "ror": "",
+    "description": "The Green Software Foundation is a non-profit organisation bringing together industry and other stakeholders to reduce the environmental impact of software. It develops standards, tools, guidance and training on green software engineering and carbon-aware computing."
+  },
+  {
+    "name": "Erin Meyer",
+    "slug": "erin-meyer",
+    "url": "https://erinmeyer.com/",
+    "ror": "",
+    "description": "Erin Meyer is an American author and professor at INSEAD Business School. She is a professor of management practice in the Organizational Behavior department at INSEAD. She regularly speaks about cross cultural management and global teamwork."
+  },
+  {
+    "name": "ELIXIR Europe",
+    "slug": "elixir-europe",
+    "url": "https://elixir-europe.org/",
+    "ror": "https://ror.org/044rwnt51",
+    "description": "ELIXIR is an intergovernmental organisation that brings together life science resources from across Europe. These resources include databases, software tools, training materials, cloud storage and supercomputers. ELIXIR is made up of 24 Nodes and four Observers, bringing together over 240 research organisations."
+  },
+  {
+    "name": "Digital Humanities Climate Coalition",
+    "slug": "digital-humanities-climate-coalition",
+    "url": "https://digitalhumanities-uk-ie.org/community-interest-groups/digital-humanities-climate-coalition/",
+    "ror": "",
+    "description": "The Digital Humanities Climate Coalition is a collaborative and cross-institutional initiative focused on understanding and minimising the environmental impact of DH research."
+  },
+  {
+    "name": "Diátaxis",
+    "slug": "diataxis",
+    "url": "https://diataxis.fr/",
+    "ror": "",
+    "description": "Diataxis is a systematic framework focusing on a systematic approach to technical documentation authoring. It prescribes approaches to content, architecture and form that emerge from a systematic approach to understanding the needs of documentation users."
+  },
+  {
+    "name": "Digital Curation Centre (DCC)",
+    "slug": "digital-curation-centre",
+    "url": "https://www.dcc.ac.uk/",
+    "ror": "https://ror.org/01k9d6864",
+    "description": "The Digital Curation Centre (DCC) is a centre of expertise in digital information curation with a focus on building capacity, capability and skills for research data management. The DCC provides expert advice and practical help on how to store, manage, protect and share digital research data."
+  },
+  {
+    "name": "Data Carpentry",
+    "slug": "data-carpentry",
+    "url": "https://datacarpentry.org/",
+    "ror": "",
+    "description": "Data Carpentry is a lesson program within The Carpentries building communities teaching universal data skills."
+  },
+  {
+    "name": "Center for Scientific Collaboration and Community Engagement (CSCCE)",
+    "slug": "center-for-scientific-collaboration-and-community-engagement",
+    "url": "https://www.cscce.org/",
+    "ror": "https://ror.org/03xaryf14",
+    "description": "The Center for Scientific Collaboration and Community Engagement (CSCCE) is a research and training center to support and study the emerging field of scientific community engagement."
+  },
+  {
+    "name": "Code Review Anxiety Workbook",
+    "slug": "code-review-anxiety-workbook",
+    "url": "https://developer-success-lab.gitbook.io/code-review-anxiety-workbook-1",
+    "ror": "",
+    "description": "The Code Review Anxiety Workbook is a practical learning resource from the Developer Success Lab that helps software developers understand and manage anxiety associated with code review through research-informed explanations, reflective exercises and coping strategies."
+  },
+  {
+    "name": "Cloud Native Computing Foundation (CNCF)",
+    "slug": "cloud-native",
+    "url": "https://www.cncf.io/",
+    "ror": "",
+    "description": "The Cloud Native Computing Foundation (CNCF) is a subsidiary of the Linux Foundation founded in 2015 to support cloud-native computing. It hosts critical components of the global technology infrastructure."
+  },
+  {
+    "name": "Choose an open source license",
+    "slug": "choose-open-source-license",
+    "url": "https://choosealicense.com/",
+    "ror": "",
+    "description": "Choose an open source license is an online guide that helps software developers understand and select open source licences by explaining common licence terms, permissions and obligations."
+  },
+  {
+    "name": "Amazon Web Services (AWS)",
+    "slug": "amazon-web-services",
+    "url": "https://aws.amazon.com/",
+    "ror": "",
+    "description": "Amazon Web Services, Inc. (AWS) is a subsidiary of Amazon that provides on-demand cloud computing platforms and APIs to individuals, companies, and governments, on a metered, pay-as-you-go basis."
+  },
+  {
+    "name": "ACM Digital Library",
+    "slug": "acm-digital-library",
+    "url": "https://dl.acm.org/",
+    "ror": "",
+    "description": "The ACM Digital Library is a research, discovery, and publishing platform for computing and information technology. It brings together ACM's complete body of scholarly content with tools that support research, collaboration, and long-term preservation."
+  }
+]

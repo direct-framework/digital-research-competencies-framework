@@ -57,6 +57,16 @@ authors:
     email: saskia.lawson-tovey@manchester.ac.uk
     affiliation: University of Manchester
     orcid: 'https://orcid.org/0000-0002-8611-162X'
+  - given-names: Isobel
+    family-names: Stark
+    email: I.A.Stark@soton.ac.uk
+    affiliation: University of Southampton
+    orcid: 'https://orcid.org/0000-0002-8026-3315'
+  - given-names: Louise
+    family-names: Saul
+    email: l.saul@soton.ac.uk
+    affiliation: University of Southampton
+    orcid: 'https://orcid.org/0009-0000-6422-0342'
   - given-names: Mark
     family-names: Colley
     affiliation: UCL
@@ -83,7 +93,7 @@ keywords:
   - digital research technology professionals
   - drtp
 license: CC-BY-4.0
-version: 2.3.0
+version: 2.4.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.19485964

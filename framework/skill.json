@@ -970,6 +970,16 @@
     "rank": "1620"
   },
   {
+    "name": "Research translation and commercialisation",
+    "description": "Ability to identify and pursue opportunities to translate research findings, knowledge and outputs into practical applications, products, services, policy or commercial opportunities.",
+    "slug": "research-translation-and-commercialisation",
+    "competency": "research-skills",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "",
+    "rank": "1000"
+  },
+  {
     "name": "Trusted research and research security",
     "description": "Ability to identify, assess and mitigate security risks associated with research activities, collaborations, people, information and intellectual property, applying appropriate safeguards and due diligence to protect research from theft, misuse and exploitation while enabling safe and responsible national and international collaboration.",
     "slug": "trusted-research-and-research-security",
@@ -1011,7 +1021,7 @@
   },
   {
     "name": "Business acumen",
-    "description": "Understanding and application of fundamental business principles to make informed decisions that drive success.",
+    "description": "Understanding business principles and applying them to decision making.",
     "slug": "business-acumen",
     "competency": "personal-attributes-and-self-management",
     "tools_languages_methodologies": "",
@@ -1600,6 +1610,16 @@
     "rank": "1290"
   },
   {
+    "name": "Asset management",
+    "description": "Ability to manage and optimise organisational assets throughout their lifecycle, including physical equipment, computing infrastructure, software, datasets, intellectual property, information resources and other digital resources.",
+    "slug": "asset-management",
+    "competency": "programme-project-and-operational-management",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "",
+    "rank": "1000"
+  },
+  {
     "name": "Content and knowledge management",
     "description": "Ability to organise, store, share and leverage information and resources within an organisation or community effectively making it easily accessible, well-documented and utilised in decision-making, problem-solving and innovation.",
     "slug": "content-and-knowledge-management",
@@ -1710,14 +1730,24 @@
     "rank": "1430"
   },
   {
-    "name": "Business development and grant proposal writing ",
-    "description": "Understanding the needs and interests of potential funders or decision-makers, articulating the goals and benefits of the proposed project or business case in a clear and persuasive way and providing strong justification for why it should be supported.  ",
-    "slug": "business-development-and-grant-proposal-writing",
+    "name": "Business development and funding proposals",
+    "description": "Ability to identify and develop opportunities for organisational growth, partnerships, funding and sustainable service provision, and develop compelling business cases, grant proposals and investment propositions aligned with stakeholder needs and strategic objectives.",
+    "slug": "business-development-and-funding-proposals",
     "competency": "leadership",
     "tools_languages_methodologies": "data-management-plans|software-management-plans",
     "learning_resources": "budget-allocations-for-uk-research-and-innovation|everything-you-wanted-to-know-about-applying-for-grants-but-didnt-ask|funding-higher-education-in-england|funding-higher-education-in-northern-ireland|funding-higher-education-in-scotland|funding-higher-education-in-wales|how-to-write-a-good-application|uk-research-funding-model|ukris-guide-to-applying-for-funding",
     "related_skills": "",
     "rank": "1340"
+  },
+  {
+    "name": "Demonstrating research value and impact",
+    "description": "Understanding and ability to assess, measure and demonstrate the value, benefits and impact of research, activities, investments, products and services, using qualitative and quantitative evidence, including return on investment and wider non-financial outcomes.",
+    "slug": "demonstrating-research-value-and-impact",
+    "competency": "leadership",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "",
+    "rank": "1000"
   },
   {
     "name": "Leading change",
@@ -1748,6 +1778,16 @@
     "learning_resources": "",
     "related_skills": "",
     "rank": "1330"
+  },
+  {
+    "name": "Organisational and institutional awareness",
+    "description": "Ability to understand and navigate organisational structures, hierarchies, bureaucracy, policies, processes, services and power dynamics within research and academic institutions.",
+    "slug": "understanding-institutional-bureaucracy-or-politics",
+    "competency": "leadership",
+    "tools_languages_methodologies": "",
+    "learning_resources": "",
+    "related_skills": "",
+    "rank": "1510"
   },
   {
     "name": "Setting a mission",
@@ -1788,15 +1828,5 @@
     "learning_resources": "futures-foresight-and-horizon-scanning",
     "related_skills": "",
     "rank": "1310"
-  },
-  {
-    "name": "Understanding institutional bureaucracy or politics",
-    "description": "Ability to navigate and make sense of the complex structures, rules, power dynamics and interpersonal relationships within academic institutions.",
-    "slug": "understanding-institutional-bureaucracy-or-politics",
-    "competency": "leadership",
-    "tools_languages_methodologies": "",
-    "learning_resources": "",
-    "related_skills": "",
-    "rank": "1510"
   }
 ]

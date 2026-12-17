@@ -1,5 +1,213 @@
 [
   {
+    "name": "Transition to Leadership",
+    "slug": "transition-to-leadership",
+    "language": "en",
+    "url": "https://advance-he.ac.uk/programmes-events/transition-to-leadership/",
+    "provider": "advance-he",
+    "description": "The Transition to Leadership programme helps participants to explore their personal leadership, team, and change leadership approaches within their organisational context. By increasing their self-awareness and exploring how they can influence and inspire others, they learn new approaches to manage difficult situations, improve colleague engagement and empower change."
+  },
+  {
+    "name": "Mozilla Open Leadership Programme",
+    "slug": "mozilla-open-leadership-programme",
+    "language": "en",
+    "url": "https://www.mozillafoundation.org/en/initiatives/mozilla-open-leaders/fork-open-leaders/",
+    "provider": "mozilla-foundation",
+    "description": "A mentorship and cohort-based training program launched by the Mozilla Foundation in 2016 to help people design, run, and grow open projects and communities"
+  },
+  {
+    "name": "Narrating FAIR",
+    "slug": "narrating-fair",
+    "language": "en",
+    "url": "https://github.com/UCL-ARC/narrating-fair",
+    "provider": "university-college-london",
+    "description": "A workshop about recognising and rewarding FAIR practices and the use of narrative CVs."
+  },
+  {
+    "name": "Ally Skills - OLS",
+    "slug": "ally-skills-ols",
+    "language": "en",
+    "url": "https://we-are-ols.org/consulting/ally-skills/",
+    "provider": "ols",
+    "description": "Ally Skills workshop is an opportunity to learn and discuss real-world scenarios ranging from creating a friendly environment to confronting overt harassment. By coming up with answers in a friendly environment at this workshop, the participants have a better chance of responding in the real world. They also learn how to make long-term systemic changes to prevent bias or oppression from happening in the first place."
+  },
+  {
+    "name": "Library - AI for Science",
+    "slug": "library-ai-for-science",
+    "language": "en",
+    "url": "https://aiforscience.eu/library/",
+    "provider": "ai-for-science",
+    "description": "Library of resources used to model best practices by AI for Science."
+  },
+  {
+    "name": "Best Practices - AI for Science",
+    "slug": "best-practices-ai-for-science",
+    "language": "en",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.21709875",
+    "provider": "ai-for-science",
+    "description": "Best practices for agentic AI in science maintained by task forces and institutions across Europe."
+  },
+  {
+    "name": "Pathways - The Turing Way",
+    "slug": "pathways-the-turing-way",
+    "language": "en",
+    "url": "https://book.the-turing-way.org/pathways/pathways/",
+    "provider": "turing-way",
+    "description": "The Pathways section of The Turing Way presents a community-curated collection of chapters based on different roles and themes in research and data science."
+  },
+  {
+    "name": "FAIR training handbook",
+    "slug": "fair-training-handbook",
+    "language": "en",
+    "url": "https://elixir-europe-training.github.io/ELIXIR-TrP-FAIR-training-handbook",
+    "provider": "elixir-europe",
+    "description": "The FAIR Training Handbook supports trainers to apply the 10 Simple Rules for Making Training Materials Findable, Accessible, Interoperable and Reusable (FAIR). It explains why FAIR is important and how they can make it happen. Trainers can use the practical suggestions in the handbook to create or improve their training resources."
+  },
+  {
+    "name": "Trust and Identity Resources",
+    "slug": "trust-and-identity-resources",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=4",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Trust and Identity"
+  },
+  {
+    "name": "Open Access Training",
+    "slug": "open-access-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=7",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Open Access"
+  },
+  {
+    "name": "Library Support Training",
+    "slug": "library-support-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=5",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Library Support"
+  },
+  {
+    "name": "Higher Education Training",
+    "slug": "higher-education-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=12",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Higher Education"
+  },
+  {
+    "name": "Further Education and Skills Training",
+    "slug": "further-education-and-skills-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=13",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Further Education and Skills"
+  },
+  {
+    "name": "Digital Transformation",
+    "slug": "digital-transformation",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=21",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Digital Transformation"
+  },
+  {
+    "name": "Data Analytics Training",
+    "slug": "data-analytics-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=8",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Data Analytics"
+  },
+  {
+    "name": "Cyber Security Training",
+    "slug": "cyber-security-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=3",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Cyber Security"
+  },
+  {
+    "name": "Connectivity Training",
+    "slug": "connectivity-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=1",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Connectivity"
+  },
+  {
+    "name": "Cloud Training",
+    "slug": "cloud-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=2",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Cloud"
+  },
+  {
+    "name": "Artificial Intelligence Training",
+    "slug": "artificial-intelligence-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=20",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Artificial Intelligence"
+  },
+  {
+    "name": "Accessibility Training",
+    "slug": "accessibility-training",
+    "language": "en",
+    "url": "https://www.jisc.ac.uk/training?categories=11",
+    "provider": "jisc",
+    "description": "JISC Training Resources on Accessibility"
+  },
+  {
+    "name": "Project Planning Resources",
+    "slug": "project-planning-resources",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/9923/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on Project Planning"
+  },
+  {
+    "name": "Money and Finance Resources",
+    "slug": "money-and-finance-resources",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/531/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on Money and Finance"
+  },
+  {
+    "name": "Leadership and Management resources",
+    "slug": "leadership-and-management-resources",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/1982/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on Leadership and Management"
+  },
+  {
+    "name": "Digital Skills",
+    "slug": "digital-skills",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/9799/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on digital skills"
+  },
+  {
+    "name": "Communication Resources",
+    "slug": "communication-resources",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/10578/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on communication"
+  },
+  {
+    "name": "Career Development Resources",
+    "slug": "career-development-resources",
+    "language": "en",
+    "url": "https://www.open.edu/openlearn/work-skills?filter=popular/grid/325/all/all/all/all",
+    "provider": "open-university",
+    "description": "Various OpenLearn resources on career development"
+  },
+  {
     "name": "MODS to Dublin Core Metadata Element Set Mapping",
     "slug": "mods-to-dublin-core-metadata-element-set-mapping",
     "language": "en",
@@ -56,7 +264,7 @@
     "description": "Influence is the art and science of positively impacting people’s beliefs and actions to produce results. To influence others, you need to build relationships to lead and manage people. In this course, instructor Melody Wilding shares her experiences and scientifically-backed tools so you can start inspiring your teams to act and get things done."
   },
   {
-    "name": "Succeeding as a New Manager",
+    "name": "Succeeding as a New Manager Learning Pathway",
     "slug": "succeeding-as-a-new-manager",
     "language": "en",
     "url": "https://www.linkedin.com/learning/paths/succeeding-as-a-new-manager-professional-certificate-by-linkedin-learning",

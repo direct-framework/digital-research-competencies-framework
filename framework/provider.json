@@ -1,5 +1,103 @@
 [
   {
+    "name": "Strategic TEchnical Platform for University Technical Professionals (STEP-UP)",
+    "slug": "step-up",
+    "url": "https://step-up.ac.uk/",
+    "ror": "",
+    "description": "Strategic TEchnical Platform for University Technical Professionals (STEP-UP) supports \"digital Research Technical Professionals\" (dRTPs) and researchers working with research software, research data and research computing infrastructure, in the London region and beyond."
+  },
+  {
+    "name": "Society of Research Software Engineering (SocRSE)",
+    "slug": "soc-rse",
+    "url": "https://society-rse.org",
+    "ror": "",
+    "description": "The Society of Research Software Engineering aims to establish a research environment that recognises the vital role of software in research. They work to increase software skills across everyone in research, promote collaboration between researchers and software experts, and support the creation of an academic career path for Research Software Engineers."
+  },
+  {
+    "name": "Advance HE",
+    "slug": "advance-he",
+    "url": "https://advance-he.ac.uk",
+    "ror": "https://ror.org/00r1xj860",
+    "description": "Advance HE (formerly the Higher Education Academy) is a British charity and professional membership scheme promoting excellence in higher education. It advocates evidence-based teaching methods and awards fellowships as professional recognition for university teachers."
+  },
+  {
+    "name": "Mozilla Foundation",
+    "slug": "mozilla-foundation",
+    "url": "https://www.mozillafoundation.org",
+    "ror": "https://ror.org/01y8r3379",
+    "description": "The Mozilla Foundation is an American nonprofit organization that exists to support and collectively lead the open source Mozilla project."
+  },
+  {
+    "name": "AI for Science",
+    "slug": "ai-for-science",
+    "url": "https://aiforscience.eu",
+    "ror": "",
+    "description": "A living record of best practices for applying agentic AI to science."
+  },
+  {
+    "name": "HSF Training Center",
+    "slug": "hsf-training-center",
+    "url": "https://hsf-training.org/training-center",
+    "ror": "",
+    "description": "The HSF Training Center is a catalog of training material for the High Energy Physics (HEP) community, maintained by the HSF Training group together with IRIS-HEP."
+  },
+  {
+    "name": "HPC in Europe Portal",
+    "slug": "hpc-in-europe-portal",
+    "url": "https://hpc-portal.eu/",
+    "ror": "",
+    "description": "The HPC in Europe Portal aims to function as the central access point for information concerning EU-funded High-Performance Computing (HPC) stakeholders, thereby significantly enhancing the visibility and accessibility of these projects. This objective is achieved by consolidating disparate resources into a unified platform, thus simplifying access to essential information for all relevant stakeholders across the HPC ecosystem."
+  },
+  {
+    "name": "Glittr",
+    "slug": "glittr",
+    "url": "https://glittr.org/",
+    "ror": "",
+    "description": "Glittr.org is a curated list of educational material for the computational life sciences."
+  },
+  {
+    "name": "Framework for Open and Reproducible Research Training (FORRT)",
+    "slug": "forrt",
+    "url": "https://forrt.org/",
+    "ror": "",
+    "description": "FORRT is a community of researchers and educators who develop, share and teach open scholarship. FORRT provides a pedagogical infrastructure and open educational resources designed to support the teaching and mentoring of open and reproducible science."
+  },
+  {
+    "name": "Library of Open Educational Resources",
+    "slug": "library-of-open-educational-resources",
+    "url": "https://aoe.fi",
+    "ror": "",
+    "description": "The Library of Open Educational Resources is a service of the Finnish National Agency for Education that compiles open educational resources (OER) into a single view shared by all levels of education.\r\n\r\nIt seeks to promote the use of such resources by providing a platform on which materials produced by individuals or in the context of various projects can gain visibility and longevity. By saving educational resources in the service users can ensure that the materials will remain available for use long after the project that produced them has concluded. They can then be utilized by users both in educational institutions and outside them."
+  },
+  {
+    "name": "Digital Research Academy",
+    "slug": "digital-research-academy",
+    "url": "https://digital-research.academy",
+    "ror": "",
+    "description": "The Digital Research Academy is a grassroots trainer network. They offer training with the goal of improving the quality of research."
+  },
+  {
+    "name": "MaterialsCommons",
+    "slug": "materialscommons",
+    "url": "https://www.materialscommons.eu/",
+    "ror": "",
+    "description": "MaterialsCommons brings together shared digital resources, data and workflow tools into a connected European infrastructure, accessible through a single entry point."
+  },
+  {
+    "name": "HPC Certification Forum (HPC-CF)",
+    "slug": "hpc-cf",
+    "url": "https://www.hpc-certification.org/",
+    "ror": "",
+    "description": "The HPC Certification Forum (HPC-CF) aims to standardise the HPC knowledge representation into fine-grained competencies, establish internationally recognised certificates attesting knowledge and support an ecosystem around the HPC competencies."
+  },
+  {
+    "name": "EuroHPC Virtual Training Academy (EVITA)",
+    "slug": "evita",
+    "url": "https://www.evitahpc.eu/",
+    "ror": "",
+    "description": "EVITA is a Europe-wide initiative dedicated to strengthening skills by building a unified, high-quality training ecosystem for High-Performance Computing (HPC) and emerging technologies."
+  },
+  {
     "name": "Library of Congress",
     "slug": "library-of-congress",
     "url": "https://www.loc.gov",
